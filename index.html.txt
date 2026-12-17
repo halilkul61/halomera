@@ -1,0 +1,2932 @@
+```html
+<!DOCTYPE html>
+<html lang="tr" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="google-site-verification" content="KWxJXEfCUYsgnkgGLHRM_08LyDnJfteULvLmXBdfKcU" />
+  <title>Halomera | Kişiye Özel Tişört Baskı, Sweatshirt, Kupa Bardak ve Çorap Tasarım</title>
+  <meta name="description" content="Halomera ile kendi tişörtünü tasarla! Kişiye özel tişört baskı, baskılı sweatshirt, fotoğraflı kupa bardak, baskılı çorap, sevgiliye hediye ve toplu baskı siparişi." />
+  <meta name="keywords" content="Halomera, tişört baskı, kişiye özel tişört, tişört tasarım, kendi tişörtünü tasarla, fotoğraflı tişört yaptırma, isim yazılı tişört, toplu tişört baskı, oversize baskılı tişört, baskılı sweatshirt, kişiye özel sweatshirt, kendi sweatshirtünü tasarla, sevgili sweatshirt, toplu sweatshirt baskı, kupa baskı, kişiye özel kupa bardak, fotoğraflı kupa, isim yazılı kupa, sevgiliye hediye kupa, kişiye özel çorap baskı, fotoğraflı çorap yaptırma, baskılı çorap, sevgiliye hediye çorap, sevgiliye hediye, özel tasarım hediye, arkadaşa hediye, kendin tasarla" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Sosyal Medya / WhatsApp / Instagram Paylaşım Önizlemesi -->
+  <meta property="og:title" content="Halomera | Kişiye Özel Tişört, Sweatshirt, Kupa ve Çorap Baskı" />
+  <meta property="og:description" content="Kendi tasarımını yükle, 2D ve 3D canlı önizleme ile tişört baskı, baskılı sweatshirt, kupa bardak ve çorap siparişi ver." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+
+  <!-- Google İçin Yapılandırılmış Veri (Schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Halomera",
+    "description": "Kişiye özel tişört baskı, tişört tasarım, baskılı sweatshirt, fotoğraflı kupa bardak, baskılı çorap ve sevgiliye hediye ürünleri.",
+    "url": "https://www.shopier.com/halomeraa_",
+    "sameAs": [
+      "https://www.instagram.com/halomera_",
+      "https://ty.gl/7rfygerdnhjs6"
+    ],
+    "makesOffer": [
+      {
+        "@type": "Offer",
+        "itemOffered": { "@type": "Product", "name": "Kişiye Özel Tişört Baskı & Tişört Tasarım" },
+        "price": "900",
+        "priceCurrency": "TRY"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": { "@type": "Product", "name": "Kişiye Özel Baskılı Sweatshirt" },
+        "price": "1400",
+        "priceCurrency": "TRY"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": { "@type": "Product", "name": "Kişiye Özel Fotoğraflı Kupa Bardak Baskı" },
+        "priceCurrency": "TRY"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": { "@type": "Product", "name": "Kişiye Özel Fotoğraflı Çorap Baskı" },
+        "priceCurrency": "TRY"
+      }
+    ]
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Alex+Brush&family=Anton&family=Audiowide&family=Bebas+Neue&family=Caveat:wght@700&family=Cinzel:wght@700;900&family=Comfortaa:wght@700&family=Dancing+Script:wght@700&family=Fredoka:wght@700&family=Great+Vibes&family=Inter:wght@400;500;600;700;800;900&family=Kaushan+Script&family=Lobster&family=Montserrat:wght@800;900&family=Orbitron:wght@700;900&family=Oswald:wght@700&family=Pacifico&family=Permanent+Marker&family=Playfair+Display:ital,wght@0,700;1,700&family=Press+Start+2P&family=Righteous&family=Rubik+Mono+One&family=Sacramento&family=Satisfy&family=Shadows+Into+Light&family=Space+Mono:wght@700&family=UnifrakturMaguntia&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      min-height: 100%;
+      background-color: #0b0c10;
+      color: #f8fafc;
+      user-select: none;
+    }
+    input, textarea, select {
+      user-select: text;
+    }
+    .hero-grid-bg {
+      background-color: #100e0d;
+      background-image:
+        radial-gradient(circle at 50% 25%, rgba(255, 107, 0, 0.18), transparent 65%),
+        linear-gradient(to right, rgba(255, 107, 0, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 107, 0, 0.06) 1px, transparent 1px);
+      background-size: 100% 100%, 26px 26px, 26px 26px;
+    }
+    .studio-white-stage {
+      background-color: #ffffff;
+    }
+    .studio-dark-stage {
+      background-color: #0b0c10;
+      background-image: radial-gradient(circle at 50% 45%, #181b24 0%, #0b0c10 75%);
+    }
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 18s linear infinite;
+    }
+    #mugCanvasContainer canvas,
+    #sockCanvasContainer canvas {
+      display: block;
+      width: 100% !important;
+      height: 100% !important;
+      touch-action: none;
+    }
+    .dpad-btn:active {
+      transform: scale(0.93);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-[#0b0c10] text-slate-100 pb-6">
+
+  <!-- MUSTERI URUN KISISELLESTIRME ARAYUZU -->
+  <div id="customerAppView" class="max-w-md mx-auto px-3 pt-3 flex flex-col gap-3">
+
+    <!-- 1. UST HERO KARTI -->
+    <section class="relative overflow-hidden hero-grid-bg rounded-3xl border border-[#ff6b00]/25 p-3.5 shadow-xl flex flex-col items-center text-center">
+      <img id="heroBgImg" src="https://i.hizliresim.com/qucbya1h.jpg" alt="Halomera Özel Tasarım ve Baskı Arka Plan"
+           referrerpolicy="no-referrer"
+           onerror="this.style.display='none'"
+           class="absolute inset-0 w-full h-full object-cover object-center opacity-45 pointer-events-none select-none" />
+      <div class="absolute inset-0 bg-gradient-to-b from-[#0b0c10]/65 via-[#0b0c10]/60 to-[#0b0c10]/90 pointer-events-none"></div>
+
+      <!-- 3 Ust Platform Butonu -->
+      <div class="relative z-10 w-full grid grid-cols-3 gap-2 mb-3">
+        <a id="heroTrendyolBtn" href="https://ty.gl/7rfygerdnhjs6" target="_blank" rel="noopener noreferrer"
+           class="py-2 px-2 rounded-full bg-[#2a170c]/90 backdrop-blur-xs border border-[#ff6b00]/40 hover:border-orange-400 text-orange-300 text-xs font-bold flex items-center justify-center gap-1.5 transition active:scale-95">
+          <span class="w-4 h-4 rounded-full bg-[#ff6b00] text-white text-[10px] font-black flex items-center justify-center">t</span>
+          <span>Trendyol</span>
+        </a>
+        <a id="heroInstagramBtn" href="https://www.instagram.com/halomera_?hvrq=MTM0YW5xcWp0Nzlodw==" target="_blank" rel="noopener noreferrer"
+           class="py-2 px-2 rounded-full bg-[#26131c]/90 backdrop-blur-xs border border-pink-500/35 hover:border-pink-400 text-pink-300 text-xs font-bold flex items-center justify-center gap-1.5 transition active:scale-95">
+          <svg class="w-3.5 h-3.5 text-pink-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <rect x="2" y="2" width="20" height="20" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+          </svg>
+          <span>Instagram</span>
+        </a>
+        <a id="heroWhatsappBtn" href="https://wa.me/905384701042" target="_blank" rel="noopener noreferrer"
+           class="py-2 px-2 rounded-full bg-[#0f2618]/90 backdrop-blur-xs border border-emerald-500/35 hover:border-emerald-400 text-emerald-300 text-xs font-bold flex items-center justify-center gap-1.5 transition active:scale-95">
+          <svg class="w-3.5 h-3.5 text-emerald-400" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2.01.89 2.15.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+
+      <!-- Marka Logosu & Baslik -->
+      <div class="relative z-10 flex flex-col items-center gap-1.5 mb-2.5">
+        <img id="brandLogoImg" src="https://i.hizliresim.com/qvz5ge6x.png" alt="Halomera Özel Tasarım Logo"
+             referrerpolicy="no-referrer"
+             onerror="this.style.display='none'"
+             class="h-12 w-auto object-contain drop-shadow-lg" />
+        <h1 class="text-sm font-extrabold text-white tracking-tight">
+          Halomera — Özel Tasarım Tişört Baskı, Baskılı Sweatshirt, Kupa Baskı ve Sevgiliye Hediye
+        </h1>
+        <p class="text-[11px] text-slate-300 leading-snug max-w-sm">
+          Halomera ile tişört tasarım ve tişört baskı, baskılı sweatshirt, kupa baskı ve sevgiliye hediye seçeneklerini kendi görselinle kolayca oluştur.
+        </p>
+      </div>
+
+      <!-- Kayan Banner -->
+      <div class="relative z-10 w-full overflow-hidden rounded-full bg-[#ff6b00]/15 border border-[#ff6b00]/35 py-1.5 mb-2.5">
+        <div class="marquee-track text-[11px] font-bold text-orange-300 gap-6">
+          <span>&#10024; Halomera özel tasarım: tişört tasarım, tişört baskı, kupa baskı, sevgiliye hediye ve baskılı sweatshirt!</span>
+          <span>&bull;</span>
+          <span>Tişört (900 TL), Baskılı Sweatshirt (1.400 TL), 3D Kupa Baskı &amp; 3D Çorap</span>
+          <span>&bull;</span>
+          <span>&#10024; Halomera özel tasarım: tişört tasarım, tişört baskı, kupa baskı, sevgiliye hediye ve baskılı sweatshirt!</span>
+          <span>&bull;</span>
+          <span>Tişört (900 TL), Baskılı Sweatshirt (1.400 TL), 3D Kupa Baskı &amp; 3D Çorap</span>
+        </div>
+      </div>
+
+      <!-- 3 Adim Rehber -->
+      <div class="relative z-10 w-full grid grid-cols-3 gap-1.5 text-[11px] font-bold bg-[#14161d]/80 rounded-2xl p-2 border border-white/5">
+        <div class="text-[#ff6b00]">1. Ürün Seç</div>
+        <div class="text-slate-200">2. Görsel Yükle</div>
+        <div class="text-emerald-400">3. Sipariş Ver</div>
+      </div>
+    </section>
+
+    <!-- 2. POPULER TASARIMLAR VITRIN BUTONU -->
+    <button type="button" id="popularBannerBtn" data-product="popular"
+            class="product-tab w-full py-3.5 px-4 rounded-2xl bg-gradient-to-r from-[#ff6b00] via-amber-500 to-orange-500 border border-orange-300/50 text-white shadow-lg shadow-orange-950/50 flex items-center justify-between transition active:scale-[0.98]">
+      <div class="flex items-center gap-2.5 text-left">
+        <span class="w-8 h-8 rounded-xl bg-black/25 flex items-center justify-center text-base shrink-0">&#128293;</span>
+        <div class="flex flex-col leading-tight">
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-black tracking-wide">Popüler Tasarımlar &bull; Sevgiliye Hediye</span>
+            <span class="px-2 py-0.5 rounded-full bg-white text-[#ff6b00] text-sm font-black shadow-sm">650 TL</span>
+          </div>
+          <span id="popularBannerSubtitle" class="text-[10px] font-semibold text-orange-100 mt-0.5">Büyük Dilli Düşünen Adam, SAGO &amp; Özel Tasarım Tişört Baskı &rarr;</span>
+        </div>
+      </div>
+      <span id="popularBannerActionText" class="px-2.5 py-1 rounded-full bg-black/25 text-[10px] font-black whitespace-nowrap">Gör &rarr;</span>
+    </button>
+
+    <!-- 3. URUN SECIM SEKMELERI + TOPLU SIPARIS -->
+    <section id="productTabsSection" class="flex flex-col gap-2">
+      <div class="bg-[#14161d] rounded-2xl p-1.5 border border-white/10 grid grid-cols-4 gap-1 shadow-lg">
+        <button type="button" data-product="tshirt" class="product-tab studio-tab py-2.5 px-1 rounded-xl text-xs font-extrabold bg-[#ff6b00] text-white shadow-md transition">
+          Tişört Baskı
+        </button>
+        <button type="button" data-product="sweatshirt" class="product-tab studio-tab py-2.5 px-1 rounded-xl text-xs font-bold text-slate-300 hover:text-white transition">
+          Baskılı Sweatshirt
+        </button>
+        <button type="button" data-product="mug3d" class="product-tab studio-tab py-2.5 px-1 rounded-xl text-xs font-bold text-slate-300 hover:text-white transition">
+          Kupa Baskı
+        </button>
+        <button type="button" data-product="sock3d" class="product-tab studio-tab py-2.5 px-1 rounded-xl text-xs font-bold text-slate-300 hover:text-white transition">
+          Çorap
+        </button>
+      </div>
+      <button type="button" data-product="bulk" class="product-tab studio-tab w-full py-2.5 px-3 rounded-2xl bg-[#14161d] border border-amber-500/40 text-xs font-bold text-amber-300 hover:bg-amber-500/15 transition shadow-lg">
+        &#128230; Toplu Tişört Baskı &amp; Baskılı Sweatshirt Teklif Al
+      </button>
+    </section>
+
+    <!-- POPULER TASARIMLAR VITRINI -->
+    <section id="popularDesignsView" class="hidden flex flex-col gap-3">
+      <div class="bg-[#14161d] rounded-3xl border border-[#ff6b00]/35 p-3.5 shadow-xl flex flex-col gap-3">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <span class="text-[10px] font-extrabold uppercase tracking-wider text-[#ff6b00]">Halomera Özel Tasarım Vitrin</span>
+            <h2 class="text-sm font-black text-white flex items-center gap-2">
+              <span>&#128293; Popüler Tasarımlar &bull; Sevgiliye Hediye</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-emerald-500 text-white text-base font-black shadow">650 TL</span>
+            </h2>
+          </div>
+          <button type="button" id="backToStudioBtn" class="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-[11px] font-bold text-white transition">
+            &larr; Tasarıma Dön
+          </button>
+        </div>
+
+        <!-- 1. Urun: Buyuk Dilli Dusunen Adam -->
+        <div class="bg-[#0e1015] rounded-2xl border border-white/10 overflow-hidden shadow-lg flex flex-col">
+          <div class="relative w-full aspect-[4/5] bg-[#f8fafc] flex items-center justify-center overflow-hidden">
+            <img id="popularCardImg"
+                 src="https://i.hizliresim.com/m9labta2.jpg"
+                 alt="Halomera Büyük Dilli Düşünen Adam Tişört Baskı ve Sevgiliye Hediye"
+                 referrerpolicy="no-referrer"
+                 class="w-full h-full object-contain" />
+            <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-[#ff6b00] text-white text-[10px] font-black shadow">
+              &#128293; Çok Satan
+            </span>
+          </div>
+          <div class="p-3.5 flex flex-col gap-2">
+            <div>
+              <h3 id="popularCardTitle" class="text-sm font-black text-white">Büyük Dilli Düşünen Adam</h3>
+              <p id="popularCardDesc" class="text-[11px] text-slate-400 mt-0.5 leading-snug">
+                Halomera özel tasarım Büyük Dilli Düşünen Adam tişört baskı; sevgiliye hediye ve günlük stil için %100 pamuklu kumaşla hazırlanır.
+              </p>
+            </div>
+            <a id="popularShopierBtn" href="https://www.shopier.com/halomeraa_/46056174" target="_blank" rel="noopener noreferrer"
+               class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-95 text-white text-xs font-black text-center shadow-lg transition active:scale-95">
+              Shopier'de Sipariş Ver &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- 2. Urun: SAGO -->
+        <div class="bg-[#0e1015] rounded-2xl border border-white/10 overflow-hidden shadow-lg flex flex-col">
+          <div class="relative w-full aspect-[4/5] bg-[#f8fafc] flex items-center justify-center overflow-hidden">
+            <img src="https://i.hizliresim.com/bzdfxjk8i.jpg"
+                 data-fallbacks="https://i.hizliresim.com/bzdfxjk8i.png,https://i.hizliresim.com/bzdfxjk8i.webp"
+                 alt="Halomera SAGO Özel Tasarım Tişört Baskı"
+                 referrerpolicy="no-referrer"
+                 class="review-photo-img w-full h-full object-contain" />
+            <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-orange-500 text-white text-[10px] font-black shadow">
+              &#10024; Yeni Tasarım
+            </span>
+          </div>
+          <div class="p-3.5 flex flex-col gap-2">
+            <div>
+              <h3 class="text-sm font-black text-white">SAGO</h3>
+              <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">
+                Halomera özel tasarım SAGO tişört baskı ve sevgiliye hediye alternatifi; canlı baskı ve %100 pamuklu kumaş.
+              </p>
+            </div>
+            <a href="https://www.shopier.com/halomeraa_" target="_blank" rel="noopener noreferrer"
+               class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-95 text-white text-xs font-black text-center shadow-lg transition active:scale-95">
+              Shopier'de Sipariş Ver &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- 3. Urun: Halomera Ozel Tasarim -->
+        <div class="bg-[#0e1015] rounded-2xl border border-white/10 overflow-hidden shadow-lg flex flex-col">
+          <div class="relative w-full aspect-[4/5] bg-[#f8fafc] flex items-center justify-center overflow-hidden">
+            <img src="https://i.hizliresim.com/xctmyk1jn.jpg"
+                 data-fallbacks="https://i.hizliresim.com/xctmyk1jn.png,https://i.hizliresim.com/xctmyk1jn.webp"
+                 alt="Halomera Özel Tasarım Tişört ve Sevgiliye Hediye"
+                 referrerpolicy="no-referrer"
+                 class="review-photo-img w-full h-full object-contain" />
+            <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-orange-500 text-white text-[10px] font-black shadow">
+              &#10024; Yeni Tasarım
+            </span>
+          </div>
+          <div class="p-3.5 flex flex-col gap-2">
+            <div>
+              <h3 class="text-sm font-black text-white">Halomera Özel Tasarım</h3>
+              <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">
+                Halomera özel tasarım tişört baskı ve sevgiliye hediye seçeneği; dayanıklı baskı ve %100 pamuklu kumaş.
+              </p>
+            </div>
+            <a href="https://www.shopier.com/halomeraa_" target="_blank" rel="noopener noreferrer"
+               class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-95 text-white text-xs font-black text-center shadow-lg transition active:scale-95">
+              Shopier'de Sipariş Ver &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- 4. Urun: Halomera Ozel Tasarim -->
+        <div class="bg-[#0e1015] rounded-2xl border border-white/10 overflow-hidden shadow-lg flex flex-col">
+          <div class="relative w-full aspect-[4/5] bg-[#f8fafc] flex items-center justify-center overflow-hidden">
+            <img src="https://i.hizliresim.com/ejmr6mnvo.jpg"
+                 data-fallbacks="https://i.hizliresim.com/ejmr6mnvo.png,https://i.hizliresim.com/ejmr6mnvo.webp"
+                 alt="Halomera Özel Tasarım Baskı"
+                 referrerpolicy="no-referrer"
+                 class="review-photo-img w-full h-full object-contain" />
+            <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-orange-500 text-white text-[10px] font-black shadow">
+              &#10024; Yeni Tasarım
+            </span>
+          </div>
+          <div class="p-3.5 flex flex-col gap-2">
+            <div>
+              <h3 class="text-sm font-black text-white">Halomera Özel Tasarım</h3>
+              <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">
+                Halomera özel tasarım ürün; tişört tasarım ve sevgiliye hediye için %100 pamuklu kumaş.
+              </p>
+            </div>
+            <a href="https://www.shopier.com/halomeraa_" target="_blank" rel="noopener noreferrer"
+               class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-95 text-white text-xs font-black text-center shadow-lg transition active:scale-95">
+              Shopier'de Sipariş Ver &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- 5. Urun: Halomera Ozel Tasarim -->
+        <div class="bg-[#0e1015] rounded-2xl border border-white/10 overflow-hidden shadow-lg flex flex-col">
+          <div class="relative w-full aspect-[4/5] bg-[#f8fafc] flex items-center justify-center overflow-hidden">
+            <img src="https://i.hizliresim.com/tbzelqhj8.jpg"
+                 data-fallbacks="https://i.hizliresim.com/tbzelqhj8.png,https://i.hizliresim.com/tbzelqhj8.webp"
+                 alt="Halomera Özel Tasarım Tişört"
+                 referrerpolicy="no-referrer"
+                 class="review-photo-img w-full h-full object-contain" />
+            <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-orange-500 text-white text-[10px] font-black shadow">
+              &#10024; Yeni Tasarım
+            </span>
+          </div>
+          <div class="p-3.5 flex flex-col gap-2">
+            <div>
+              <h3 class="text-sm font-black text-white">Halomera Özel Tasarım</h3>
+              <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">
+                Halomera özel tasarım baskı; tişört baskı ve sevgiliye hediye için yüksek baskı kalitesi.
+              </p>
+            </div>
+            <a href="https://www.shopier.com/halomeraa_" target="_blank" rel="noopener noreferrer"
+               class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-95 text-white text-xs font-black text-center shadow-lg transition active:scale-95">
+              Shopier'de Sipariş Ver &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- 6. Urun: Halomera Ozel Tasarim -->
+        <div class="bg-[#0e1015] rounded-2xl border border-white/10 overflow-hidden shadow-lg flex flex-col">
+          <div class="relative w-full aspect-[4/5] bg-[#f8fafc] flex items-center justify-center overflow-hidden">
+            <img src="https://i.hizliresim.com/qx8vz4vxf.jpg"
+                 data-fallbacks="https://i.hizliresim.com/qx8vz4vxf.png,https://i.hizliresim.com/qx8vz4vxf.webp"
+                 alt="Halomera Özel Tasarım Ürün"
+                 referrerpolicy="no-referrer"
+                 class="review-photo-img w-full h-full object-contain" />
+            <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-orange-500 text-white text-[10px] font-black shadow">
+              &#10024; Yeni Tasarım
+            </span>
+          </div>
+          <div class="p-3.5 flex flex-col gap-2">
+            <div>
+              <h3 class="text-sm font-black text-white">Halomera Özel Tasarım</h3>
+              <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">
+                Halomera özel tasarım ve sevgiliye hediye seçeneği; %100 pamuklu kumaş ve net baskı.
+              </p>
+            </div>
+            <a href="https://www.shopier.com/halomeraa_" target="_blank" rel="noopener noreferrer"
+               class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-95 text-white text-xs font-black text-center shadow-lg transition active:scale-95">
+              Shopier'de Sipariş Ver &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- 7. Urun: Halomera Ozel Tasarim -->
+        <div class="bg-[#0e1015] rounded-2xl border border-white/10 overflow-hidden shadow-lg flex flex-col">
+          <div class="relative w-full aspect-[4/5] bg-[#f8fafc] flex items-center justify-center overflow-hidden">
+            <img src="https://i.hizliresim.com/ujthp7pen.jpg"
+                 data-fallbacks="https://i.hizliresim.com/ujthp7pen.png,https://i.hizliresim.com/ujthp7pen.webp"
+                 alt="Halomera Özel Tasarım Koleksiyonu"
+                 referrerpolicy="no-referrer"
+                 class="review-photo-img w-full h-full object-contain" />
+            <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-orange-500 text-white text-[10px] font-black shadow">
+              &#10024; Yeni Tasarım
+            </span>
+          </div>
+          <div class="p-3.5 flex flex-col gap-2">
+            <div>
+              <h3 class="text-sm font-black text-white">Halomera Özel Tasarım</h3>
+              <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">
+                Halomera özel tasarım tişört baskı ve sevgiliye hediye alternatifi; %100 pamuklu kumaş.
+              </p>
+            </div>
+            <a href="https://www.shopier.com/halomeraa_" target="_blank" rel="noopener noreferrer"
+               class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-95 text-white text-xs font-black text-center shadow-lg transition active:scale-95">
+              Shopier'de Sipariş Ver &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOPLU SIPARIS & TEKLIF FORMU -->
+    <section id="bulkOrderView" class="hidden bg-[#14161d] rounded-3xl border border-amber-500/35 p-4 flex flex-col gap-3 shadow-xl">
+      <div class="flex items-center justify-between gap-2">
+        <div>
+          <span class="text-[10px] font-extrabold uppercase tracking-wider text-amber-400">Halomera Kurumsal &amp; Özel Tasarım</span>
+          <h2 class="text-sm font-black text-white">&#128230; Toplu Tişört Baskı &amp; Baskılı Sweatshirt Teklif Al</h2>
+        </div>
+        <button type="button" id="bulkBackToStudioBtn" class="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-[11px] font-bold text-white transition">
+          &larr; Tasarıma Dön
+        </button>
+      </div>
+
+      <!-- Tisort Adet Secimi -->
+      <div class="flex flex-col gap-1.5">
+        <div class="flex items-center justify-between text-[11px] font-extrabold text-slate-200">
+          <span>Tişört Baskı (900 TL / Adet)</span>
+          <span class="text-[#ff6b00]">Seçilen: <span id="bulkTshirtQtyLabel">0</span> Adet</span>
+        </div>
+        <div class="grid grid-cols-2 gap-1.5">
+          <div class="bulk-color-row flex items-center justify-between bg-[#0e1015] border border-white/10 rounded-xl px-2 py-1.5">
+            <span class="text-[11px] font-bold text-slate-200">Siyah</span>
+            <div class="flex items-center gap-1">
+              <button type="button" data-group="tshirt" data-color="Siyah" data-delta="-1" class="bulk-row-step w-6 h-6 rounded-lg bg-white/10 text-xs font-black text-white">-</button>
+              <input type="number" min="0" max="5000" value="0" data-group="tshirt" data-color="Siyah" class="bulk-color-qty w-9 text-center bg-transparent text-xs font-extrabold text-white focus:outline-none" />
+              <button type="button" data-group="tshirt" data-color="Siyah" data-delta="1" class="bulk-row-step w-6 h-6 rounded-lg bg-[#ff6b00] text-xs font-black text-white">+</button>
+            </div>
+          </div>
+          <div class="bulk-color-row flex items-center justify-between bg-[#0e1015] border border-white/10 rounded-xl px-2 py-1.5">
+            <span class="text-[11px] font-bold text-slate-200">Beyaz</span>
+            <div class="flex items-center gap-1">
+              <button type="button" data-group="tshirt" data-color="Beyaz" data-delta="-1" class="bulk-row-step w-6 h-6 rounded-lg bg-white/10 text-xs font-black text-white">-</button>
+              <input type="number" min="0" max="5000" value="0" data-group="tshirt" data-color="Beyaz" class="bulk-color-qty w-9 text-center bg-transparent text-xs font-extrabold text-white focus:outline-none" />
+              <button type="button" data-group="tshirt" data-color="Beyaz" data-delta="1" class="bulk-row-step w-6 h-6 rounded-lg bg-[#ff6b00] text-xs font-black text-white">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sweatshirt Adet Secimi -->
+      <div class="flex flex-col gap-1.5">
+        <div class="flex items-center justify-between text-[11px] font-extrabold text-slate-200">
+          <span>Baskılı Sweatshirt (1.400 TL / Adet)</span>
+          <span class="text-[#ff6b00]">Seçilen: <span id="bulkSweatQtyLabel">0</span> Adet</span>
+        </div>
+        <div class="grid grid-cols-2 gap-1.5">
+          <div class="bulk-color-row flex items-center justify-between bg-[#0e1015] border border-white/10 rounded-xl px-2 py-1.5">
+            <span class="text-[11px] font-bold text-slate-200">Siyah</span>
+            <div class="flex items-center gap-1">
+              <button type="button" data-group="sweatshirt" data-color="Siyah" data-delta="-1" class="bulk-row-step w-6 h-6 rounded-lg bg-white/10 text-xs font-black text-white">-</button>
+              <input type="number" min="0" max="5000" value="0" data-group="sweatshirt" data-color="Siyah" class="bulk-color-qty w-9 text-center bg-transparent text-xs font-extrabold text-white focus:outline-none" />
+              <button type="button" data-group="sweatshirt" data-color="Siyah" data-delta="1" class="bulk-row-step w-6 h-6 rounded-lg bg-[#ff6b00] text-xs font-black text-white">+</button>
+            </div>
+          </div>
+          <div class="bulk-color-row flex items-center justify-between bg-[#0e1015] border border-white/10 rounded-xl px-2 py-1.5">
+            <span class="text-[11px] font-bold text-slate-200">Beyaz</span>
+            <div class="flex items-center gap-1">
+              <button type="button" data-group="sweatshirt" data-color="Beyaz" data-delta="-1" class="bulk-row-step w-6 h-6 rounded-lg bg-white/10 text-xs font-black text-white">-</button>
+              <input type="number" min="0" max="5000" value="0" data-group="sweatshirt" data-color="Beyaz" class="bulk-color-qty w-9 text-center bg-transparent text-xs font-extrabold text-white focus:outline-none" />
+              <button type="button" data-group="sweatshirt" data-color="Beyaz" data-delta="1" class="bulk-row-step w-6 h-6 rounded-lg bg-[#ff6b00] text-xs font-black text-white">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="bulkDiscountSummary" class="rounded-xl bg-[#ff6b00]/10 border border-[#ff6b00]/30 px-3 py-2 text-[11px] font-bold text-orange-200">
+        Henüz renk ve adet seçilmedi (Toplam: 0 Adet)
+      </div>
+
+      <div class="flex flex-col gap-2 text-xs">
+        <select id="bulkPrintSideSelect" class="w-full px-3 py-2 rounded-xl bg-[#0e1015] border border-white/10 text-slate-200 text-xs font-bold">
+          <option value="Tek Yüz Baskı">Baskı: Tek Yüz (Ön veya Arka)</option>
+          <option value="Ön + Arka Çift Yüz Baskı">Baskı: Ön + Arka Çift Yüz</option>
+        </select>
+        <input id="bulkCustomerName" type="text" placeholder="Firma / Ekip veya Ad Soyad" class="w-full px-3 py-2 rounded-xl bg-[#0e1015] border border-white/10 text-white text-xs placeholder-slate-500" />
+        <textarea id="bulkOrderNote" rows="2" placeholder="Beden dağılımı ve notunuz (Örn: 5 M, 5 L, logo göğüste olsun)" class="w-full px-3 py-2 rounded-xl bg-[#0e1015] border border-white/10 text-white text-xs placeholder-slate-500"></textarea>
+      </div>
+
+      <div class="flex flex-col gap-2">
+        <input id="bulkFileInput" type="file" class="hidden" accept="image/*,.pdf,.ai,.psd,.svg" />
+        <div class="flex items-center gap-2">
+          <button type="button" id="bulkUploadLogoBtn" class="flex-1 py-2.5 px-3 rounded-xl bg-[#1c1f29] border border-white/15 text-xs font-bold text-slate-200 hover:border-[#ff6b00] transition">
+            &#128206; Logo / Özel Tasarım Ekle
+          </button>
+          <button type="button" id="bulkRemoveFileBtn" class="hidden px-3 py-2.5 rounded-xl bg-rose-500/20 border border-rose-500/35 text-xs font-bold text-rose-300">
+            Sil
+          </button>
+        </div>
+        <span id="bulkFileNameLabel" class="text-[10px] text-slate-400">PNG, JPG, PDF, AI, PSD, SVG (Opsiyonel)</span>
+        <img id="bulkLogoPreviewImg" src="" alt="Halomera Logo Önizleme" class="hidden w-16 h-16 rounded-xl object-contain bg-white p-1 border border-white/15" />
+      </div>
+
+      <button type="button" id="sendBulkWhatsappBtn" class="w-full py-3.5 px-4 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 text-white text-xs font-black shadow-lg transition active:scale-95">
+        &#128172; WhatsApp'tan Hızlı Teklif Al &rarr;
+      </button>
+    </section>
+
+    <!-- 4. BEDEN SECIMI & FIYAT -->
+    <section id="sizePriceSection" class="bg-[#14161d] rounded-2xl p-3 border border-white/10 flex flex-col gap-2 shadow-lg">
+      <div class="flex items-center justify-between gap-2">
+        <span class="text-[11px] font-extrabold text-slate-300">Beden Seçimi:</span>
+        <div id="sizeBtnGroup" class="flex items-center gap-1">
+          <button type="button" data-size="XS" class="size-btn w-8 h-7 rounded-lg bg-[#0e1015] border border-white/10 text-[11px] font-bold text-slate-300 transition">XS</button>
+          <button type="button" data-size="S" class="size-btn w-8 h-7 rounded-lg bg-[#0e1015] border border-white/10 text-[11px] font-bold text-slate-300 transition">S</button>
+          <button type="button" data-size="M" class="size-btn w-8 h-7 rounded-lg bg-[#ff6b00] text-white text-[11px] font-extrabold transition">M</button>
+          <button type="button" data-size="L" class="size-btn w-8 h-7 rounded-lg bg-[#0e1015] border border-white/10 text-[11px] font-bold text-slate-300 transition">L</button>
+          <button type="button" data-size="XL" class="size-btn w-8 h-7 rounded-lg bg-[#0e1015] border border-white/10 text-[11px] font-bold text-slate-300 transition">XL</button>
+          <button type="button" data-size="XXL" class="size-btn w-9 h-7 rounded-lg bg-[#0e1015] border border-white/10 text-[11px] font-bold text-slate-300 transition">XXL</button>
+        </div>
+      </div>
+      <div class="flex items-center justify-between bg-[#0e1015] rounded-xl px-3 py-2 border border-white/5">
+        <span class="text-[11px] text-slate-400">Ürün Fiyatı</span>
+        <span id="unitPriceLabel" class="text-xs font-black text-emerald-400">900 TL</span>
+      </div>
+    </section>
+
+    <!-- 5. RENK VE YUZ SECIMI -->
+    <section id="colorSection" class="bg-[#14161d] rounded-2xl p-3 border border-white/10 flex flex-col gap-2.5 shadow-lg">
+      <div class="flex items-center justify-between">
+        <span class="text-[11px] font-extrabold text-slate-300">Ürün Rengi: <strong id="selectedColorNameLabel" class="text-[#ff6b00]">Siyah</strong></span>
+
+        <div id="sideControls2D" class="flex items-center gap-1 bg-[#0e1015] p-1 rounded-xl border border-white/5">
+          <button type="button" id="sideFrontBtn" class="px-3 py-1.5 rounded-lg text-[11px] font-extrabold bg-[#ff6b00] text-white shadow-sm transition">
+            Ön Yüz
+          </button>
+          <button type="button" id="sideBackBtn" class="px-3 py-1.5 rounded-lg text-[11px] font-bold text-slate-300 hover:text-white transition">
+            Arka Yüz
+          </button>
+        </div>
+
+        <div id="mugControlsTop" class="hidden flex items-center gap-1">
+          <button type="button" id="mugAutoSpinBtn" class="px-2 py-1.5 rounded-lg bg-[#0e1015] border border-white/10 text-[10px] font-bold text-orange-300">
+            &#128260; Dönüş: Kapalı
+          </button>
+          <button type="button" id="mugCamInBtn" class="w-7 h-7 rounded-lg bg-[#0e1015] border border-white/10 text-xs font-extrabold text-white">+</button>
+          <button type="button" id="mugCamOutBtn" class="w-7 h-7 rounded-lg bg-[#0e1015] border border-white/10 text-xs font-extrabold text-white">-</button>
+        </div>
+
+        <div id="sockControlsTop" class="hidden flex items-center gap-1">
+          <button type="button" data-sockmode="pair" class="sock-mode-btn px-2 py-1 rounded-lg text-[10px] font-extrabold bg-[#ff6b00] text-white transition">Çift</button>
+          <button type="button" data-sockmode="left" class="sock-mode-btn px-2 py-1 rounded-lg text-[10px] font-bold text-slate-300 transition">Sol</button>
+          <button type="button" data-sockmode="right" class="sock-mode-btn px-2 py-1 rounded-lg text-[10px] font-bold text-slate-300 transition">Sağ</button>
+        </div>
+      </div>
+
+      <div id="colorPaletteGrid" class="grid grid-cols-2 gap-2">
+        <button type="button" id="blackColorBtn" data-color="black" class="color-swatch-btn flex items-center justify-center gap-2 px-3 py-2 rounded-xl bg-[#0e1015] border-2 border-[#ff6b00] transition">
+          <span class="w-4 h-4 rounded-full bg-[#111215] border border-white/30 shrink-0"></span>
+          <span class="text-xs font-extrabold text-white">Siyah</span>
+        </button>
+        <button type="button" id="whiteColorBtn" data-color="white" class="color-swatch-btn flex items-center justify-center gap-2 px-3 py-2 rounded-xl bg-[#0e1015] border border-white/10 transition">
+          <span class="w-4 h-4 rounded-full bg-white border border-slate-400 shrink-0"></span>
+          <span class="text-xs font-bold text-slate-300">Beyaz</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 6. CANLI ONIZLEME SAHNESI -->
+    <section id="stageCard" class="relative studio-white-stage rounded-3xl border border-white/15 overflow-hidden shadow-2xl transition-colors duration-200">
+      <div class="relative z-20 flex items-center justify-between gap-1.5 p-3">
+        <span id="stageBadge" class="px-3 py-1.5 rounded-full bg-[#181a20]/90 backdrop-blur-xs text-white text-xs font-extrabold shadow">
+          Siyah Tişört Baskı &bull; Ön Yüz
+        </span>
+        <button type="button" id="resetPosTopBtn" class="px-3 py-1.5 rounded-full bg-[#241811]/90 border border-[#ff6b00]/40 text-orange-300 text-[11px] font-bold hover:bg-[#ff6b00] hover:text-white transition">
+          &#8634; Konumu Sıfırla
+        </button>
+      </div>
+
+      <!-- 2D Sahne -->
+      <div id="stage2D" class="relative w-full aspect-[400/450] flex items-center justify-center overflow-hidden">
+        <img id="productImg2D" src="" alt="Halomera Tişört Baskı ve Baskılı Sweatshirt Mockup" referrerpolicy="no-referrer" class="w-full h-full object-contain pointer-events-none select-none" />
+        <div id="printArea2D" class="absolute flex items-center justify-center overflow-hidden touch-none cursor-grab active:cursor-grabbing">
+          <img id="designImg2D" src="" alt="Halomera Özel Tasarım Baskı Görseli" class="hidden pointer-events-none select-none origin-center" />
+          <div id="customTextOverlay2D" class="hidden absolute z-10 cursor-grab active:cursor-grabbing touch-none select-none text-center font-black tracking-wide whitespace-nowrap px-1.5 py-0.5 rounded border border-dashed border-orange-400/70">
+            <span id="customTextSpan2D"></span>
+            <span id="textResizeHandle2D" title="Boyutlandır (2px - 72px)"
+                  class="absolute -right-2.5 -bottom-2.5 w-5 h-5 rounded-full bg-[#ff6b00] text-white text-[10px] font-black flex items-center justify-center shadow cursor-nwse-resize">&#8596;</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Baski Kalitesi Uyarisi -->
+      <div id="qualityWarningBanner" class="hidden mx-3 mb-2.5 px-3 py-2 rounded-xl bg-amber-500/20 border border-amber-500/40 text-amber-200 text-[11px] font-bold flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <span>&#9888;&#65039;</span>
+          <span id="qualityWarningText">Düşük çözünürlüklü görsel: Kaliteyi otomatik artırabilirsiniz.</span>
+        </div>
+        <button type="button" id="enhanceQualityBtn" class="shrink-0 px-2.5 py-1 rounded-lg bg-emerald-500 hover:bg-emerald-600 text-white text-[10px] font-extrabold transition">
+          &#10024; Kaliteyi Artır
+        </button>
+      </div>
+
+      <!-- 3D Kupa Sahnesi -->
+      <div id="stageMug3D" class="hidden relative w-full h-[390px] studio-dark-stage">
+        <div id="mugCanvasContainer" class="w-full h-full"></div>
+        <div class="absolute bottom-2.5 left-3 right-3 z-20 flex items-center gap-2 bg-black/75 backdrop-blur-xs border border-white/10 rounded-2xl px-3 py-2">
+          <span class="text-[11px] font-bold text-orange-300 whitespace-nowrap">Kupa Baskı Boyutu</span>
+          <input id="mugScaleSlider" type="range" min="30" max="230" value="100" class="w-full accent-[#ff6b00] h-1.5 bg-white/15 rounded-lg cursor-pointer" />
+          <span id="mugScaleVal" class="text-[11px] font-extrabold text-white w-9 text-right">%100</span>
+        </div>
+      </div>
+
+      <!-- 3D Corap Sahnesi -->
+      <div id="stageSock3D" class="hidden relative w-full h-[380px] studio-dark-stage">
+        <div id="sockCanvasContainer" class="w-full h-full"></div>
+        <div class="absolute bottom-2 left-1/2 -translate-x-1/2 z-20 px-3 py-1 rounded-full bg-black/70 border border-white/10 text-[10px] font-bold text-slate-300 whitespace-nowrap pointer-events-none">
+          Tek parmakla döndür &bull; İki parmakla yakınlaştır
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. GORSEL YUKLEME, HD KALITE ARTIRMA, ARKA PLAN SILME VE INDIRME -->
+    <section id="uploadDownloadSection" class="grid grid-cols-2 gap-2">
+      <input type="file" id="fileInput" accept="image/*" class="hidden" />
+      <button type="button" id="uploadBtn" class="py-3.5 px-3 rounded-2xl bg-gradient-to-r from-[#ff6b00] to-amber-500 hover:opacity-95 text-white text-xs font-extrabold shadow-lg flex items-center justify-center gap-1.5 transition active:scale-95">
+        <span>&#128247; Fotoğraf Yükle</span>
+      </button>
+      <button type="button" id="downloadBtn" class="py-3.5 px-3 rounded-2xl bg-[#1a1d26] hover:bg-[#232734] border border-white/15 text-slate-100 text-xs font-extrabold shadow-lg flex items-center justify-center gap-1.5 transition active:scale-95">
+        <span>&#11015;&#65039; Tasarımı İndir</span>
+      </button>
+      <button type="button" id="hdUpscaleBtn" class="hidden py-2.5 px-3 rounded-xl bg-emerald-500/15 border border-emerald-500/35 text-emerald-300 text-[11px] font-extrabold hover:bg-emerald-500/25 transition">
+        &#128142; HD Kalite &amp; Netlik Artır
+      </button>
+      <button type="button" id="removeBgBtn" class="hidden py-2.5 px-3 rounded-xl bg-sky-500/15 border border-sky-500/35 text-sky-300 text-[11px] font-extrabold hover:bg-sky-500/25 transition">
+        &#10024; Arka Planı Temizle
+      </button>
+      <button type="button" id="removeDesignBtn" class="hidden col-span-2 py-2 px-3 rounded-xl bg-rose-500/15 border border-rose-500/35 text-rose-300 text-[11px] font-bold hover:bg-rose-500/25 transition">
+        &#128465;&#65039; Bu Yüzdeki Görseli Kaldır
+      </button>
+    </section>
+
+    <!-- 8. YAZI EKLEME & HAZIR IKON KUTUPHANESI -->
+    <section id="textStickerSection" class="bg-[#14161d] rounded-2xl p-3 border border-white/10 flex flex-col gap-2.5 shadow-lg">
+      <div class="flex items-center justify-between">
+        <span class="text-[11px] font-extrabold text-slate-300">&#9997;&#65039; Sevgiliye Hediye / Özel Tasarım Yazı Ekle</span>
+        <div class="flex items-center gap-2">
+          <span id="textFontSizeBadge" class="text-[11px] font-extrabold text-[#ff6b00]">15px</span>
+          <button type="button" id="clearCustomTextBtn" class="hidden text-[11px] font-bold text-rose-400 hover:underline">Yazıyı Sil</button>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5">
+        <input id="customTextInput" type="text" maxlength="40" placeholder="Örn: Halomera, İsim veya Sevgiliye Hediye Notu..."
+               class="flex-1 px-3 py-2 rounded-xl bg-[#0e1015] border border-white/10 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-[#ff6b00]" />
+        <select id="customTextFont" class="px-2 py-2 rounded-xl bg-[#0e1015] border border-white/10 text-[11px] font-bold text-slate-200 max-w-[125px]">
+          <option value="'Inter', sans-serif">Modern</option>
+          <option value="'Montserrat', sans-serif">Kalın Spor</option>
+          <option value="'Bebas Neue', sans-serif">Afiş / Uzun</option>
+          <option value="'Anton', sans-serif">Blok Güçlü</option>
+          <option value="'Oswald', sans-serif">Manşet</option>
+          <option value="'Rubik Mono One', sans-serif">Geniş Sokak Stili</option>
+          <option value="'Dancing Script', cursive">El Yazısı</option>
+          <option value="'Great Vibes', cursive">Düğün / Kaligrafi</option>
+          <option value="'Alex Brush', cursive">Zarif İmza</option>
+          <option value="'Sacramento', cursive">İnce El Yazısı</option>
+          <option value="'Pacifico', cursive">Akıcı İmza</option>
+          <option value="'Lobster', cursive">Retro El Yazısı</option>
+          <option value="'Kaushan Script', cursive">Fırça Yazısı</option>
+          <option value="'Satisfy', cursive">Romantik Yazı</option>
+          <option value="'Caveat', cursive">Not Defteri</option>
+          <option value="'Shadows Into Light', cursive">El Çizimi</option>
+          <option value="'Permanent Marker', cursive">Marker Kalem</option>
+          <option value="'Playfair Display', serif">Zarif Klasik</option>
+          <option value="'Abril Fatface', serif">Dergi Başlığı</option>
+          <option value="'Cinzel', serif">Sinematik / Antik</option>
+          <option value="'UnifrakturMaguntia', cursive">Gotik / Ortaçağ</option>
+          <option value="'Righteous', sans-serif">Yuvarlak Modern</option>
+          <option value="'Comfortaa', sans-serif">Yumuşak Minimal</option>
+          <option value="'Fredoka', sans-serif">Balon / Sevimli</option>
+          <option value="'Orbitron', sans-serif">Fütüristik / Uzay</option>
+          <option value="'Audiowide', sans-serif">Tekno / Siber</option>
+          <option value="'Press Start 2P', cursive">Piksel / Retro Oyun</option>
+          <option value="'Space Mono', monospace">Daktilo / Kod</option>
+        </select>
+        <input id="customTextColor" type="color" value="#ffffff" title="Yazı Rengi"
+               class="w-9 h-9 rounded-xl bg-[#0e1015] border border-white/10 p-0.5 cursor-pointer" />
+      </div>
+
+      <div class="flex items-center gap-2 bg-[#0e1015] rounded-xl px-2.5 py-2 border border-white/5">
+        <button type="button" id="textSmallerBtn" class="px-2.5 py-1 rounded-lg bg-[#1c1f29] border border-white/10 text-[11px] font-extrabold text-slate-200 hover:border-[#ff6b00]">A-</button>
+        <input id="textSizeSlider" type="range" min="2" max="72" value="15" class="w-full accent-[#ff6b00] h-1.5 bg-white/15 rounded-lg cursor-pointer" />
+        <button type="button" id="textLargerBtn" class="px-2.5 py-1 rounded-lg bg-[#1c1f29] border border-white/10 text-[11px] font-extrabold text-slate-200 hover:border-[#ff6b00]">A+</button>
+      </div>
+
+      <div class="flex items-center justify-between gap-2">
+        <div id="quickTextColors" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5">
+          <span class="text-[10px] font-bold text-slate-400 shrink-0">Renk:</span>
+          <button type="button" data-tcol="#ffffff" class="q-tcol w-5 h-5 rounded-full bg-white border-2 border-[#ff6b00] shrink-0" title="Beyaz"></button>
+          <button type="button" data-tcol="#111111" class="q-tcol w-5 h-5 rounded-full bg-[#111111] border border-white/30 shrink-0" title="Siyah"></button>
+          <button type="button" data-tcol="#3b82f6" class="q-tcol w-5 h-5 rounded-full bg-blue-500 border border-white/20 shrink-0" title="Mavi"></button>
+          <button type="button" data-tcol="#ef4444" class="q-tcol w-5 h-5 rounded-full bg-red-500 border border-white/20 shrink-0" title="Kırmızı"></button>
+          <button type="button" data-tcol="#ff6b00" class="q-tcol w-5 h-5 rounded-full bg-[#ff6b00] border border-white/20 shrink-0" title="Turuncu"></button>
+          <button type="button" data-tcol="#a855f7" class="q-tcol w-5 h-5 rounded-full bg-purple-500 border border-white/20 shrink-0" title="Mor"></button>
+          <button type="button" data-tcol="#eab308" class="q-tcol w-5 h-5 rounded-full bg-yellow-500 border border-white/20 shrink-0" title="Sarı"></button>
+          <button type="button" data-tcol="#22c55e" class="q-tcol w-5 h-5 rounded-full bg-emerald-500 border border-white/20 shrink-0" title="Yeşil"></button>
+        </div>
+        <button type="button" id="toggleTextOutlineBtn" class="shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-[10px] font-extrabold text-slate-300 hover:border-[#ff6b00] transition">
+          Kontur: Açık
+        </button>
+      </div>
+
+      <div class="flex items-center justify-between gap-1.5 pt-0.5">
+        <span class="text-[10px] font-bold text-slate-400 shrink-0">Hazır İkonlar:</span>
+        <div class="flex items-center gap-1.5 overflow-x-auto pb-0.5 no-scrollbar">
+          <button type="button" data-sticker="&#10084;&#65039;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#10084;&#65039;</button>
+          <button type="button" data-sticker="&#128420;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#128420;</button>
+          <button type="button" data-sticker="&#11088;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#11088;</button>
+          <button type="button" data-sticker="&#10024;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#10024;</button>
+          <button type="button" data-sticker="&#128293;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#128293;</button>
+          <button type="button" data-sticker="&#128081;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#128081;</button>
+          <button type="button" data-sticker="&#9889;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#9889;</button>
+          <button type="button" data-sticker="&#127769;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#127769;</button>
+          <button type="button" data-sticker="&#9728;&#65039;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#9728;&#65039;</button>
+          <button type="button" data-sticker="&#129419;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#129419;</button>
+          <button type="button" data-sticker="&#127801;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#127801;</button>
+          <button type="button" data-sticker="&#127925;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#127925;</button>
+          <button type="button" data-sticker="&#128142;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#128142;</button>
+          <button type="button" data-sticker="&#9854;&#65039;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#9854;&#65039;</button>
+          <button type="button" data-sticker="&#129331;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#129331;</button>
+          <button type="button" data-sticker="&#127808;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#127808;</button>
+          <button type="button" data-sticker="&#128640;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#128640;</button>
+          <button type="button" data-sticker="&#128058;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#128058;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. INCE AYAR KONTROL PANELI -->
+    <section id="standardControlBar" class="bg-[#14161d] rounded-2xl p-3 border border-white/10 flex flex-col gap-2.5 shadow-lg">
+      <div class="flex items-center justify-between text-[11px] font-bold text-slate-400">
+        <span>Konum &amp; Boyut Ayarı</span>
+        <span class="text-[#ff6b00]">Görseli veya yazıyı parmağınla sürükle</span>
+      </div>
+      <div class="grid grid-cols-5 gap-1.5">
+        <button type="button" data-act="left" class="ctrl-btn dpad-btn py-2.5 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-extrabold text-white">&#9664;</button>
+        <button type="button" data-act="up" class="ctrl-btn dpad-btn py-2.5 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-extrabold text-white">&#9650;</button>
+        <button type="button" data-act="center" class="ctrl-btn dpad-btn py-2.5 rounded-xl bg-[#ff6b00]/20 border border-[#ff6b00]/40 text-[11px] font-extrabold text-orange-300">Ortala</button>
+        <button type="button" data-act="down" class="ctrl-btn dpad-btn py-2.5 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-extrabold text-white">&#9660;</button>
+        <button type="button" data-act="right" class="ctrl-btn dpad-btn py-2.5 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-extrabold text-white">&#9654;</button>
+      </div>
+      <div class="grid grid-cols-4 gap-1.5">
+        <button type="button" data-act="shrink" class="ctrl-btn dpad-btn py-2.5 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-extrabold text-slate-200">- Küçült</button>
+        <button type="button" data-act="grow" class="ctrl-btn dpad-btn py-2.5 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-extrabold text-slate-200">+ Büyüt</button>
+        <button type="button" data-act="rotL" class="ctrl-btn dpad-btn py-2.5 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-extrabold text-slate-200">&#8634; Sola</button>
+        <button type="button" data-act="rotR" class="ctrl-btn dpad-btn py-2.5 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-extrabold text-slate-200">&#8635; Sağa</button>
+      </div>
+    </section>
+
+    <!-- CORAP KONTROL PANELI -->
+    <section id="sockControlBar" class="hidden bg-[#14161d] rounded-2xl p-3 border border-white/10 flex flex-col gap-2.5 shadow-lg">
+      <div class="flex items-center justify-between gap-1.5">
+        <button type="button" id="sockAutoSpinBtn" class="px-2.5 py-1.5 rounded-xl bg-[#1c1f29] border border-white/10 text-[11px] font-bold text-orange-300">&#128260; Dön</button>
+        <button type="button" id="sockWrap360Btn" data-sockact="wrap360" class="sock-ctrl-btn px-2.5 py-1.5 rounded-xl bg-[#1c1f29] border border-white/10 text-[11px] font-bold text-slate-200">360&deg; Sar: Kapalı</button>
+        <div class="flex gap-1">
+          <button type="button" id="sockCamInBtn" class="w-8 h-7 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-bold">+</button>
+          <button type="button" id="sockCamOutBtn" class="w-8 h-7 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-bold">-</button>
+        </div>
+      </div>
+      <div class="grid grid-cols-6 gap-1.5">
+        <button type="button" data-sockact="left" class="sock-ctrl-btn py-2 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-bold">&#9664;</button>
+        <button type="button" data-sockact="up" class="sock-ctrl-btn py-2 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-bold">&#9650;</button>
+        <button type="button" data-sockact="down" class="sock-ctrl-btn py-2 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-bold">&#9660;</button>
+        <button type="button" data-sockact="right" class="sock-ctrl-btn py-2 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-bold">&#9654;</button>
+        <button type="button" data-sockact="shrink" class="sock-ctrl-btn py-2 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-bold">-</button>
+        <button type="button" data-sockact="grow" class="sock-ctrl-btn py-2 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-bold">+</button>
+      </div>
+    </section>
+
+    <!-- 10. SHOPIER SIPARIS BUTONU -->
+    <button type="button" id="shopierOrderBtn" class="w-full py-4 px-4 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-95 text-white text-sm font-black shadow-xl shadow-emerald-950/50 flex items-center justify-center gap-2 transition active:scale-95">
+      <span id="shopierOrderBtnText">Tişört Baskı İçin Shopier'de Sipariş Ver &rarr;</span>
+    </button>
+
+    <!-- MUSTERI YORUMLARI & SSS -->
+    <section class="bg-[#14161d] rounded-3xl p-3.5 border border-white/10 flex flex-col gap-3 shadow-xl">
+      <div class="grid grid-cols-2 gap-1.5 bg-[#0e1015] p-1 rounded-2xl border border-white/5">
+        <button type="button" data-infotab="reviews" class="info-tab-btn py-2 rounded-xl text-xs font-extrabold bg-[#ff6b00] text-white transition">
+          &#11088; Müşteri Yorumları (4.9)
+        </button>
+        <button type="button" data-infotab="faq" class="info-tab-btn py-2 rounded-xl text-xs font-bold text-slate-300 hover:text-white transition">
+          &#10067; Sıkça Sorulan Sorular
+        </button>
+      </div>
+
+      <div id="reviewsTabContent" class="flex flex-col gap-2.5">
+        <div class="bg-[#0e1015] rounded-2xl p-3 border border-white/5 flex flex-col gap-1.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-extrabold text-white">Batuhan E.</span>
+            <span class="text-[10px] text-amber-400">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <p class="text-[11px] text-slate-300 leading-relaxed">
+            sweatshirtun baskisi asiri iyi cikti kumaş kalitesi de cok guzel elinize saglik
+          </p>
+          <img src="https://i.hizliresim.com/u8nsgcfo.jpg"
+               data-fallbacks="https://i.hizliresim.com/u8nsgcfo.png,https://i.hizliresim.com/u8nsgcfo.webp"
+               alt="Batuhan E. Baskılı Sweatshirt Sipariş Fotoğrafı"
+               referrerpolicy="no-referrer"
+               class="review-photo-img w-20 h-20 rounded-xl object-cover border border-white/15 mt-1" />
+        </div>
+
+        <div class="bg-[#0e1015] rounded-2xl p-3 border border-white/5 flex flex-col gap-1.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-extrabold text-white">Furkan K.</span>
+            <span class="text-[10px] text-amber-400">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <p class="text-[11px] text-slate-300 leading-relaxed">
+            dukkanimiz icin toplu tisort yaptirdik hem siyah hem beyaz aldim baskilar tertemiz hizli kargolandi tesekkurler
+          </p>
+          <img src="https://i.hizliresim.com/5hcgbacj.jpg"
+               data-fallbacks="https://i.hizliresim.com/5hcgbacj.png,https://i.hizliresim.com/5hcgbacj.webp"
+               alt="Furkan K. Toplu Tişört Baskı Sipariş Fotoğrafı"
+               referrerpolicy="no-referrer"
+               class="review-photo-img w-20 h-20 rounded-xl object-cover border border-white/15 mt-1" />
+        </div>
+
+        <div class="bg-[#0e1015] rounded-2xl p-3 border border-white/5 flex flex-col gap-1.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-extrabold text-white">Merve T.</span>
+            <span class="text-[10px] text-amber-400">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <p class="text-[11px] text-slate-300 leading-relaxed">
+            cok ilgililer gercekten siparis oncesi her soruma sabirla cevap verdiler isini layikiyla yapiyorlar tisort bayagi kaliteli
+          </p>
+        </div>
+
+        <div class="bg-[#0e1015] rounded-2xl p-3 border border-white/5 flex flex-col gap-1.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-extrabold text-white">Emre Y.</span>
+            <span class="text-[10px] text-amber-400">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <p class="text-[11px] text-slate-300 leading-relaxed">
+            sevgilime hediye kupa ve corap aldim urunler cok kaliteli cikti paketleme ozenliydi herkese gonul rahatligiyla oneririm
+          </p>
+        </div>
+
+        <div class="bg-[#0e1015] rounded-2xl p-3 border border-white/5 flex flex-col gap-1.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-extrabold text-white">Selin D.</span>
+            <span class="text-[10px] text-amber-400">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <p class="text-[11px] text-slate-300 leading-relaxed">
+            tasarim asamansinda baya ilgili davrandilar istedigim gibi oldu kumas dokusu yumusak baski canli isini layikiyla yapan nadir yerlerden
+          </p>
+        </div>
+
+        <div class="bg-[#0e1015] rounded-2xl p-3 border border-white/5 flex flex-col gap-1.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-extrabold text-white">Kerem A.</span>
+            <span class="text-[10px] text-amber-400">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <p class="text-[11px] text-slate-300 leading-relaxed">
+            ikinci siparisim urunler cok kaliteli geliyor yikamada hic bozulma olmadi hem ilgili ekip hem guzel iscilik sagolun
+          </p>
+        </div>
+      </div>
+
+      <div id="faqTabContent" class="hidden flex flex-col gap-2">
+        <div class="faq-item bg-[#0e1015] rounded-2xl border border-white/5 overflow-hidden">
+          <button type="button" class="faq-toggle w-full px-3.5 py-3 flex items-center justify-between text-left text-xs font-bold text-white">
+            <span>Tişört baskı, baskılı sweatshirt ve kupa baskı siparişleri kaç günde kargoya verilir?</span>
+            <span class="faq-icon text-[#ff6b00] font-black text-sm">+</span>
+          </button>
+          <div class="faq-body hidden px-3.5 pb-3 text-[11px] text-slate-400 leading-relaxed">
+            Halomera özel tasarım ürünlerimiz; tişört tasarım, tişört baskı, baskılı sweatshirt, kupa baskı ve sevgiliye hediye siparişlerinde genellikle 1-3 iş günü içerisinde hazırlanıp kargoya teslim edilir.
+          </div>
+        </div>
+        <div class="faq-item bg-[#0e1015] rounded-2xl border border-white/5 overflow-hidden">
+          <button type="button" class="faq-toggle w-full px-3.5 py-3 flex items-center justify-between text-left text-xs font-bold text-white">
+            <span>Baskılar yıkamada çıkar mı?</span>
+            <span class="faq-icon text-[#ff6b00] font-black text-sm">+</span>
+          </button>
+          <div class="faq-body hidden px-3.5 pb-3 text-[11px] text-slate-400 leading-relaxed">
+            Ürünleri ters çevirip 30 derecede yıkadığınızda tişört baskı ve baskılı sweatshirt tasarımlarımız uzun süre canlılığını korur.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. SOSYAL MEDYA & MAGAZA QR KARTI -->
+    <section id="qrCardSection" class="bg-[#14161d] rounded-3xl p-3.5 border border-white/10 flex flex-col gap-3 shadow-xl">
+      <div class="grid grid-cols-3 gap-1.5 bg-[#0e1015] p-1 rounded-2xl border border-white/5">
+        <button type="button" data-qrtab="trendyol" class="qr-tab-btn py-2 px-2 rounded-xl text-xs font-extrabold bg-[#ff6b00] text-white shadow-sm flex items-center justify-center gap-1.5 transition">
+          <span>Trendyol</span>
+        </button>
+        <button type="button" data-qrtab="instagram" class="qr-tab-btn py-2 px-2 rounded-xl text-xs font-bold text-slate-300 hover:text-white flex items-center justify-center gap-1.5 transition">
+          <span>Instagram</span>
+        </button>
+        <button type="button" data-qrtab="whatsapp" class="qr-tab-btn py-2 px-2 rounded-xl text-xs font-bold text-slate-300 hover:text-white flex items-center justify-center gap-1.5 transition">
+          <span>WhatsApp</span>
+        </button>
+      </div>
+
+      <div class="flex items-center gap-3.5 bg-[#0e1015] rounded-2xl p-3 border border-white/5">
+        <div class="w-24 h-24 rounded-2xl bg-white p-1.5 shrink-0 flex items-center justify-center shadow">
+          <img id="qrCodeImg"
+               src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&margin=4&color=0f172a&bgcolor=ffffff&data=https%3A%2F%2Fty.gl%2F7rfygerdnhjs6"
+               alt="Halomera Trendyol QR Kod"
+               class="w-full h-full object-contain" />
+        </div>
+        <div class="flex flex-col gap-1.5 flex-1">
+          <span id="qrPlatformBadge" class="self-start px-2.5 py-0.5 rounded-full bg-[#ff6b00]/20 border border-[#ff6b00]/35 text-[10px] font-extrabold text-orange-300">
+            Trendyol Mağazamız
+          </span>
+          <h3 id="qrTitle" class="text-sm font-extrabold text-white">Halomera Trendyol</h3>
+          <p id="qrDesc" class="text-[11px] text-slate-400 leading-snug">
+            Telefon kameranızla QR kodu okutarak Halomera özel tasarım, tişört baskı, baskılı sweatshirt ve sevgiliye hediye ürünlerine ulaşabilirsiniz.
+          </p>
+          <a id="qrActionLink" href="https://ty.gl/7rfygerdnhjs6" target="_blank" rel="noopener noreferrer"
+             class="mt-1 py-2 px-3 rounded-xl bg-[#ff6b00] hover:bg-orange-600 text-white text-xs font-extrabold text-center transition active:scale-95">
+            Mağazaya Git &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEO UYUMLU HIZLI KATEGORI & ARAMA OZETI -->
+    <section class="bg-[#14161d] rounded-2xl p-3.5 border border-white/10 text-[11px] text-slate-400 leading-relaxed">
+      <h2 class="text-xs font-extrabold text-slate-200 mb-1.5">
+        Halomera Kişiye Özel Baskı ve Tasarım Stüdyosu
+      </h2>
+      <p>
+        Kendi fotoğrafını veya yazını yükleyerek canlı önizlemeyle <strong>kişiye özel tişört baskı</strong>,
+        <strong>kendi tişörtünü tasarla</strong>, <strong>baskılı sweatshirt</strong>,
+        <strong>fotoğraflı kupa bardak</strong> ve <strong>kişiye özel çorap baskı</strong> siparişi verebilirsin.
+        <strong>Sevgiliye hediye</strong>, arkadaşa doğum günü hediyesi veya ekip/firma için
+        <strong>toplu tişört ve sweatshirt baskı</strong> seçenekleri tek sayfada.
+      </p>
+    </section>
+
+    <div class="flex items-center justify-between px-2 pt-1 text-[11px] text-slate-500">
+      <span>&copy; 2026 Halomera Özel Tasarım &bull; Tişört Baskı, Baskılı Sweatshirt, Kupa Baskı, Sevgiliye Hediye</span>
+      <button type="button" id="openAdminLoginBtn" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/10 text-slate-400 hover:text-white font-semibold transition">
+        &#128274; Yönetici Paneli
+      </button>
+    </div>
+
+  </div>
+
+  <!-- YONETICI GIRIS PENCERESI -->
+  <div id="adminLoginModal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="w-full max-w-xs bg-[#161922] border border-white/15 rounded-3xl p-5 shadow-2xl flex flex-col gap-3">
+      <div class="flex items-center justify-between">
+        <span class="text-xs font-extrabold text-[#ff6b00]">&#128274; Yönetici Girişi</span>
+        <button type="button" id="closeAdminLoginBtn" class="w-7 h-7 rounded-full bg-white/5 text-slate-300 text-xs font-bold">&#10005;</button>
+      </div>
+      <p class="text-[11px] text-slate-400">Halomera Mağaza &amp; Sipariş Yönetim Paneli</p>
+      <div class="relative w-full">
+        <input id="adminPassInput" type="password" placeholder="Yönetici Şifresi"
+               class="w-full pl-3.5 pr-10 py-2.5 rounded-xl bg-[#0e1015] border border-white/15 text-xs text-white focus:outline-none focus:border-[#ff6b00]" />
+        <button type="button" id="toggleAdminPassBtn" aria-label="Şifreyi Göster"
+                class="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white text-sm px-1">
+          &#128065;
+        </button>
+      </div>
+      <button type="button" id="submitAdminLoginBtn" class="w-full py-2.5 rounded-xl bg-[#ff6b00] hover:bg-orange-600 text-white text-xs font-extrabold transition">
+        Giriş Yap
+      </button>
+    </div>
+  </div>
+
+  <!-- YONETICI PANELI -->
+  <div id="adminDashboardView" class="hidden max-w-md mx-auto px-3 pt-4 pb-10 flex flex-col gap-3">
+    <div class="bg-[#161922] rounded-3xl border border-[#ff6b00]/30 p-4 flex items-center justify-between shadow-xl">
+      <div>
+        <span class="text-[10px] font-extrabold uppercase tracking-wider text-[#ff6b00]">Halomera Kontrol Merkezi</span>
+        <h2 class="text-base font-black text-white">Yönetici Paneli</h2>
+      </div>
+      <button type="button" id="exitAdminBtn" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold text-white">
+        &larr; Siteye Dön
+      </button>
+    </div>
+
+    <div class="bg-[#14161d] rounded-3xl border border-white/10 p-4 flex flex-col gap-2.5 shadow-lg">
+      <h3 class="text-xs font-extrabold text-slate-300">&#128230; Gelen Siparişler ve Müşteri Tasarımları</h3>
+      <p class="text-[11px] text-slate-400 leading-relaxed">
+        Müşteriler ödemeyi tamamladığında yükledikleri <strong>Mockup Önizleme</strong> ve <strong>Orijinal Baskı Dosyası</strong> doğrudan <strong>Shopier Siparişlerim</strong> ekranında görünür.
+      </p>
+      <a id="adminShopierPanelLink" href="https://www.shopier.com/m/orders.php" target="_blank" rel="noopener noreferrer"
+         class="w-full py-3 px-4 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 text-white text-xs font-black text-center shadow-lg transition active:scale-95">
+        Shopier Siparişlerini Aç &rarr;
+      </a>
+      <a id="adminShopierStoreLink" href="https://www.shopier.com/halomeraa_" target="_blank" rel="noopener noreferrer"
+         class="w-full py-2.5 px-4 rounded-2xl bg-[#1c1f29] border border-white/10 text-slate-200 text-xs font-bold text-center transition">
+        Mağaza Vitrinini Görüntüle &rarr;
+      </a>
+    </div>
+
+    <div class="bg-[#14161d] rounded-3xl border border-white/10 p-4 flex flex-col gap-2.5 shadow-lg">
+      <h3 class="text-xs font-extrabold text-orange-300">&#128279; Shopier &amp; Popüler Tasarım Ayarları</h3>
+      <div class="flex flex-col gap-2 text-xs">
+        <label class="flex flex-col gap-1">
+          <span class="text-[11px] text-slate-400">Tişört Baskı Linki</span>
+          <input id="cfgLinkTshirt" type="url" class="px-3 py-2 rounded-xl bg-[#0e1015] border border-white/10 text-white text-xs" />
+        </label>
+        <label class="flex flex-col gap-1">
+          <span class="text-[11px] text-slate-400">Baskılı Sweatshirt Linki</span>
+          <input id="cfgLinkSweatshirt" type="url" class="px-3 py-2 rounded-xl bg-[#0e1015] border border-white/10 text-white text-xs" />
+        </label>
+        <label class="flex flex-col gap-1">
+          <span class="text-[11px] text-slate-400">Kupa Baskı Linki</span>
+          <input id="cfgLinkMug" type="url" class="px-3 py-2 rounded-xl bg-[#0e1015] border border-white/10 text-white text-xs" />
+        </label>
+        <label class="flex flex-col gap-1">
+          <span class="text-[11px] text-slate-400">Çorap Linki</span>
+          <input id="cfgLinkSock" type="url" class="px-3 py-2 rounded-xl bg-[#0e1015] border border-white/10 text-white text-xs" />
+        </label>
+        <label class="flex flex-col gap-1">
+          <span class="text-[11px] text-orange-300">Popüler Tasarım Başlığı</span>
+          <input id="cfgTitlePopular" type="text" class="px-3 py-2 rounded-xl bg-[#0e1015] border border-[#ff6b00]/30 text-white text-xs" />
+        </label>
+        <label class="flex flex-col gap-1">
+          <span class="text-[11px] text-orange-300">Popüler Tasarım Shopier Linki</span>
+          <input id="cfgLinkPopular" type="url" class="px-3 py-2 rounded-xl bg-[#0e1015] border border-[#ff6b00]/30 text-white text-xs" />
+        </label>
+        <label class="flex flex-col gap-1">
+          <span class="text-[11px] text-orange-300">Popüler Tasarım Görsel Linki (.jpg/.png)</span>
+          <input id="cfgImgPopular" type="text" placeholder="https://i.hizliresim.com/m9labta2.jpg" class="px-3 py-2 rounded-xl bg-[#0e1015] border border-[#ff6b00]/30 text-white text-xs" />
+        </label>
+        <div class="flex flex-col gap-1">
+          <span class="text-[11px] text-orange-300">Veya Cihazdan Popüler Tasarım Görseli Yükle</span>
+          <input id="cfgImgPopularFile" type="file" accept="image/*" class="text-[11px] text-slate-300 file:mr-2 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:bg-[#ff6b00]/20 file:text-orange-300 file:font-bold" />
+        </div>
+        <button type="button" id="saveShopierLinksBtn" class="mt-1 py-2.5 rounded-xl bg-[#ff6b00] hover:bg-orange-600 text-white text-xs font-extrabold transition">
+          Ayarları Kaydet
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TASARIM INDIRME + SHOPIER SIPARIS PENCERESI -->
+  <div id="orderModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="w-full max-w-sm bg-[#161922] border border-white/15 rounded-3xl p-5 shadow-2xl flex flex-col gap-3">
+      <div class="flex items-center justify-between">
+        <span class="px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-500/35 text-emerald-300 text-[11px] font-extrabold">
+          &#10004; Halomera Özel Tasarımınız Hazır
+        </span>
+        <button type="button" id="closeOrderModalBtn" class="w-8 h-8 rounded-full bg-white/5 hover:bg-white/15 text-slate-300 text-sm font-bold flex items-center justify-center">
+          &#10005;
+        </button>
+      </div>
+
+      <h3 class="text-base font-black text-white leading-snug">
+        Siparişinizi 2 Adımda Tamamlayın
+      </h3>
+
+      <div class="rounded-2xl bg-[#0e1015] border border-[#ff6b00]/35 p-3 text-xs flex flex-col gap-1.5">
+        <div id="modalSummaryBox" class="flex flex-col gap-1 text-orange-200 font-bold"></div>
+        <button type="button" id="copySummaryBtn" class="self-start mt-1 px-2.5 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-[10px] font-extrabold text-orange-300 transition">
+          &#128203; Tasarım Özetini Kopyala
+        </button>
+      </div>
+
+      <div class="rounded-2xl bg-[#ff6b00]/10 border border-[#ff6b00]/30 p-3 text-[11px] text-slate-200 leading-relaxed flex flex-col gap-1.5">
+        <div>
+          <strong>1. ADIM:</strong> Aşağıdaki butondan hem <strong>Mockup Önizleme</strong> hem de <strong>Orijinal Baskı Dosyasını</strong> tek tıkla indirin.
+        </div>
+        <div class="text-orange-300 font-black uppercase tracking-wide">
+          2. ADIM: ÖNCE SHOPIER ÜZERİNDEN SİPARİŞ VERİN, ARDINDAN SİPARİŞ SONRASI DOSYA YÜKLEME ALANINDAN İNDİRDİĞİNİZ DOSYALARI YÜKLEYİN.
+        </div>
+      </div>
+
+      <button type="button" id="modalDownloadBothBtn"
+              class="w-full py-3.5 px-4 rounded-2xl bg-gradient-to-r from-[#ff6b00] to-amber-500 hover:opacity-95 text-white text-xs font-black text-center shadow-lg transition active:scale-95">
+        1. Adım: İkisini Birden İndir (Mockup + Orijinal) &#11015;&#65039;
+      </button>
+
+      <a id="modalShopierBtn" href="https://www.shopier.com/halomeraa_" target="_blank" rel="noopener noreferrer"
+         class="w-full py-3.5 px-4 rounded-2xl bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-black text-center shadow-lg transition active:scale-95">
+        <span id="modalShopierBtnText">2. Adım: Shopier'e Git &amp; Ödeme Sonrası Yükle &rarr;</span>
+      </a>
+
+      <div class="flex items-center justify-between gap-2 rounded-2xl bg-[#0e1015] border border-white/10 px-3 py-2">
+        <span id="modalShopierUrlPreview" class="text-[11px] text-slate-300 truncate select-all">https://www.shopier.com/halomeraa_</span>
+        <button type="button" id="copyShopierUrlBtn" class="shrink-0 px-2.5 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-[11px] font-extrabold text-orange-300 transition">
+          Linki Kopyala
+        </button>
+      </div>
+
+      <a id="modalWhatsappBtn" href="https://wa.me/905384701042" target="_blank" rel="noopener noreferrer"
+         class="w-full py-2.5 px-4 rounded-2xl bg-[#1c1f29] border border-emerald-500/35 text-emerald-300 hover:text-white text-[11px] font-bold text-center transition">
+        &#128172; Seçili Tasarım Notuyla WhatsApp'a Gönder (0538 470 1042)
+      </a>
+    </div>
+  </div>
+
+  <!-- ACILIS BANNERI (POP-UP) -->
+  <div id="welcomeBannerModal" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="relative w-full max-w-sm bg-[#161922] border border-[#ff6b00]/45 rounded-3xl overflow-hidden shadow-2xl flex flex-col">
+      <button type="button" id="closeWelcomeBannerBtn" aria-label="Kapat"
+              class="absolute top-2.5 right-2.5 z-10 w-8 h-8 rounded-full bg-black/75 hover:bg-black text-white text-sm font-black flex items-center justify-center border border-white/20 shadow-lg transition">
+        &#10005;
+      </button>
+      <img id="welcomeBannerImg"
+           src="https://i.hizliresim.com/fbr5djech.jpg"
+           data-fallbacks="https://i.hizliresim.com/fbr5djech.png,https://i.hizliresim.com/fbr5djech.webp"
+           alt="Halomera Özel Tasarım, Tişört Baskı, Baskılı Sweatshirt, Kupa Baskı ve Sevgiliye Hediye"
+           referrerpolicy="no-referrer"
+           class="review-photo-img w-full max-h-[68vh] object-contain bg-black" />
+      <div class="p-3 bg-[#14161d] border-t border-white/10 flex flex-col gap-2">
+        <button type="button" id="welcomeBannerPopularBtn"
+                class="w-full py-3 px-4 rounded-2xl bg-gradient-to-r from-[#ff6b00] to-amber-500 hover:opacity-95 text-white text-xs font-black shadow-lg transition active:scale-95">
+          Popüler Tasarımları Gör &rarr;
+        </button>
+        <button type="button" id="welcomeBannerCloseTextBtn"
+                class="w-full py-2 rounded-xl bg-white/5 hover:bg-white/10 text-slate-300 text-[11px] font-bold transition">
+          Kapat ve Tasarıma Başla
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toastMsg" class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-[#181b24]/95 border border-[#ff6b00]/40 text-white text-xs font-extrabold shadow-2xl whitespace-nowrap"></div>
+
+  <script>
+    // Renk paleti ve varsayilan Shopier baglantilari
+    const COLOR_PALETTE = {
+      black: { name: 'Siyah', fill: '#17191e', shade: '#0e1014', stroke: '#2b2f38', hex: 0x16181d, innerHex: 0x0f1115 },
+      white: { name: 'Beyaz', fill: '#f5f6f8', shade: '#e5e7eb', stroke: '#d1d5db', hex: 0xf8fafc, innerHex: 0xe2e8f0 }
+    };
+
+    const POPULAR_IMG_CANDIDATES = [
+      'https://i.hizliresim.com/m9labta2.jpg',
+      'https://i.hizliresim.com/m9labta2.png',
+      'https://i.hizliresim.com/m9labta2.webp',
+      'https://i.hizliresim.com/m9labta.jpg'
+    ];
+
+    const DEFAULT_SHOPIER_LINKS = {
+      tshirt: "https://www.shopier.com/halomeraa_",
+      sweatshirt: "https://www.shopier.com/halomeraa_/54369333",
+      sweatshirtWhite: "https://www.shopier.com/halomeraa_/54369313",
+      mug3d: "https://www.shopier.com/halomeraa_/54368717",
+      sock3d: "https://www.shopier.com/halomeraa_/54368795",
+      popular: "https://www.shopier.com/halomeraa_/46056174",
+      popularTitle: "B\u00fcy\u00fck Dilli D\u00fc\u015f\u00fcnen Adam",
+      popularImg: "https://i.hizliresim.com/m9labta2.jpg"
+    };
+
+    let storedLinks = {};
+    try {
+      storedLinks = JSON.parse(localStorage.getItem('halomera_shopier_links') || '{}');
+    } catch (_) {}
+
+    const SHOPIER_LINKS = {
+      tshirt: { label: "Ti\u015f\u00f6rt Bask\u0131 \u0130\u00e7in Shopier'de Sipari\u015f Ver \u2192", url: storedLinks.tshirt || DEFAULT_SHOPIER_LINKS.tshirt },
+      sweatshirt: { label: "Bask\u0131l\u0131 Sweatshirt \u0130\u00e7in Shopier'de Sipari\u015f Ver \u2192", url: storedLinks.sweatshirt || DEFAULT_SHOPIER_LINKS.sweatshirt },
+      mug3d: { label: "Kupa Bask\u0131 \u0130\u00e7in Shopier'de Sipari\u015f Ver \u2192", url: storedLinks.mug3d || DEFAULT_SHOPIER_LINKS.mug3d },
+      sock3d: { label: "\u00c7orap \u0130\u00e7in Shopier'de Sipari\u015f Ver \u2192", url: storedLinks.sock3d || DEFAULT_SHOPIER_LINKS.sock3d },
+      popular: {
+        label: "\u00d6zel Tasar\u0131m \u0130\u00e7in Shopier'de Sipari\u015f Ver \u2192",
+        url: storedLinks.popular || DEFAULT_SHOPIER_LINKS.popular,
+        title: storedLinks.popularTitle || DEFAULT_SHOPIER_LINKS.popularTitle,
+        img: storedLinks.popularImg || DEFAULT_SHOPIER_LINKS.popularImg
+      },
+      bulk: {
+        label: "Toplu Ti\u015f\u00f6rt Bask\u0131 & Bask\u0131l\u0131 Sweatshirt Teklifi Al \u2192",
+        url: "https://wa.me/905384701042"
+      }
+    };
+
+    const CUSTOM_MOCKUPS = {
+      tshirt: {
+        black: {
+          front: ['https://i.hizliresim.com/guytacyy.jpg', 'https://i.hizliresim.com/guytacyy.png', 'https://i.hizliresim.com/guytacyy.webp', 'https://i.hizliresim.com/guytacy.jpg'],
+          back: ['https://i.hizliresim.com/x39vzovc.jpg', 'https://i.hizliresim.com/x39vzovc.png', 'https://i.hizliresim.com/x39vzovc.webp', 'https://i.hizliresim.com/x39vzov.jpg']
+        },
+        white: {
+          front: ['https://i.hizliresim.com/uzpjexoy.jpg', 'https://i.hizliresim.com/uzpjexoy.png', 'https://i.hizliresim.com/uzpjexoy.webp', 'https://i.hizliresim.com/uzpjexo.jpg'],
+          back: ['https://i.hizliresim.com/l56ntzqc.jpg', 'https://i.hizliresim.com/l56ntzqc.png', 'https://i.hizliresim.com/l56ntzqc.webp', 'https://i.hizliresim.com/l56ntzq.jpg']
+        }
+      },
+      sweatshirt: {
+        black: {
+          front: ['https://i.hizliresim.com/5osjywfe.jpg', 'https://i.hizliresim.com/5osjywfe.png', 'https://i.hizliresim.com/5osjywfe.webp', 'https://i.hizliresim.com/5osjywf.jpg'],
+          back: ['https://i.hizliresim.com/x775aok8.jpg', 'https://i.hizliresim.com/x775aok8.png', 'https://i.hizliresim.com/x775aok8.webp', 'https://i.hizliresim.com/x775aok.jpg']
+        },
+        white: {
+          front: ['https://i.hizliresim.com/yjopmffq.jpg', 'https://i.hizliresim.com/yjopmffq.png', 'https://i.hizliresim.com/yjopmffq.webp', 'https://i.hizliresim.com/yjopmff.jpg'],
+          back: ['https://i.hizliresim.com/k6jcgmfb.jpg', 'https://i.hizliresim.com/k6jcgmfb.png', 'https://i.hizliresim.com/k6jcgmfb.webp', 'https://i.hizliresim.com/k6jcgmf.jpg']
+        }
+      }
+    };
+
+    const WHATSAPP_NUMBER = '905384701042';
+
+    const QR_PLATFORMS = {
+      trendyol: {
+        badge: 'Trendyol Mağazamız',
+        title: 'Halomera Trendyol',
+        desc: 'Telefon kameranızla QR kodu okutarak Halomera özel tasarım, tişört baskı, baskılı sweatshirt ve sevgiliye hediye ürünlerine ulaşabilirsiniz.',
+        btnText: 'Mağazaya Git →',
+        url: 'https://ty.gl/7rfygerdnhjs6',
+        qr: 'https://api.qrserver.com/v1/create-qr-code/?size=220x220&margin=4&color=0f172a&bgcolor=ffffff&data=https%3A%2F%2Fty.gl%2F7rfygerdnhjs6'
+      },
+      instagram: {
+        badge: 'Instagram Hesabımız',
+        title: '@halomera_',
+        desc: 'Halomera özel tasarım tişört baskı, baskılı sweatshirt, kupa baskı ve sevgiliye hediye modellerimizi Instagram\'da inceleyin.',
+        btnText: 'Instagram\'a Git →',
+        url: 'https://www.instagram.com/halomera_?hvrq=MTM0YW5xcWp0Nzlodw==',
+        qr: 'https://api.qrserver.com/v1/create-qr-code/?size=220x220&margin=4&color=0f172a&bgcolor=ffffff&data=https%3A%2F%2Fwww.instagram.com%2Fhalomera_%3Fhvrq%3DMTM0YW5xcWp0Nzlodw%3D%3D'
+      },
+      whatsapp: {
+        badge: 'WhatsApp Sipariş Hattı',
+        title: '0538 470 1042',
+        desc: 'Özel tasarım tişört tasarım, tişört baskı, baskılı sweatshirt, kupa baskı ve sevgiliye hediye taleplerinizi WhatsApp\'tan iletin.',
+        btnText: 'WhatsApp\'tan Yaz →',
+        url: 'https://wa.me/905384701042',
+        qr: 'https://api.qrserver.com/v1/create-qr-code/?size=220x220&margin=4&color=0f172a&bgcolor=ffffff&data=https%3A%2F%2Fwa.me%2F905384701042'
+      }
+    };
+
+    const PRINT_ZONES = {
+      tshirt: {
+        front: { left: 32, top: 27, width: 36, height: 46 },
+        back:  { left: 32, top: 25, width: 36, height: 48 }
+      },
+      sweatshirt: {
+        front: { left: 33, top: 32, width: 34, height: 39 },
+        back:  { left: 32, top: 29, width: 36, height: 43 }
+      }
+    };
+
+    const UNIT_PRICES = {
+      tshirt: 900,
+      sweatshirt: 1400
+    };
+
+    const state = {
+      product: 'tshirt',
+      color: 'black',
+      side: 'front',
+      size: 'M',
+      customText: '',
+      customTextFont: "'Inter', sans-serif",
+      customTextColor: '#ffffff',
+      customTextSize: 15,
+      customTextOutline: true,
+      textPos2D: { x: 0, y: 42 },
+      mugAutoSpin: false,
+      sockAutoSpin: false,
+      sockMode: 'pair',
+      sockWrap360: false,
+      lastSummaryPlain: '',
+      designs: {
+        tshirt: {
+          front: { src: null, rawFile: null, img: null, x: 0, y: -12, scale: 0.42, rot: 0 },
+          back:  { src: null, rawFile: null, img: null, x: 0, y: -12, scale: 0.42, rot: 0 }
+        },
+        sweatshirt: {
+          front: { src: null, rawFile: null, img: null, x: 0, y: -8, scale: 0.40, rot: 0 },
+          back:  { src: null, rawFile: null, img: null, x: 0, y: -8, scale: 0.40, rot: 0 }
+        },
+        mug3d: { src: null, rawFile: null, img: null, u: 0.5, v: 0.52, scale: 1.0, rot: 0 },
+        sock3d: { src: null, rawFile: null, img: null, x: 0.5, y: 0.36, scale: 1.0 }
+      }
+    };
+
+    // Bilgilendirme bildirimi
+    function showToast(msg) {
+      const el = document.getElementById('toastMsg');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(el._timer);
+      el._timer = setTimeout(() => el.classList.add('hidden'), 2600);
+    }
+
+    // Panoya kopyalama yardimcisi
+    function copyTextFallback(text, successMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (_) {
+        showToast('Kopyalama başarısız oldu.');
+      }
+      document.body.removeChild(ta);
+    }
+
+    // Ag baglantisi kesildiginde veya mockup yuklenene kadar kullanilan yedek urun silueti
+    const fallbackGarmentCache = {};
+    function buildGarmentDataUri(prod, colorKey, side) {
+      const key = `${prod}_${colorKey}_${side}`;
+      if (fallbackGarmentCache[key]) return fallbackGarmentCache[key];
+
+      const c = document.createElement('canvas');
+      c.width = 800;
+      c.height = 900;
+      const ctx = c.getContext('2d');
+      const isWhite = colorKey === 'white';
+      const fill = isWhite ? '#f8fafc' : '#14161b';
+      const shade = isWhite ? '#e2e8f0' : '#090a0d';
+      const stroke = isWhite ? '#cbd5e1' : '#2d313d';
+
+      ctx.clearRect(0, 0, 800, 900);
+      ctx.save();
+      ctx.shadowColor = 'rgba(0,0,0,0.22)';
+      ctx.shadowBlur = 32;
+      ctx.shadowOffsetY = 14;
+
+      const grad = ctx.createLinearGradient(160, 80, 640, 820);
+      grad.addColorStop(0, isWhite ? '#ffffff' : '#1e2129');
+      grad.addColorStop(0.55, fill);
+      grad.addColorStop(1, shade);
+      ctx.fillStyle = grad;
+      ctx.strokeStyle = stroke;
+      ctx.lineWidth = 3;
+
+      ctx.beginPath();
+      if (prod === 'sweatshirt') {
+        ctx.moveTo(315, 95);
+        ctx.quadraticCurveTo(400, side === 'front' ? 148 : 112, 485, 95);
+        ctx.lineTo(615, 132);
+        ctx.lineTo(745, 650);
+        ctx.lineTo(672, 668);
+        ctx.lineTo(590, 325);
+        ctx.lineTo(590, 810);
+        ctx.lineTo(210, 810);
+        ctx.lineTo(210, 325);
+        ctx.lineTo(128, 668);
+        ctx.lineTo(55, 650);
+        ctx.lineTo(185, 132);
+      } else {
+        ctx.moveTo(318, 88);
+        ctx.quadraticCurveTo(400, side === 'front' ? 146 : 108, 482, 88);
+        ctx.lineTo(605, 125);
+        ctx.lineTo(740, 325);
+        ctx.lineTo(645, 385);
+        ctx.lineTo(585, 300);
+        ctx.lineTo(585, 810);
+        ctx.lineTo(215, 810);
+        ctx.lineTo(215, 300);
+        ctx.lineTo(155, 385);
+        ctx.lineTo(60, 325);
+        ctx.lineTo(195, 125);
+      }
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+      ctx.restore();
+
+      const uri = c.toDataURL('image/png');
+      fallbackGarmentCache[key] = uri;
+      return uri;
+    }
+
+    function loadPopularCardImage() {
+      const popCardImg = document.getElementById('popularCardImg');
+      if (!popCardImg) return;
+      const primary = SHOPIER_LINKS.popular.img || DEFAULT_SHOPIER_LINKS.popularImg;
+      const list = [primary, ...POPULAR_IMG_CANDIDATES.filter(u => u !== primary)];
+      let idx = 0;
+
+      function tryNext() {
+        if (idx >= list.length) {
+          popCardImg.src = buildGarmentDataUri('tshirt', 'black', 'front');
+          return;
+        }
+        const url = list[idx++];
+        if (url.startsWith('data:')) {
+          popCardImg.src = url;
+          return;
+        }
+        const testImg = new Image();
+        testImg.referrerPolicy = 'no-referrer';
+        testImg.onload = () => { popCardImg.src = url; };
+        testImg.onerror = () => tryNext();
+        testImg.src = url;
+      }
+      tryNext();
+    }
+
+    function getActive2DDesign() {
+      return (state.product === 'tshirt' || state.product === 'sweatshirt')
+        ? state.designs[state.product][state.side]
+        : null;
+    }
+
+    function getCurrentDesignTarget() {
+      if (state.product === 'tshirt' || state.product === 'sweatshirt') return state.designs[state.product][state.side];
+      if (state.product === 'mug3d') return state.designs.mug3d;
+      if (state.product === 'sock3d') return state.designs.sock3d;
+      return null;
+    }
+
+    function updateActionButtonsVisibility(hasDesign) {
+      document.getElementById('hdUpscaleBtn').classList.toggle('hidden', !hasDesign);
+      document.getElementById('removeBgBtn').classList.toggle('hidden', !hasDesign);
+      document.getElementById('removeDesignBtn').classList.toggle('hidden', !hasDesign);
+    }
+
+    function checkImageQualityWarning(img) {
+      const banner = document.getElementById('qualityWarningBanner');
+      if (!banner) return;
+      if (!img) {
+        banner.classList.add('hidden');
+        return;
+      }
+      const w = img.naturalWidth || img.width || 0;
+      const h = img.naturalHeight || img.height || 0;
+      if (w > 0 && h > 0 && (w < 800 || h < 800)) {
+        document.getElementById('qualityWarningText').textContent =
+          `Düşük çözünürlük (${w}x${h} px): Baskı netliğini artırabilirsiniz.`;
+        banner.classList.remove('hidden');
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    function updatePriceAndSizeUI() {
+      const sizeSection = document.getElementById('sizePriceSection');
+      const isApparel = state.product === 'tshirt' || state.product === 'sweatshirt';
+      sizeSection.classList.toggle('hidden', !isApparel);
+      if (isApparel) {
+        const priceEl = document.getElementById('unitPriceLabel');
+        if (priceEl && UNIT_PRICES[state.product]) {
+          priceEl.textContent = `${UNIT_PRICES[state.product].toLocaleString('tr-TR')} TL`;
+        }
+      }
+    }
+
+    function getTextOutlineShadow(colorHex) {
+      if (!state.customTextOutline) return 'none';
+      const isDarkText = (colorHex || '').toLowerCase() === '#111111' || (colorHex || '').toLowerCase() === '#000000';
+      const strokeCol = isDarkText ? 'rgba(255,255,255,0.9)' : 'rgba(0,0,0,0.85)';
+      return `0 1px 2px ${strokeCol}, 0 0 4px ${strokeCol}`;
+    }
+
+    function applyCustomTextToActiveProduct() {
+      const overlay = document.getElementById('customTextOverlay2D');
+      const textSpan = document.getElementById('customTextSpan2D');
+      const clearBtn = document.getElementById('clearCustomTextBtn');
+      const sizeBadge = document.getElementById('textFontSizeBadge');
+      const sizeSlider = document.getElementById('textSizeSlider');
+      const txt = (state.customText || '').trim();
+
+      if (sizeBadge) sizeBadge.textContent = `${state.customTextSize}px`;
+      if (sizeSlider) sizeSlider.value = state.customTextSize;
+      clearBtn.classList.toggle('hidden', !txt);
+
+      if (state.product === 'tshirt' || state.product === 'sweatshirt') {
+        if (!txt) {
+          overlay.classList.add('hidden');
+          textSpan.textContent = '';
+        } else {
+          textSpan.textContent = txt;
+          overlay.style.fontFamily = state.customTextFont;
+          overlay.style.color = state.customTextColor;
+          overlay.style.fontSize = `${state.customTextSize}px`;
+          overlay.style.lineHeight = '1.15';
+          overlay.style.textShadow = getTextOutlineShadow(state.customTextColor);
+          overlay.style.transform = `translate(${state.textPos2D.x}px, ${state.textPos2D.y}px)`;
+          overlay.classList.remove('hidden');
+        }
+      } else if (state.product === 'mug3d') {
+        updateMugTexture();
+      } else if (state.product === 'sock3d') {
+        updateSockTexture();
+      }
+    }
+
+    let mockupLoadToken = 0;
+    function load2DMockupImage() {
+      if (state.product !== 'tshirt' && state.product !== 'sweatshirt') return;
+      const imgEl = document.getElementById('productImg2D');
+      const colorKey = state.color === 'white' ? 'white' : 'black';
+      imgEl.src = buildGarmentDataUri(state.product, colorKey, state.side);
+
+      const colorSet = CUSTOM_MOCKUPS[state.product]?.[colorKey];
+      const candidates = (colorSet && colorSet[state.side]) ? colorSet[state.side] : [];
+      const token = ++mockupLoadToken;
+      let idx = 0;
+
+      function tryNext() {
+        if (token !== mockupLoadToken || idx >= candidates.length) return;
+        const url = candidates[idx++];
+        const testImg = new Image();
+        testImg.referrerPolicy = 'no-referrer';
+        testImg.onload = () => { if (token === mockupLoadToken) imgEl.src = url; };
+        testImg.onerror = tryNext;
+        testImg.src = url;
+      }
+      tryNext();
+    }
+
+    const printArea2D = document.getElementById('printArea2D');
+    const designImg2D = document.getElementById('designImg2D');
+    const customTextOverlay2D = document.getElementById('customTextOverlay2D');
+    const textResizeHandle2D = document.getElementById('textResizeHandle2D');
+
+    function syncPrintZone2D() {
+      if (state.product !== 'tshirt' && state.product !== 'sweatshirt') return;
+      const z = PRINT_ZONES[state.product][state.side];
+      printArea2D.style.left = z.left + '%';
+      printArea2D.style.top = z.top + '%';
+      printArea2D.style.width = z.width + '%';
+      printArea2D.style.height = z.height + '%';
+    }
+
+    function render2DDesign() {
+      const d = getActive2DDesign();
+      if (!d || !d.src) {
+        designImg2D.classList.add('hidden');
+        designImg2D.src = '';
+        if (state.product === 'tshirt' || state.product === 'sweatshirt') updateActionButtonsVisibility(false);
+        updatePriceAndSizeUI();
+        return;
+      }
+      designImg2D.src = d.src;
+      designImg2D.classList.remove('hidden');
+      designImg2D.style.width = (d.scale * 100) + '%';
+      designImg2D.style.height = 'auto';
+      designImg2D.style.transform = `translate(${d.x}px, ${d.y}px) rotate(${d.rot}deg)`;
+      updateActionButtonsVisibility(true);
+      updatePriceAndSizeUI();
+    }
+
+    // 2D surukleme, boyutlandirma ve cimdikleme hareketleri
+    let isDragging2D = false, dragStart2D = { x: 0, y: 0, origX: 0, origY: 0 }, pinchStartDist2D = 0, pinchStartScale2D = 0.42;
+    let isDraggingText2D = false, textDragStart2D = { x: 0, y: 0, origX: 0, origY: 0 };
+    let isResizingText2D = false, textResizeStartX = 0, textResizeStartSize = 15, textPinchDist2D = 0, textPinchStartSize = 15;
+
+    textResizeHandle2D.addEventListener('pointerdown', (e) => {
+      e.stopPropagation();
+      isResizingText2D = true;
+      textResizeStartX = e.clientX;
+      textResizeStartSize = state.customTextSize;
+      textResizeHandle2D.setPointerCapture(e.pointerId);
+    });
+    textResizeHandle2D.addEventListener('pointermove', (e) => {
+      if (!isResizingText2D) return;
+      e.stopPropagation();
+      state.customTextSize = Math.max(2, Math.min(72, Math.round(textResizeStartSize + (e.clientX - textResizeStartX) * 0.4)));
+      applyCustomTextToActiveProduct();
+    });
+    textResizeHandle2D.addEventListener('pointerup', (e) => {
+      isResizingText2D = false;
+      try { textResizeHandle2D.releasePointerCapture(e.pointerId); } catch (_) {}
+    });
+
+    customTextOverlay2D.addEventListener('pointerdown', (e) => {
+      if (e.target === textResizeHandle2D) return;
+      e.stopPropagation();
+      isDraggingText2D = true;
+      textDragStart2D = { x: e.clientX, y: e.clientY, origX: state.textPos2D.x, origY: state.textPos2D.y };
+      customTextOverlay2D.setPointerCapture(e.pointerId);
+    });
+    customTextOverlay2D.addEventListener('pointermove', (e) => {
+      if (!isDraggingText2D) return;
+      e.stopPropagation();
+      state.textPos2D.x = Math.max(-110, Math.min(110, textDragStart2D.origX + (e.clientX - textDragStart2D.x)));
+      state.textPos2D.y = Math.max(-140, Math.min(140, textDragStart2D.origY + (e.clientY - textDragStart2D.y)));
+      applyCustomTextToActiveProduct();
+    });
+    customTextOverlay2D.addEventListener('pointerup', (e) => {
+      isDraggingText2D = false;
+      try { customTextOverlay2D.releasePointerCapture(e.pointerId); } catch (_) {}
+    });
+
+    customTextOverlay2D.addEventListener('touchstart', (e) => {
+      if (e.touches.length === 2) {
+        e.stopPropagation();
+        isDraggingText2D = false;
+        textPinchDist2D = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+        textPinchStartSize = state.customTextSize;
+      }
+    }, { passive: true });
+    customTextOverlay2D.addEventListener('touchmove', (e) => {
+      if (e.touches.length === 2 && textPinchDist2D > 0) {
+        e.stopPropagation();
+        const dist = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+        state.customTextSize = Math.max(2, Math.min(72, Math.round(textPinchStartSize * (dist / textPinchDist2D))));
+        applyCustomTextToActiveProduct();
+      }
+    }, { passive: true });
+
+    printArea2D.addEventListener('pointerdown', (e) => {
+      if (isDraggingText2D || isResizingText2D) return;
+      const d = getActive2DDesign();
+      if (!d || !d.src) return;
+      isDragging2D = true;
+      dragStart2D = { x: e.clientX, y: e.clientY, origX: d.x, origY: d.y };
+      printArea2D.setPointerCapture(e.pointerId);
+    });
+    printArea2D.addEventListener('pointermove', (e) => {
+      if (!isDragging2D) return;
+      const d = getActive2DDesign();
+      if (!d) return;
+      d.x = Math.max(-130, Math.min(130, dragStart2D.origX + (e.clientX - dragStart2D.x)));
+      d.y = Math.max(-160, Math.min(160, dragStart2D.origY + (e.clientY - dragStart2D.y)));
+      render2DDesign();
+    });
+    printArea2D.addEventListener('pointerup', (e) => {
+      isDragging2D = false;
+      try { printArea2D.releasePointerCapture(e.pointerId); } catch (_) {}
+    });
+
+    printArea2D.addEventListener('touchstart', (e) => {
+      const d = getActive2DDesign();
+      if (!d || !d.src) return;
+      if (e.touches.length === 2) {
+        isDragging2D = false;
+        pinchStartDist2D = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+        pinchStartScale2D = d.scale;
+      }
+    }, { passive: true });
+    printArea2D.addEventListener('touchmove', (e) => {
+      const d = getActive2DDesign();
+      if (!d || !d.src) return;
+      if (e.touches.length === 2 && pinchStartDist2D > 0) {
+        const dist = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+        d.scale = Math.max(0.15, Math.min(1.25, pinchStartScale2D * (dist / pinchStartDist2D)));
+        render2DDesign();
+      }
+    }, { passive: true });
+
+    // 3D Kupa Bardak Sahnesi (Three.js)
+    let mugScene, mugCamera, mugRenderer, mugGroup, mugPrintMesh, mugBodyMesh, mugHandleMesh, mugInnerMesh;
+    let mugTexCanvas, mugTexCtx, mugTexture;
+    let mugRotY = 0, mugRotX = 0.15, isMugDragging = false, mugLastPos = { x: 0, y: 0 }, mugPinchDist = 0, mugPinchStartZ = 7.6;
+
+    function initMug3D() {
+      const container = document.getElementById('mugCanvasContainer');
+      if (!container || mugRenderer || typeof THREE === 'undefined') return;
+      mugScene = new THREE.Scene();
+      const w = container.clientWidth || 360;
+      const h = container.clientHeight || 390;
+
+      mugCamera = new THREE.PerspectiveCamera(36, w / h, 0.1, 100);
+      mugCamera.position.set(0, 0.4, 7.6);
+      mugCamera.lookAt(0, 0, 0);
+
+      mugRenderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+      mugRenderer.setSize(w, h);
+      mugRenderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      container.appendChild(mugRenderer.domElement);
+
+      const amb = new THREE.AmbientLight(0xffffff, 0.78);
+      const dir1 = new THREE.DirectionalLight(0xffffff, 0.85);
+      dir1.position.set(4, 6, 5);
+      const dir2 = new THREE.DirectionalLight(0xffedd5, 0.4);
+      dir2.position.set(-5, -2, -4);
+      mugScene.add(amb, dir1, dir2);
+
+      mugGroup = new THREE.Group();
+      mugScene.add(mugGroup);
+
+      mugTexCanvas = document.createElement('canvas');
+      mugTexCanvas.width = 2048;
+      mugTexCanvas.height = 1024;
+      mugTexCtx = mugTexCanvas.getContext('2d');
+      mugTexture = new THREE.CanvasTexture(mugTexCanvas);
+
+      const bodyMat = new THREE.MeshStandardMaterial({ color: 0xf8fafc, roughness: 0.22, metalness: 0.05 });
+      const innerMat = new THREE.MeshStandardMaterial({ color: 0xe2e8f0, roughness: 0.35, side: THREE.BackSide });
+      const printMat = new THREE.MeshStandardMaterial({ map: mugTexture, roughness: 0.22, metalness: 0.05 });
+
+      mugBodyMesh = new THREE.Mesh(new THREE.CylinderGeometry(1.18, 1.14, 2.55, 64, 1, true), bodyMat);
+      mugPrintMesh = new THREE.Mesh(new THREE.CylinderGeometry(1.186, 1.146, 2.35, 64, 1, true, Math.PI * 0.22, Math.PI * 1.56), printMat);
+      mugInnerMesh = new THREE.Mesh(new THREE.CylinderGeometry(1.08, 1.04, 2.45, 48, 1, true), innerMat);
+      mugInnerMesh.position.y = 0.04;
+
+      const bottomMesh = new THREE.Mesh(new THREE.CylinderGeometry(1.14, 1.12, 0.14, 48), bodyMat);
+      bottomMesh.position.y = -1.24;
+
+      const rimMesh = new THREE.Mesh(new THREE.TorusGeometry(1.13, 0.052, 20, 64), bodyMat);
+      rimMesh.rotation.x = Math.PI / 2;
+      rimMesh.position.y = 1.27;
+
+      mugHandleMesh = new THREE.Mesh(new THREE.TorusGeometry(0.68, 0.11, 20, 48, Math.PI * 1.12), bodyMat);
+      mugHandleMesh.position.set(1.14, 0, 0);
+      mugHandleMesh.rotation.z = -Math.PI * 0.56;
+
+      mugGroup.add(mugBodyMesh, mugPrintMesh, mugInnerMesh, bottomMesh, rimMesh, mugHandleMesh);
+      updateMugColor();
+      updateMugTexture();
+
+      const dom = mugRenderer.domElement;
+      dom.addEventListener('pointerdown', (e) => {
+        if (mugPinchDist > 0) return;
+        isMugDragging = true;
+        mugLastPos = { x: e.clientX, y: e.clientY };
+        dom.setPointerCapture(e.pointerId);
+      });
+      dom.addEventListener('pointermove', (e) => {
+        if (!isMugDragging || mugPinchDist > 0) return;
+        mugRotY += (e.clientX - mugLastPos.x) * 0.012;
+        mugRotX = Math.max(-0.6, Math.min(0.85, mugRotX + (e.clientY - mugLastPos.y) * 0.008));
+        mugLastPos = { x: e.clientX, y: e.clientY };
+      });
+      dom.addEventListener('pointerup', (e) => {
+        isMugDragging = false;
+        try { dom.releasePointerCapture(e.pointerId); } catch (_) {}
+      });
+      dom.addEventListener('touchstart', (e) => {
+        if (e.touches.length === 2) {
+          isMugDragging = false;
+          mugPinchDist = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+          mugPinchStartZ = mugCamera.position.z;
+        }
+      }, { passive: true });
+      dom.addEventListener('touchmove', (e) => {
+        if (e.touches.length === 2 && mugPinchDist > 0) {
+          const dist = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+          mugCamera.position.z = Math.max(3.8, Math.min(12.5, mugPinchStartZ * (mugPinchDist / Math.max(10, dist))));
+        }
+      }, { passive: true });
+      dom.addEventListener('touchend', (e) => { if (e.touches.length < 2) mugPinchDist = 0; }, { passive: true });
+      dom.addEventListener('wheel', (e) => {
+        e.preventDefault();
+        mugCamera.position.z = Math.max(3.8, Math.min(12.5, mugCamera.position.z + e.deltaY * 0.005));
+      }, { passive: false });
+    }
+
+    function updateMugColor() {
+      if (!mugBodyMesh) return;
+      mugBodyMesh.material.color.setHex(0xf8fafc);
+      mugHandleMesh.material.color.setHex(0xf8fafc);
+      mugInnerMesh.material.color.setHex(0xe2e8f0);
+      updateMugTexture();
+    }
+
+    function updateMugTexture() {
+      if (!mugTexCtx || !mugTexture) return;
+      const d = state.designs.mug3d;
+      mugTexCtx.fillStyle = '#f8fafc';
+      mugTexCtx.fillRect(0, 0, 2048, 1024);
+
+      if (d.img) {
+        const aspect = d.img.width / d.img.height;
+        const drawH = 540 * d.scale;
+        const drawW = drawH * aspect;
+        mugTexCtx.save();
+        mugTexCtx.translate(d.u * 2048, d.v * 1024);
+        mugTexCtx.rotate((d.rot * Math.PI) / 180);
+        mugTexCtx.drawImage(d.img, -drawW / 2, -drawH / 2, drawW, drawH);
+        mugTexCtx.restore();
+      }
+
+      const txt = (state.customText || '').trim();
+      if (txt) {
+        const fSize = Math.max(8, Math.round(state.customTextSize * 4.5));
+        mugTexCtx.save();
+        mugTexCtx.font = `800 ${fSize}px ${state.customTextFont}`;
+        mugTexCtx.textAlign = 'center';
+        mugTexCtx.textBaseline = 'middle';
+        const tx = d.u * 2048;
+        const ty = Math.min(920, d.v * 1024 + (d.img ? 290 : 0));
+        if (state.customTextOutline) {
+          mugTexCtx.lineWidth = Math.max(2, Math.round(fSize * 0.08));
+          mugTexCtx.strokeStyle = state.customTextColor.toLowerCase() === '#111111' ? '#ffffff' : '#111111';
+          mugTexCtx.strokeText(txt, tx, ty);
+        }
+        mugTexCtx.fillStyle = state.customTextColor;
+        mugTexCtx.fillText(txt, tx, ty);
+        mugTexCtx.restore();
+      }
+      mugTexture.needsUpdate = true;
+    }
+
+    // 3D Corap Sahnesi (Three.js)
+    let sockScene, sockCamera, sockRenderer, sockGroup, sockLeftMesh, sockRightMesh;
+    let sockTexCanvas, sockTexCtx, sockTexture;
+    let sockRotY = 0, sockRotX = 0.08, isSockDragging = false, sockLastPos = { x: 0, y: 0 }, sockPinchDist = 0, sockPinchStartZ = 7.4;
+
+    function createSockMesh(mat) {
+      const group = new THREE.Group();
+      const legMesh = new THREE.Mesh(new THREE.CylinderGeometry(0.56, 0.50, 2.2, 40), mat);
+      legMesh.position.y = 0.55;
+      const heelMesh = new THREE.Mesh(new THREE.SphereGeometry(0.51, 32, 24), mat);
+      heelMesh.position.set(0, -0.52, -0.06);
+      const footMesh = new THREE.Mesh(new THREE.CylinderGeometry(0.49, 0.44, 1.35, 36), mat);
+      footMesh.rotation.x = Math.PI / 2;
+      footMesh.position.set(0, -0.62, 0.55);
+      const toeMesh = new THREE.Mesh(new THREE.SphereGeometry(0.44, 32, 24), mat);
+      toeMesh.position.set(0, -0.62, 1.2);
+      group.add(legMesh, heelMesh, footMesh, toeMesh);
+      return group;
+    }
+
+    function initSock3D() {
+      const container = document.getElementById('sockCanvasContainer');
+      if (!container || sockRenderer || typeof THREE === 'undefined') return;
+      sockScene = new THREE.Scene();
+      const w = container.clientWidth || 360;
+      const h = container.clientHeight || 380;
+
+      sockCamera = new THREE.PerspectiveCamera(36, w / h, 0.1, 100);
+      sockCamera.position.set(0, 0.1, 7.4);
+      sockCamera.lookAt(0, 0, 0);
+
+      sockRenderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+      sockRenderer.setSize(w, h);
+      sockRenderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      container.appendChild(sockRenderer.domElement);
+
+      const amb = new THREE.AmbientLight(0xffffff, 0.85);
+      const dir = new THREE.DirectionalLight(0xffffff, 0.72);
+      dir.position.set(3, 5, 5);
+      sockScene.add(amb, dir);
+
+      sockGroup = new THREE.Group();
+      sockScene.add(sockGroup);
+
+      sockTexCanvas = document.createElement('canvas');
+      sockTexCanvas.width = 1024;
+      sockTexCanvas.height = 1024;
+      sockTexCtx = sockTexCanvas.getContext('2d');
+      sockTexture = new THREE.CanvasTexture(sockTexCanvas);
+
+      const sockMat = new THREE.MeshStandardMaterial({ map: sockTexture, roughness: 0.75 });
+      sockLeftMesh = createSockMesh(sockMat);
+      sockLeftMesh.position.set(-0.78, 0, 0);
+      sockLeftMesh.rotation.y = 0.25;
+
+      sockRightMesh = createSockMesh(sockMat);
+      sockRightMesh.position.set(0.78, 0, 0);
+      sockRightMesh.rotation.y = -0.25;
+
+      sockGroup.add(sockLeftMesh, sockRightMesh);
+      updateSockVisibilityMode();
+      updateSockTexture();
+
+      const dom = sockRenderer.domElement;
+      dom.addEventListener('pointerdown', (e) => {
+        if (sockPinchDist > 0) return;
+        isSockDragging = true;
+        sockLastPos = { x: e.clientX, y: e.clientY };
+        dom.setPointerCapture(e.pointerId);
+      });
+      dom.addEventListener('pointermove', (e) => {
+        if (!isSockDragging || sockPinchDist > 0) return;
+        sockRotY += (e.clientX - sockLastPos.x) * 0.013;
+        sockRotX = Math.max(-0.5, Math.min(0.65, sockRotX + (e.clientY - sockLastPos.y) * 0.008));
+        sockLastPos = { x: e.clientX, y: e.clientY };
+      });
+      dom.addEventListener('pointerup', (e) => {
+        isSockDragging = false;
+        try { dom.releasePointerCapture(e.pointerId); } catch (_) {}
+      });
+      dom.addEventListener('touchstart', (e) => {
+        if (e.touches.length === 2) {
+          isSockDragging = false;
+          sockPinchDist = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+          sockPinchStartZ = sockCamera.position.z;
+        }
+      }, { passive: true });
+      dom.addEventListener('touchmove', (e) => {
+        if (e.touches.length === 2 && sockPinchDist > 0) {
+          const dist = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+          sockCamera.position.z = Math.max(3.6, Math.min(12.5, sockPinchStartZ * (sockPinchDist / Math.max(10, dist))));
+        }
+      }, { passive: true });
+      dom.addEventListener('touchend', (e) => { if (e.touches.length < 2) sockPinchDist = 0; }, { passive: true });
+      dom.addEventListener('wheel', (e) => {
+        e.preventDefault();
+        sockCamera.position.z = Math.max(3.6, Math.min(12.5, sockCamera.position.z + e.deltaY * 0.005));
+      }, { passive: false });
+    }
+
+    function updateSockVisibilityMode() {
+      if (!sockLeftMesh || !sockRightMesh) return;
+      if (state.sockMode === 'pair') {
+        sockLeftMesh.visible = true; sockRightMesh.visible = true;
+        sockLeftMesh.position.x = -0.78; sockRightMesh.position.x = 0.78;
+      } else if (state.sockMode === 'left') {
+        sockLeftMesh.visible = true; sockRightMesh.visible = false;
+        sockLeftMesh.position.x = 0;
+      } else {
+        sockLeftMesh.visible = false; sockRightMesh.visible = true;
+        sockRightMesh.position.x = 0;
+      }
+    }
+
+    function updateSockTexture() {
+      if (!sockTexCtx || !sockTexture) return;
+      const d = state.designs.sock3d;
+      sockTexCtx.fillStyle = '#f8fafc';
+      sockTexCtx.fillRect(0, 0, 1024, 1024);
+
+      if (d.img) {
+        const aspect = d.img.width / d.img.height;
+        const drawH = 340 * d.scale;
+        const drawW = drawH * aspect;
+        const cx = d.x * 1024;
+        const cy = d.y * 1024;
+        if (state.sockWrap360) {
+          for (let ox = -340; ox <= 340; ox += 340) {
+            sockTexCtx.drawImage(d.img, cx + ox - drawW / 2, cy - drawH / 2, drawW, drawH);
+          }
+        } else {
+          sockTexCtx.drawImage(d.img, cx - drawW / 2, cy - drawH / 2, drawW, drawH);
+        }
+      }
+
+      const txt = (state.customText || '').trim();
+      if (txt) {
+        const fSize = Math.max(8, Math.round(state.customTextSize * 3.8));
+        sockTexCtx.save();
+        sockTexCtx.font = `800 ${fSize}px ${state.customTextFont}`;
+        sockTexCtx.textAlign = 'center';
+        sockTexCtx.textBaseline = 'middle';
+        const tx = d.x * 1024;
+        const ty = Math.min(860, d.y * 1024 + (d.img ? 220 : 0));
+        if (state.customTextOutline) {
+          sockTexCtx.lineWidth = Math.max(2, Math.round(fSize * 0.08));
+          sockTexCtx.strokeStyle = state.customTextColor.toLowerCase() === '#111111' ? '#ffffff' : '#111111';
+          sockTexCtx.strokeText(txt, tx, ty);
+        }
+        sockTexCtx.fillStyle = state.customTextColor;
+        sockTexCtx.fillText(txt, tx, ty);
+        sockTexCtx.restore();
+      }
+      sockTexture.needsUpdate = true;
+    }
+
+    function resize3DScenes() {
+      if (mugRenderer && mugCamera) {
+        const c = document.getElementById('mugCanvasContainer');
+        if (c && c.clientWidth > 0 && c.clientHeight > 0) {
+          mugCamera.aspect = c.clientWidth / c.clientHeight;
+          mugCamera.updateProjectionMatrix();
+          mugRenderer.setSize(c.clientWidth, c.clientHeight);
+        }
+      }
+      if (sockRenderer && sockCamera) {
+        const c = document.getElementById('sockCanvasContainer');
+        if (c && c.clientWidth > 0 && c.clientHeight > 0) {
+          sockCamera.aspect = c.clientWidth / c.clientHeight;
+          sockCamera.updateProjectionMatrix();
+          sockRenderer.setSize(c.clientWidth, c.clientHeight);
+        }
+      }
+    }
+
+    function animate3DLoop() {
+      requestAnimationFrame(animate3DLoop);
+      if (state.product === 'mug3d' && mugRenderer && mugGroup) {
+        if (state.mugAutoSpin && !isMugDragging) mugRotY += 0.012;
+        mugGroup.rotation.y = mugRotY;
+        mugGroup.rotation.x = mugRotX;
+        mugRenderer.render(mugScene, mugCamera);
+      }
+      if (state.product === 'sock3d' && sockRenderer && sockGroup) {
+        if (state.sockAutoSpin && !isSockDragging) sockRotY += 0.013;
+        sockGroup.rotation.y = sockRotY;
+        sockGroup.rotation.x = sockRotX;
+        sockRenderer.render(sockScene, sockCamera);
+      }
+    }
+
+    function refreshProductUI() {
+      const isPopular = state.product === 'popular';
+      const isBulk = state.product === 'bulk';
+      const isStudio = !isPopular && !isBulk;
+
+      document.getElementById('popularDesignsView').classList.toggle('hidden', !isPopular);
+      document.getElementById('bulkOrderView').classList.toggle('hidden', !isBulk);
+      document.getElementById('productTabsSection').classList.toggle('hidden', isPopular);
+      document.getElementById('colorSection').classList.toggle('hidden', !isStudio);
+      document.getElementById('stageCard').classList.toggle('hidden', !isStudio);
+      document.getElementById('uploadDownloadSection').classList.toggle('hidden', !isStudio);
+      document.getElementById('textStickerSection').classList.toggle('hidden', !isStudio);
+      document.getElementById('shopierOrderBtn').classList.toggle('hidden', !isStudio);
+
+      const popShopBtn = document.getElementById('popularShopierBtn');
+      const popCardTitle = document.getElementById('popularCardTitle');
+      const popCardDesc = document.getElementById('popularCardDesc');
+      const popBannerSub = document.getElementById('popularBannerSubtitle');
+      const activeTitle = SHOPIER_LINKS.popular.title || DEFAULT_SHOPIER_LINKS.popularTitle;
+
+      if (popShopBtn) popShopBtn.href = SHOPIER_LINKS.popular.url;
+      if (popCardTitle) popCardTitle.textContent = activeTitle;
+      if (popCardDesc) {
+        popCardDesc.textContent = `Halomera özel tasarım ${activeTitle} tişört baskı; sevgiliye hediye ve günlük stil için %100 pamuklu kumaşla hazırlanır.`;
+      }
+      if (popBannerSub) popBannerSub.textContent = `${activeTitle}, SAGO & Özel Tasarım Tişört Baskı →`;
+      loadPopularCardImage();
+
+      if (!isStudio) {
+        document.getElementById('sizePriceSection').classList.add('hidden');
+        document.getElementById('standardControlBar').classList.add('hidden');
+        document.getElementById('sockControlBar').classList.add('hidden');
+        if (isBulk) updateBulkDiscountUI();
+        return;
+      }
+
+      const prodNames = { tshirt: 'Tişört Baskı', sweatshirt: 'Baskılı Sweatshirt', mug3d: 'Kupa Baskı', sock3d: 'Çorap' };
+      const is2D = state.product === 'tshirt' || state.product === 'sweatshirt';
+      const blackBtn = document.getElementById('blackColorBtn');
+      const paletteGrid = document.getElementById('colorPaletteGrid');
+
+      if (!is2D) {
+        state.color = 'white';
+        blackBtn.classList.add('hidden');
+        paletteGrid.classList.remove('grid-cols-2');
+        paletteGrid.classList.add('grid-cols-1');
+      } else {
+        blackBtn.classList.remove('hidden');
+        paletteGrid.classList.remove('grid-cols-1');
+        paletteGrid.classList.add('grid-cols-2');
+      }
+
+      document.querySelectorAll('.color-swatch-btn').forEach(btn => {
+        const active = btn.dataset.color === state.color;
+        btn.classList.toggle('border-2', active);
+        btn.classList.toggle('border-[#ff6b00]', active);
+        btn.classList.toggle('border', !active);
+        btn.classList.toggle('border-white/10', !active);
+        const label = btn.querySelector('span:last-child');
+        if (label) {
+          label.classList.toggle('text-white', active);
+          label.classList.toggle('font-extrabold', active);
+          label.classList.toggle('text-slate-300', !active);
+        }
+      });
+
+      document.getElementById('selectedColorNameLabel').textContent = COLOR_PALETTE[state.color].name;
+      document.getElementById('sideControls2D').classList.toggle('hidden', !is2D);
+      document.getElementById('mugControlsTop').classList.toggle('hidden', state.product !== 'mug3d');
+      document.getElementById('sockControlsTop').classList.toggle('hidden', state.product !== 'sock3d');
+
+      document.getElementById('stage2D').classList.toggle('hidden', !is2D);
+      document.getElementById('stageMug3D').classList.toggle('hidden', state.product !== 'mug3d');
+      document.getElementById('stageSock3D').classList.toggle('hidden', state.product !== 'sock3d');
+
+      document.getElementById('standardControlBar').classList.toggle('hidden', state.product === 'sock3d');
+      document.getElementById('sockControlBar').classList.toggle('hidden', state.product !== 'sock3d');
+
+      const stageCard = document.getElementById('stageCard');
+      const useDarkStage = !is2D || (state.product === 'sweatshirt' && state.color === 'white');
+      stageCard.classList.toggle('studio-white-stage', !useDarkStage);
+      stageCard.classList.toggle('studio-dark-stage', useDarkStage);
+
+      const sideName = state.side === 'front' ? 'Ön Yüz' : 'Arka Yüz';
+      document.getElementById('stageBadge').textContent = is2D
+        ? `${COLOR_PALETTE[state.color].name} ${prodNames[state.product]} • ${sideName}`
+        : `Beyaz ${prodNames[state.product]} • 3D Önizleme`;
+
+      const linkObj = SHOPIER_LINKS[state.product] || SHOPIER_LINKS.tshirt;
+      const activeUrl = (state.product === 'sweatshirt' && state.color === 'white')
+        ? DEFAULT_SHOPIER_LINKS.sweatshirtWhite
+        : linkObj.url;
+      document.getElementById('shopierOrderBtnText').textContent = linkObj.label;
+      document.getElementById('modalShopierBtn').href = activeUrl;
+      document.getElementById('modalShopierUrlPreview').textContent = activeUrl;
+
+      if (is2D) {
+        syncPrintZone2D();
+        load2DMockupImage();
+        render2DDesign();
+        const d = getActive2DDesign();
+        checkImageQualityWarning(d ? d.img : null);
+      } else if (state.product === 'mug3d') {
+        initMug3D();
+        resize3DScenes();
+        updateMugColor();
+        updateActionButtonsVisibility(Boolean(state.designs.mug3d.src));
+        checkImageQualityWarning(state.designs.mug3d.img);
+      } else if (state.product === 'sock3d') {
+        initSock3D();
+        resize3DScenes();
+        updateSockTexture();
+        updateActionButtonsVisibility(Boolean(state.designs.sock3d.src));
+        checkImageQualityWarning(state.designs.sock3d.img);
+      }
+
+      applyCustomTextToActiveProduct();
+      updatePriceAndSizeUI();
+    }
+
+    document.querySelectorAll('.product-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const targetProd = btn.dataset.product;
+        const popBtn = document.getElementById('popularBannerBtn');
+        const popActionTxt = document.getElementById('popularBannerActionText');
+
+        document.querySelectorAll('.studio-tab').forEach(b => {
+          b.classList.remove('bg-[#ff6b00]', 'text-white', 'font-extrabold', 'shadow-md');
+          if (b.dataset.product === 'bulk') {
+            b.classList.add('text-amber-300', 'font-bold');
+          } else {
+            b.classList.add('text-slate-300', 'font-bold');
+          }
+        });
+
+        if (targetProd === 'popular') {
+          if (popBtn) popBtn.classList.add('ring-2', 'ring-white');
+          if (popActionTxt) popActionTxt.textContent = 'Açık ✓';
+        } else {
+          if (popBtn) popBtn.classList.remove('ring-2', 'ring-white');
+          if (popActionTxt) popActionTxt.textContent = 'Gör →';
+          btn.classList.add('bg-[#ff6b00]', 'text-white', 'font-extrabold', 'shadow-md');
+          btn.classList.remove('text-slate-300', 'text-amber-300', 'font-bold');
+        }
+
+        state.product = targetProd;
+        refreshProductUI();
+      });
+    });
+
+    document.getElementById('backToStudioBtn').addEventListener('click', () => {
+      const firstTab = document.querySelector('.studio-tab[data-product="tshirt"]');
+      if (firstTab) firstTab.click();
+    });
+
+    document.getElementById('bulkBackToStudioBtn').addEventListener('click', () => {
+      const firstTab = document.querySelector('.studio-tab[data-product="tshirt"]');
+      if (firstTab) firstTab.click();
+    });
+
+    // TOPLU SIPARIS KONTROLLERI
+    let bulkSelectedFileName = '';
+    let bulkSelectedFileObj = null;
+
+    function getBulkColorBreakdown() {
+      const tshirtItems = [];
+      const sweatItems = [];
+      let tshirtTotal = 0;
+      let sweatTotal = 0;
+
+      document.querySelectorAll('.bulk-color-qty').forEach(inp => {
+        const qty = Math.max(0, parseInt(inp.value, 10) || 0);
+        const colorName = inp.dataset.color;
+        const group = inp.dataset.group;
+        const row = inp.closest('.bulk-color-row');
+        if (row) {
+          row.classList.toggle('border-[#ff6b00]', qty > 0);
+          row.classList.toggle('border-white/10', qty === 0);
+        }
+        if (qty > 0) {
+          if (group === 'sweatshirt') {
+            sweatItems.push({ color: colorName, qty });
+            sweatTotal += qty;
+          } else {
+            tshirtItems.push({ color: colorName, qty });
+            tshirtTotal += qty;
+          }
+        }
+      });
+
+      return {
+        tshirtItems,
+        sweatItems,
+        tshirtTotal,
+        sweatTotal,
+        total: tshirtTotal + sweatTotal
+      };
+    }
+
+    function updateBulkDiscountUI() {
+      const { tshirtItems, sweatItems, tshirtTotal, sweatTotal, total } = getBulkColorBreakdown();
+      document.getElementById('bulkTshirtQtyLabel').textContent = tshirtTotal;
+      document.getElementById('bulkSweatQtyLabel').textContent = sweatTotal;
+      const summaryEl = document.getElementById('bulkDiscountSummary');
+
+      if (total === 0) {
+        summaryEl.textContent = 'Henüz renk ve adet seçilmedi (Toplam: 0 Adet)';
+      } else {
+        const parts = [];
+        if (tshirtTotal > 0) {
+          parts.push(`Tişört Baskı (${tshirtItems.map(i => `${i.color}: ${i.qty}`).join(', ')})`);
+        }
+        if (sweatTotal > 0) {
+          parts.push(`Baskılı Sweatshirt (${sweatItems.map(i => `${i.color}: ${i.qty}`).join(', ')})`);
+        }
+        const totalPrice = (tshirtTotal * UNIT_PRICES.tshirt) + (sweatTotal * UNIT_PRICES.sweatshirt);
+        summaryEl.textContent = `${parts.join(' + ')} • Toplam: ${total} Adet • Tahmini Tutar: ${totalPrice.toLocaleString('tr-TR')} TL`;
+      }
+    }
+
+    document.querySelectorAll('.bulk-row-step').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const group = btn.dataset.group;
+        const color = btn.dataset.color;
+        const delta = parseInt(btn.dataset.delta, 10) || 0;
+        const inp = document.querySelector(`.bulk-color-qty[data-group="${group}"][data-color="${color}"]`);
+        if (!inp) return;
+        const cur = Math.max(0, parseInt(inp.value, 10) || 0);
+        inp.value = Math.max(0, Math.min(5000, cur + delta));
+        updateBulkDiscountUI();
+      });
+    });
+
+    document.querySelectorAll('.bulk-color-qty').forEach(inp => {
+      inp.addEventListener('input', updateBulkDiscountUI);
+    });
+
+    const bulkFileInput = document.getElementById('bulkFileInput');
+    const bulkLogoPreviewImg = document.getElementById('bulkLogoPreviewImg');
+    const bulkRemoveFileBtn = document.getElementById('bulkRemoveFileBtn');
+
+    document.getElementById('bulkUploadLogoBtn').addEventListener('click', () => bulkFileInput.click());
+    bulkFileInput.addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      bulkSelectedFileName = file.name;
+      bulkSelectedFileObj = file;
+      document.getElementById('bulkFileNameLabel').textContent = `Yüklendi: ${file.name}`;
+      bulkRemoveFileBtn.classList.remove('hidden');
+
+      if (file.type && file.type.startsWith('image/')) {
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          bulkLogoPreviewImg.src = ev.target.result;
+          bulkLogoPreviewImg.classList.remove('hidden');
+        };
+        reader.readAsDataURL(file);
+      } else {
+        bulkLogoPreviewImg.src = '';
+        bulkLogoPreviewImg.classList.add('hidden');
+      }
+      showToast('Dosya başarıyla eklendi!');
+    });
+
+    bulkRemoveFileBtn.addEventListener('click', () => {
+      bulkSelectedFileName = '';
+      bulkSelectedFileObj = null;
+      bulkFileInput.value = '';
+      bulkLogoPreviewImg.src = '';
+      bulkLogoPreviewImg.classList.add('hidden');
+      bulkRemoveFileBtn.classList.add('hidden');
+      document.getElementById('bulkFileNameLabel').textContent = 'PNG, JPG, PDF, AI, PSD, SVG (Opsiyonel)';
+      showToast('Dosya kaldırıldı.');
+    });
+
+    document.getElementById('sendBulkWhatsappBtn').addEventListener('click', async () => {
+      const { tshirtItems, sweatItems, tshirtTotal, sweatTotal, total } = getBulkColorBreakdown();
+      if (total < 1) {
+        showToast('Lütfen en az 1 adet seçiniz.');
+        return;
+      }
+      const side = document.getElementById('bulkPrintSideSelect').value;
+      const customer = document.getElementById('bulkCustomerName').value.trim();
+      const note = document.getElementById('bulkOrderNote').value.trim();
+
+      let productSectionText = '';
+      if (tshirtTotal > 0) {
+        productSectionText += `\nÜrün 1: Tişört Baskı (${tshirtTotal} Adet x 900 TL)\n` +
+          tshirtItems.map(i => `- ${i.color}: ${i.qty} Adet`).join('\n') + '\n';
+      }
+      if (sweatTotal > 0) {
+        productSectionText += `\nÜrün ${tshirtTotal > 0 ? '2' : '1'}: Baskılı Sweatshirt (${sweatTotal} Adet x 1.400 TL)\n` +
+          sweatItems.map(i => `- ${i.color}: ${i.qty} Adet`).join('\n') + '\n';
+      }
+      const totalPrice = (tshirtTotal * UNIT_PRICES.tshirt) + (sweatTotal * UNIT_PRICES.sweatshirt);
+
+      const msg =
+        `Merhaba Halomera, Toplu Özel Tasarım Sipariş Teklifi Almak İstiyorum:\n` +
+        (customer ? `Firma / Ad Soyad: ${customer}\n` : '') +
+        productSectionText +
+        `\nGenel Toplam: ${total} Adet\n` +
+        `Tahmini Tutar: ${totalPrice.toLocaleString('tr-TR')} TL\n` +
+        `Baskı: ${side}\n` +
+        (bulkSelectedFileName ? `Logo/Tasarım Dosyası: ${bulkSelectedFileName}\n` : '') +
+        (note ? `Beden & Not: ${note}` : '');
+
+      if (bulkSelectedFileObj && navigator.canShare && navigator.canShare({ files: [bulkSelectedFileObj] })) {
+        try {
+          await navigator.share({
+            files: [bulkSelectedFileObj],
+            title: 'Halomera Toplu Sipariş',
+            text: msg
+          });
+          return;
+        } catch (_) {}
+      }
+
+      if (bulkSelectedFileObj) {
+        copyTextFallback(msg, 'Teklif metni kopyalandı! WhatsApp açılınca ataçtan dosyanızı ekleyin.');
+      }
+
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+    });
+
+    document.querySelectorAll('.color-swatch-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.color = btn.dataset.color;
+        refreshProductUI();
+      });
+    });
+
+    document.querySelectorAll('.size-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.size = btn.dataset.size;
+        document.querySelectorAll('.size-btn').forEach(b => {
+          const active = b.dataset.size === state.size;
+          b.classList.toggle('bg-[#ff6b00]', active);
+          b.classList.toggle('text-white', active);
+          b.classList.toggle('font-extrabold', active);
+          b.classList.toggle('bg-[#0e1015]', !active);
+          b.classList.toggle('text-slate-300', !active);
+          b.classList.toggle('font-bold', !active);
+        });
+      });
+    });
+
+    document.getElementById('sideFrontBtn').addEventListener('click', () => {
+      state.side = 'front';
+      document.getElementById('sideFrontBtn').className = 'px-3 py-1.5 rounded-lg text-[11px] font-extrabold bg-[#ff6b00] text-white shadow-sm transition';
+      document.getElementById('sideBackBtn').className = 'px-3 py-1.5 rounded-lg text-[11px] font-bold text-slate-300 hover:text-white transition';
+      refreshProductUI();
+    });
+
+    document.getElementById('sideBackBtn').addEventListener('click', () => {
+      state.side = 'back';
+      document.getElementById('sideBackBtn').className = 'px-3 py-1.5 rounded-lg text-[11px] font-extrabold bg-[#ff6b00] text-white shadow-sm transition';
+      document.getElementById('sideFrontBtn').className = 'px-3 py-1.5 rounded-lg text-[11px] font-bold text-slate-300 hover:text-white transition';
+      refreshProductUI();
+    });
+
+    const fileInput = document.getElementById('fileInput');
+    document.getElementById('uploadBtn').addEventListener('click', () => fileInput.click());
+
+    fileInput.addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const dataUrl = ev.target.result;
+        const img = new Image();
+        img.onload = () => {
+          const target = getCurrentDesignTarget();
+          if (!target) return;
+          target.src = dataUrl;
+          target.rawFile = file;
+          target.img = img;
+          if (state.product === 'tshirt' || state.product === 'sweatshirt') render2DDesign();
+          else if (state.product === 'mug3d') { updateMugTexture(); updateActionButtonsVisibility(true); }
+          else if (state.product === 'sock3d') { updateSockTexture(); updateActionButtonsVisibility(true); }
+          checkImageQualityWarning(img);
+          showToast('Görsel yüklendi!');
+        };
+        img.src = dataUrl;
+      };
+      reader.readAsDataURL(file);
+      fileInput.value = '';
+    });
+
+    function runHDUpscale() {
+      const target = getCurrentDesignTarget();
+      if (!target || !target.img) return;
+      try {
+        const srcImg = target.img;
+        const scale = Math.min(2, Math.max(1.5, 1600 / Math.max(srcImg.width, srcImg.height, 1)));
+        const c = document.createElement('canvas');
+        c.width = Math.min(2400, Math.round(srcImg.width * scale));
+        c.height = Math.min(2400, Math.round(srcImg.height * scale));
+        const ctx = c.getContext('2d');
+        ctx.imageSmoothingEnabled = true;
+        ctx.imageSmoothingQuality = 'high';
+        ctx.filter = 'contrast(1.06) saturate(1.06)';
+        ctx.drawImage(srcImg, 0, 0, c.width, c.height);
+        const newUrl = c.toDataURL('image/png');
+        const upImg = new Image();
+        upImg.onload = () => {
+          target.src = newUrl;
+          target.img = upImg;
+          if (state.product === 'tshirt' || state.product === 'sweatshirt') render2DDesign();
+          else if (state.product === 'mug3d') updateMugTexture();
+          else if (state.product === 'sock3d') updateSockTexture();
+          checkImageQualityWarning(upImg);
+          showToast('HD Kalite & Netlik artırıldı!');
+        };
+        upImg.src = newUrl;
+      } catch (_) {
+        showToast('Kalite artırılırken hata oluştu.');
+      }
+    }
+
+    document.getElementById('hdUpscaleBtn').addEventListener('click', runHDUpscale);
+    document.getElementById('enhanceQualityBtn').addEventListener('click', runHDUpscale);
+
+    document.getElementById('removeBgBtn').addEventListener('click', () => {
+      const target = getCurrentDesignTarget();
+      if (!target || !target.img) return;
+      try {
+        const srcImg = target.img;
+        const c = document.createElement('canvas');
+        c.width = srcImg.width;
+        c.height = srcImg.height;
+        const ctx = c.getContext('2d');
+        ctx.drawImage(srcImg, 0, 0);
+        const imgData = ctx.getImageData(0, 0, c.width, c.height);
+        const d = imgData.data;
+        const bgR = d[0], bgG = d[1], bgB = d[2];
+        const tol = 42;
+        for (let i = 0; i < d.length; i += 4) {
+          if (Math.abs(d[i] - bgR) < tol && Math.abs(d[i + 1] - bgG) < tol && Math.abs(d[i + 2] - bgB) < tol) {
+            d[i + 3] = 0;
+          }
+        }
+        ctx.putImageData(imgData, 0, 0);
+        const newUrl = c.toDataURL('image/png');
+        const cleanImg = new Image();
+        cleanImg.onload = () => {
+          target.src = newUrl;
+          target.img = cleanImg;
+          if (state.product === 'tshirt' || state.product === 'sweatshirt') render2DDesign();
+          else if (state.product === 'mug3d') updateMugTexture();
+          else if (state.product === 'sock3d') updateSockTexture();
+          showToast('Arka plan temizlendi!');
+        };
+        cleanImg.src = newUrl;
+      } catch (_) {
+        showToast('Arka plan temizlenemedi.');
+      }
+    });
+
+    document.getElementById('removeDesignBtn').addEventListener('click', () => {
+      const target = getCurrentDesignTarget();
+      if (!target) return;
+      target.src = null;
+      target.rawFile = null;
+      target.img = null;
+      if (state.product === 'tshirt' || state.product === 'sweatshirt') render2DDesign();
+      else if (state.product === 'mug3d') { updateMugTexture(); updateActionButtonsVisibility(false); }
+      else if (state.product === 'sock3d') { updateSockTexture(); updateActionButtonsVisibility(false); }
+      checkImageQualityWarning(null);
+      showToast('Görsel kaldırıldı.');
+    });
+
+    document.getElementById('customTextInput').addEventListener('input', (e) => {
+      state.customText = e.target.value;
+      applyCustomTextToActiveProduct();
+    });
+    document.getElementById('customTextFont').addEventListener('change', (e) => {
+      state.customTextFont = e.target.value;
+      applyCustomTextToActiveProduct();
+    });
+    document.getElementById('customTextColor').addEventListener('input', (e) => {
+      state.customTextColor = e.target.value;
+      applyCustomTextToActiveProduct();
+    });
+    document.getElementById('clearCustomTextBtn').addEventListener('click', () => {
+      state.customText = '';
+      document.getElementById('customTextInput').value = '';
+      applyCustomTextToActiveProduct();
+    });
+    document.getElementById('textSmallerBtn').addEventListener('click', () => {
+      state.customTextSize = Math.max(2, state.customTextSize - 1);
+      applyCustomTextToActiveProduct();
+    });
+    document.getElementById('textLargerBtn').addEventListener('click', () => {
+      state.customTextSize = Math.min(72, state.customTextSize + 1);
+      applyCustomTextToActiveProduct();
+    });
+    document.getElementById('textSizeSlider').addEventListener('input', (e) => {
+      state.customTextSize = Math.max(2, Math.min(72, parseInt(e.target.value, 10) || 15));
+      applyCustomTextToActiveProduct();
+    });
+    document.getElementById('toggleTextOutlineBtn').addEventListener('click', (e) => {
+      state.customTextOutline = !state.customTextOutline;
+      e.currentTarget.textContent = state.customTextOutline ? 'Kontur: Açık' : 'Kontur: Kapalı';
+      applyCustomTextToActiveProduct();
+    });
+    document.querySelectorAll('.q-tcol').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.customTextColor = btn.dataset.tcol;
+        document.getElementById('customTextColor').value = btn.dataset.tcol;
+        document.querySelectorAll('.q-tcol').forEach(b => {
+          b.classList.toggle('border-2', b === btn);
+          b.classList.toggle('border-[#ff6b00]', b === btn);
+        });
+        applyCustomTextToActiveProduct();
+      });
+    });
+    document.querySelectorAll('.sticker-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const input = document.getElementById('customTextInput');
+        input.value = (input.value + ' ' + btn.dataset.sticker).trim().slice(0, 40);
+        state.customText = input.value;
+        applyCustomTextToActiveProduct();
+      });
+    });
+
+    document.getElementById('resetPosTopBtn').addEventListener('click', () => {
+      if (state.product === 'tshirt' || state.product === 'sweatshirt') {
+        const d = getActive2DDesign();
+        if (d) { d.x = 0; d.y = -10; d.scale = 0.42; d.rot = 0; }
+        state.textPos2D = { x: 0, y: 42 };
+        render2DDesign();
+        applyCustomTextToActiveProduct();
+      } else if (state.product === 'mug3d') {
+        const d = state.designs.mug3d;
+        d.u = 0.5; d.v = 0.52; d.scale = 1.0; d.rot = 0;
+        mugRotY = 0; mugRotX = 0.15;
+        if (mugCamera) mugCamera.position.z = 7.6;
+        document.getElementById('mugScaleSlider').value = 100;
+        document.getElementById('mugScaleVal').textContent = '%100';
+        updateMugTexture();
+      } else if (state.product === 'sock3d') {
+        const d = state.designs.sock3d;
+        d.x = 0.5; d.y = 0.36; d.scale = 1.0;
+        sockRotY = 0; sockRotX = 0.08;
+        if (sockCamera) sockCamera.position.z = 7.4;
+        updateSockTexture();
+      }
+      showToast('Konum ve 3D kamera sıfırlandı.');
+    });
+
+    document.querySelectorAll('.ctrl-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const act = btn.dataset.act;
+        if (state.product === 'tshirt' || state.product === 'sweatshirt') {
+          const d = getActive2DDesign();
+          if (!d) return;
+          if (act === 'left') d.x = Math.max(-130, d.x - 8);
+          if (act === 'right') d.x = Math.min(130, d.x + 8);
+          if (act === 'up') d.y = Math.max(-160, d.y - 8);
+          if (act === 'down') d.y = Math.min(160, d.y + 8);
+          if (act === 'center') { d.x = 0; d.y = -10; }
+          if (act === 'shrink') d.scale = Math.max(0.15, d.scale - 0.05);
+          if (act === 'grow') d.scale = Math.min(1.25, d.scale + 0.05);
+          if (act === 'rotL') d.rot -= 8;
+          if (act === 'rotR') d.rot += 8;
+          render2DDesign();
+        } else if (state.product === 'mug3d') {
+          const d = state.designs.mug3d;
+          if (act === 'left') d.u = Math.max(0.1, d.u - 0.03);
+          if (act === 'right') d.u = Math.min(0.9, d.u + 0.03);
+          if (act === 'up') d.v = Math.max(0.15, d.v - 0.03);
+          if (act === 'down') d.v = Math.min(0.85, d.v + 0.03);
+          if (act === 'center') { d.u = 0.5; d.v = 0.52; d.rot = 0; }
+          if (act === 'shrink') d.scale = Math.max(0.3, d.scale - 0.1);
+          if (act === 'grow') d.scale = Math.min(2.3, d.scale + 0.1);
+          if (act === 'rotL') d.rot -= 10;
+          if (act === 'rotR') d.rot += 10;
+          document.getElementById('mugScaleSlider').value = Math.round(d.scale * 100);
+          document.getElementById('mugScaleVal').textContent = `%${Math.round(d.scale * 100)}`;
+          updateMugTexture();
+        }
+      });
+    });
+
+    document.getElementById('mugScaleSlider').addEventListener('input', (e) => {
+      const val = parseInt(e.target.value, 10) || 100;
+      state.designs.mug3d.scale = val / 100;
+      document.getElementById('mugScaleVal').textContent = `%${val}`;
+      updateMugTexture();
+    });
+
+    document.getElementById('mugAutoSpinBtn').addEventListener('click', (e) => {
+      state.mugAutoSpin = !state.mugAutoSpin;
+      e.currentTarget.textContent = state.mugAutoSpin ? '🔄 Dönüş: Açık' : '🔄 Dönüş: Kapalı';
+    });
+    document.getElementById('mugCamInBtn').addEventListener('click', () => {
+      if (mugCamera) mugCamera.position.z = Math.max(3.8, mugCamera.position.z - 0.65);
+    });
+    document.getElementById('mugCamOutBtn').addEventListener('click', () => {
+      if (mugCamera) mugCamera.position.z = Math.min(12.5, mugCamera.position.z + 0.65);
+    });
+
+    document.querySelectorAll('.sock-mode-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.sockMode = btn.dataset.sockmode;
+        document.querySelectorAll('.sock-mode-btn').forEach(b => {
+          const active = b.dataset.sockmode === state.sockMode;
+          b.classList.toggle('bg-[#ff6b00]', active);
+          b.classList.toggle('text-white', active);
+          b.classList.toggle('font-extrabold', active);
+          b.classList.toggle('text-slate-300', !active);
+        });
+        updateSockVisibilityMode();
+      });
+    });
+
+    document.getElementById('sockAutoSpinBtn').addEventListener('click', (e) => {
+      state.sockAutoSpin = !state.sockAutoSpin;
+      e.currentTarget.textContent = state.sockAutoSpin ? '🔄 Durdur' : '🔄 Dön';
+    });
+    document.getElementById('sockCamInBtn').addEventListener('click', () => {
+      if (sockCamera) sockCamera.position.z = Math.max(3.6, sockCamera.position.z - 0.65);
+    });
+    document.getElementById('sockCamOutBtn').addEventListener('click', () => {
+      if (sockCamera) sockCamera.position.z = Math.min(12.5, sockCamera.position.z + 0.65);
+    });
+
+    document.querySelectorAll('.sock-ctrl-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const act = btn.dataset.sockact;
+        const d = state.designs.sock3d;
+        if (act === 'left') d.x = Math.max(0.1, d.x - 0.04);
+        if (act === 'right') d.x = Math.min(0.9, d.x + 0.04);
+        if (act === 'up') d.y = Math.max(0.15, d.y - 0.04);
+        if (act === 'down') d.y = Math.min(0.85, d.y + 0.04);
+        if (act === 'shrink') d.scale = Math.max(0.3, d.scale - 0.1);
+        if (act === 'grow') d.scale = Math.min(2.0, d.scale + 0.1);
+        if (act === 'wrap360') {
+          state.sockWrap360 = !state.sockWrap360;
+          btn.textContent = state.sockWrap360 ? '360° Sar: Açık' : '360° Sar: Kapalı';
+        }
+        updateSockTexture();
+      });
+    });
+
+    function triggerDownload(dataUrl, filename) {
+      const a = document.createElement('a');
+      a.href = dataUrl;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    }
+
+    function safeCanvasToDataUrl(canvas) {
+      try {
+        return canvas.toDataURL('image/png');
+      } catch (_) {
+        return null;
+      }
+    }
+
+    function exportMockupDataUrl() {
+      if (state.product === 'mug3d' && mugRenderer) {
+        mugRenderer.render(mugScene, mugCamera);
+        return safeCanvasToDataUrl(mugRenderer.domElement);
+      }
+      if (state.product === 'sock3d' && sockRenderer) {
+        sockRenderer.render(sockScene, sockCamera);
+        return safeCanvasToDataUrl(sockRenderer.domElement);
+      }
+      const c = document.createElement('canvas');
+      c.width = 800;
+      c.height = 900;
+      const ctx = c.getContext('2d');
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, 800, 900);
+
+      const fallbackImg = new Image();
+      fallbackImg.src = buildGarmentDataUri(state.product, state.color, state.side);
+      ctx.drawImage(fallbackImg, 0, 0, 800, 900);
+
+      const z = PRINT_ZONES[state.product][state.side];
+      const zx = (z.left / 100) * 800;
+      const zy = (z.top / 100) * 900;
+      const zw = (z.width / 100) * 800;
+      const zh = (z.height / 100) * 900;
+
+      const d = getActive2DDesign();
+      if (d && d.img) {
+        const aspect = d.img.width / d.img.height;
+        const drawW = zw * d.scale;
+        const drawH = drawW / aspect;
+        ctx.save();
+        ctx.translate(zx + zw / 2 + d.x * 2, zy + zh / 2 + d.y * 2);
+        ctx.rotate((d.rot * Math.PI) / 180);
+        ctx.drawImage(d.img, -drawW / 2, -drawH / 2, drawW, drawH);
+        ctx.restore();
+      }
+
+      const txt = (state.customText || '').trim();
+      if (txt) {
+        ctx.save();
+        ctx.font = `900 ${Math.round(state.customTextSize * 2)}px ${state.customTextFont}`;
+        ctx.fillStyle = state.customTextColor;
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(txt, zx + zw / 2 + state.textPos2D.x * 2, zy + zh / 2 + state.textPos2D.y * 2);
+        ctx.restore();
+      }
+      return safeCanvasToDataUrl(c);
+    }
+
+    function downloadBothFiles() {
+      const stamp = Date.now();
+      const mockupUrl = exportMockupDataUrl();
+      if (mockupUrl) {
+        triggerDownload(mockupUrl, `halomera-mockup-${state.product}-${stamp}.png`);
+      }
+      const target = getCurrentDesignTarget();
+      if (target && target.src) {
+        setTimeout(() => {
+          triggerDownload(target.src, `halomera-baski-orijinal-${state.product}-${stamp}.png`);
+        }, 350);
+        showToast('Mockup ve Orijinal Baskı Dosyası indiriliyor!');
+      } else {
+        showToast('Mockup önizleme indirildi!');
+      }
+    }
+
+    document.getElementById('downloadBtn').addEventListener('click', downloadBothFiles);
+    document.getElementById('modalDownloadBothBtn').addEventListener('click', downloadBothFiles);
+
+    const orderModal = document.getElementById('orderModal');
+    document.getElementById('shopierOrderBtn').addEventListener('click', () => {
+      const prodNames = { tshirt: 'Tişört Baskı', sweatshirt: 'Baskılı Sweatshirt', mug3d: 'Kupa Baskı', sock3d: 'Çorap' };
+      const isApparel = state.product === 'tshirt' || state.product === 'sweatshirt';
+      const colorName = COLOR_PALETTE[state.color].name;
+      const sideName = state.side === 'front' ? 'Ön Yüz' : 'Arka Yüz';
+      const coverage = isApparel
+        ? (state.designs[state.product].front.src && state.designs[state.product].back.src ? 'Ön + Arka Çift Yüz' : sideName)
+        : '3D Baskı';
+      const txt = (state.customText || '').trim();
+
+      let summaryHtml = `<div>• Ürün: ${colorName} ${prodNames[state.product]}${isApparel ? ' (' + state.size + ' Beden)' : ''}</div>`;
+      if (isApparel && UNIT_PRICES[state.product]) {
+        summaryHtml += `<div class="text-emerald-400">• Fiyat: ${UNIT_PRICES[state.product].toLocaleString('tr-TR')} TL</div>`;
+      }
+      summaryHtml += `<div>• Baskı Alanı: ${coverage}</div>`;
+      if (txt) summaryHtml += `<div>• Yazı: "${txt}" (${state.customTextSize}px)</div>`;
+      document.getElementById('modalSummaryBox').innerHTML = summaryHtml;
+
+      state.lastSummaryPlain =
+        `Halomera Özel Tasarım Özeti:\n` +
+        `Ürün: ${colorName} ${prodNames[state.product]}${isApparel ? ' | Beden: ' + state.size : ''}\n` +
+        (isApparel && UNIT_PRICES[state.product] ? `Fiyat: ${UNIT_PRICES[state.product].toLocaleString('tr-TR')} TL\n` : '') +
+        `Baskı Alanı: ${coverage}` +
+        (txt ? `\nYazı: "${txt}" (${state.customTextSize}px)` : '');
+
+      const waText = encodeURIComponent(
+        `Merhaba Halomera, özel tasarım sipariş detaylarım:\n` +
+        `Ürün: ${colorName} ${prodNames[state.product]}\n` +
+        (isApparel ? `Beden: ${state.size} | Baskı: ${coverage}\n` : '') +
+        (txt ? `Yazı: ${txt}\n` : '') +
+        `Tasarım dosyalarımı indirdim.`
+      );
+      document.getElementById('modalWhatsappBtn').href = `https://wa.me/${WHATSAPP_NUMBER}?text=${waText}`;
+      orderModal.classList.remove('hidden');
+    });
+
+    document.getElementById('closeOrderModalBtn').addEventListener('click', () => orderModal.classList.add('hidden'));
+    document.getElementById('copySummaryBtn').addEventListener('click', () => {
+      if (state.lastSummaryPlain) copyTextFallback(state.lastSummaryPlain, 'Tasarım özeti kopyalandı!');
+    });
+    document.getElementById('copyShopierUrlBtn').addEventListener('click', () => {
+      copyTextFallback(document.getElementById('modalShopierUrlPreview').textContent, 'Shopier linki kopyalandı!');
+    });
+
+    // MUSTERI YORUMLARI FOTOGRAF FALLBACK KONTROLU
+    document.querySelectorAll('.review-photo-img').forEach(img => {
+      img.addEventListener('error', () => {
+        const fbs = (img.dataset.fallbacks || '').split(',').filter(Boolean);
+        if (fbs.length > 0) {
+          img.src = fbs.shift();
+          img.dataset.fallbacks = fbs.join(',');
+        } else {
+          img.style.display = 'none';
+        }
+      });
+    });
+
+    // MUSTERI YORUMLARI & SSS SEKME VE AKORDEON KONTROLU
+    document.querySelectorAll('.info-tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.infotab;
+        document.querySelectorAll('.info-tab-btn').forEach(b => {
+          const active = b.dataset.infotab === target;
+          b.classList.toggle('bg-[#ff6b00]', active);
+          b.classList.toggle('text-white', active);
+          b.classList.toggle('font-extrabold', active);
+          b.classList.toggle('text-slate-300', !active);
+          b.classList.toggle('font-bold', !active);
+        });
+        document.getElementById('reviewsTabContent').classList.toggle('hidden', target !== 'reviews');
+        document.getElementById('faqTabContent').classList.toggle('hidden', target !== 'faq');
+      });
+    });
+
+    document.querySelectorAll('.faq-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const body = item.querySelector('.faq-body');
+        const icon = item.querySelector('.faq-icon');
+        const isOpen = !body.classList.contains('hidden');
+        body.classList.toggle('hidden', isOpen);
+        icon.textContent = isOpen ? '+' : '−';
+      });
+    });
+
+    document.querySelectorAll('.qr-tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const info = QR_PLATFORMS[btn.dataset.qrtab];
+        if (!info) return;
+        document.querySelectorAll('.qr-tab-btn').forEach(b => {
+          const active = b.dataset.qrtab === btn.dataset.qrtab;
+          b.classList.toggle('bg-[#ff6b00]', active);
+          b.classList.toggle('text-white', active);
+          b.classList.toggle('font-extrabold', active);
+          b.classList.toggle('text-slate-300', !active);
+        });
+        document.getElementById('qrCodeImg').src = info.qr;
+        document.getElementById('qrPlatformBadge').textContent = info.badge;
+        document.getElementById('qrTitle').textContent = info.title;
+        document.getElementById('qrDesc').textContent = info.desc;
+        document.getElementById('qrActionLink').href = info.url;
+        document.getElementById('qrActionLink').textContent = info.btnText;
+      });
+    });
+
+    const adminLoginModal = document.getElementById('adminLoginModal');
+    const adminDashboardView = document.getElementById('adminDashboardView');
+    const customerAppView = document.getElementById('customerAppView');
+
+    document.getElementById('openAdminLoginBtn').addEventListener('click', () => {
+      document.getElementById('adminPassInput').value = '';
+      adminLoginModal.classList.remove('hidden');
+    });
+    document.getElementById('closeAdminLoginBtn').addEventListener('click', () => adminLoginModal.classList.add('hidden'));
+    document.getElementById('toggleAdminPassBtn').addEventListener('click', () => {
+      const inp = document.getElementById('adminPassInput');
+      inp.type = inp.type === 'password' ? 'text' : 'password';
+    });
+    document.getElementById('submitAdminLoginBtn').addEventListener('click', () => {
+      const pass = document.getElementById('adminPassInput').value.trim();
+      if (pass === 'halomera2026') {
+        adminLoginModal.classList.add('hidden');
+        customerAppView.classList.add('hidden');
+        adminDashboardView.classList.remove('hidden');
+        document.getElementById('cfgLinkTshirt').value = SHOPIER_LINKS.tshirt.url;
+        document.getElementById('cfgLinkSweatshirt').value = SHOPIER_LINKS.sweatshirt.url;
+        document.getElementById('cfgLinkMug').value = SHOPIER_LINKS.mug3d.url;
+        document.getElementById('cfgLinkSock').value = SHOPIER_LINKS.sock3d.url;
+        document.getElementById('cfgTitlePopular').value = SHOPIER_LINKS.popular.title || DEFAULT_SHOPIER_LINKS.popularTitle;
+        document.getElementById('cfgLinkPopular').value = SHOPIER_LINKS.popular.url;
+        document.getElementById('cfgImgPopular').value = SHOPIER_LINKS.popular.img || '';
+      } else {
+        showToast('Hatalı yönetici şifresi!');
+      }
+    });
+    document.getElementById('exitAdminBtn').addEventListener('click', () => {
+      adminDashboardView.classList.add('hidden');
+      customerAppView.classList.remove('hidden');
+      resize3DScenes();
+    });
+
+    document.getElementById('cfgImgPopularFile').addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const dataUrl = ev.target.result;
+        document.getElementById('cfgImgPopular').value = dataUrl;
+        SHOPIER_LINKS.popular.img = dataUrl;
+        const popCardImg = document.getElementById('popularCardImg');
+        if (popCardImg) popCardImg.src = dataUrl;
+        showToast('Popüler tasarım görseli yüklendi! Kaydet butonuna basın.');
+      };
+      reader.readAsDataURL(file);
+    });
+
+    document.getElementById('saveShopierLinksBtn').addEventListener('click', () => {
+      const updated = {
+        tshirt: document.getElementById('cfgLinkTshirt').value.trim() || DEFAULT_SHOPIER_LINKS.tshirt,
+        sweatshirt: document.getElementById('cfgLinkSweatshirt').value.trim() || DEFAULT_SHOPIER_LINKS.sweatshirt,
+        mug3d: document.getElementById('cfgLinkMug').value.trim() || DEFAULT_SHOPIER_LINKS.mug3d,
+        sock3d: document.getElementById('cfgLinkSock').value.trim() || DEFAULT_SHOPIER_LINKS.sock3d,
+        popularTitle: document.getElementById('cfgTitlePopular').value.trim() || DEFAULT_SHOPIER_LINKS.popularTitle,
+        popular: document.getElementById('cfgLinkPopular').value.trim() || DEFAULT_SHOPIER_LINKS.popular,
+        popularImg: document.getElementById('cfgImgPopular').value.trim() || DEFAULT_SHOPIER_LINKS.popularImg
+      };
+      Object.assign(SHOPIER_LINKS.tshirt, { url: updated.tshirt });
+      Object.assign(SHOPIER_LINKS.sweatshirt, { url: updated.sweatshirt });
+      Object.assign(SHOPIER_LINKS.mug3d, { url: updated.mug3d });
+      Object.assign(SHOPIER_LINKS.sock3d, { url: updated.sock3d });
+      Object.assign(SHOPIER_LINKS.popular, { title: updated.popularTitle, url: updated.popular, img: updated.popularImg });
+      try {
+        localStorage.setItem('halomera_shopier_links', JSON.stringify(updated));
+      } catch (_) {}
+      refreshProductUI();
+      showToast('Shopier ve Popüler Tasarım ayarları kaydedildi!');
+    });
+
+    // ACILIS BANNERI (POP-UP) KONTROLU
+    const welcomeBannerModal = document.getElementById('welcomeBannerModal');
+    const closeWelcomeBanner = () => {
+      if (welcomeBannerModal) welcomeBannerModal.classList.add('hidden');
+    };
+    const closeWelcomeBannerBtn = document.getElementById('closeWelcomeBannerBtn');
+    const welcomeBannerCloseTextBtn = document.getElementById('welcomeBannerCloseTextBtn');
+    const welcomeBannerPopularBtn = document.getElementById('welcomeBannerPopularBtn');
+
+    if (closeWelcomeBannerBtn) closeWelcomeBannerBtn.addEventListener('click', closeWelcomeBanner);
+    if (welcomeBannerCloseTextBtn) welcomeBannerCloseTextBtn.addEventListener('click', closeWelcomeBanner);
+    if (welcomeBannerModal) {
+      welcomeBannerModal.addEventListener('click', (e) => {
+        if (e.target === welcomeBannerModal) closeWelcomeBanner();
+      });
+    }
+    if (welcomeBannerPopularBtn) {
+      welcomeBannerPopularBtn.addEventListener('click', () => {
+        closeWelcomeBanner();
+        const popBtn = document.getElementById('popularBannerBtn');
+        if (popBtn) popBtn.click();
+      });
+    }
+
+    window.addEventListener('resize', resize3DScenes);
+    window.addEventListener('load', () => {
+      refreshProductUI();
+      animate3DLoop();
+    });
+  </script>
+</body>
+</html>
+```
