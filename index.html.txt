@@ -1,0 +1,897 @@
+```html
+<!DOCTYPE html>
+<html lang="tr" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Halomera &Uuml;r&uuml;n Ki&#351;iselle&#351;tirme Sayfas&#305;</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Alex+Brush&family=Anton&family=Audiowide&family=Bebas+Neue&family=Caveat:wght@700&family=Cinzel:wght@700;900&family=Comfortaa:wght@700&family=Dancing+Script:wght@700&family=Fredoka:wght@700&family=Great+Vibes&family=Inter:wght@400;500;600;700;800;900&family=Kaushan+Script&family=Lobster&family=Montserrat:wght@800;900&family=Orbitron:wght@700;900&family=Oswald:wght@700&family=Pacifico&family=Permanent+Marker&family=Playfair+Display:ital,wght@0,700;1,700&family=Press+Start+2P&family=Righteous&family=Rubik+Mono+One&family=Sacramento&family=Satisfy&family=Shadows+Into+Light&family=Space+Mono:wght@700&family=UnifrakturMaguntia&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      min-height: 100%;
+      background-color: #0b0c10;
+      color: #f8fafc;
+      user-select: none;
+    }
+    input, textarea, select {
+      user-select: text;
+    }
+    .hero-grid-bg {
+      background-color: #100e0d;
+      background-image:
+        radial-gradient(circle at 50% 25%, rgba(255, 107, 0, 0.18), transparent 65%),
+        linear-gradient(to right, rgba(255, 107, 0, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 107, 0, 0.06) 1px, transparent 1px);
+      background-size: 100% 100%, 26px 26px, 26px 26px;
+    }
+    .studio-white-stage {
+      background-color: #ffffff;
+    }
+    .studio-dark-stage {
+      background-color: #0b0c10;
+      background-image: radial-gradient(circle at 50% 45%, #181b24 0%, #0b0c10 75%);
+    }
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 18s linear infinite;
+    }
+    #mugCanvasContainer canvas,
+    #sockCanvasContainer canvas {
+      display: block;
+      width: 100% !important;
+      height: 100% !important;
+      touch-action: none;
+    }
+    .dpad-btn:active {
+      transform: scale(0.93);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-[#0b0c10] text-slate-100 pb-6">
+
+  <!-- MUSTERI URUN KISISELLESTIRME ARAYUZU -->
+  <div id="customerAppView" class="max-w-md mx-auto px-3 pt-3 flex flex-col gap-3">
+
+    <!-- 1. UST HERO KARTI -->
+    <section class="relative overflow-hidden hero-grid-bg rounded-3xl border border-[#ff6b00]/25 p-3.5 shadow-xl flex flex-col items-center text-center">
+      <img id="heroBgImg" src="https://i.hizliresim.com/qucbya1h.jpg" alt="Halomera Arka Plan"
+           referrerpolicy="no-referrer"
+           onerror="this.style.display='none'"
+           class="absolute inset-0 w-full h-full object-cover object-center opacity-45 pointer-events-none select-none" />
+      <div class="absolute inset-0 bg-gradient-to-b from-[#0b0c10]/65 via-[#0b0c10]/60 to-[#0b0c10]/90 pointer-events-none"></div>
+
+      <!-- 3 Ust Platform Butonu -->
+      <div class="relative z-10 w-full grid grid-cols-3 gap-2 mb-3">
+        <a id="heroTrendyolBtn" href="https://ty.gl/7rfygerdnhjs6" target="_blank" rel="noopener noreferrer"
+           class="py-2 px-2 rounded-full bg-[#2a170c]/90 backdrop-blur-xs border border-[#ff6b00]/40 hover:border-orange-400 text-orange-300 text-xs font-bold flex items-center justify-center gap-1.5 transition active:scale-95">
+          <span class="w-4 h-4 rounded-full bg-[#ff6b00] text-white text-[10px] font-black flex items-center justify-center">t</span>
+          <span>Trendyol</span>
+        </a>
+        <a id="heroInstagramBtn" href="https://www.instagram.com/halomera_?hvrq=MTM0YW5xcWp0Nzlodw==" target="_blank" rel="noopener noreferrer"
+           class="py-2 px-2 rounded-full bg-[#26131c]/90 backdrop-blur-xs border border-pink-500/35 hover:border-pink-400 text-pink-300 text-xs font-bold flex items-center justify-center gap-1.5 transition active:scale-95">
+          <svg class="w-3.5 h-3.5 text-pink-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <rect x="2" y="2" width="20" height="20" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+          </svg>
+          <span>Instagram</span>
+        </a>
+        <a id="heroWhatsappBtn" href="https://wa.me/905384701042" target="_blank" rel="noopener noreferrer"
+           class="py-2 px-2 rounded-full bg-[#0f2618]/90 backdrop-blur-xs border border-emerald-500/35 hover:border-emerald-400 text-emerald-300 text-xs font-bold flex items-center justify-center gap-1.5 transition active:scale-95">
+          <svg class="w-3.5 h-3.5 text-emerald-400" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2.01.89 2.15.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+
+      <!-- Marka Logosu & Baslik -->
+      <div class="relative z-10 flex flex-col items-center gap-1.5 mb-2.5">
+        <img id="brandLogoImg" src="https://i.hizliresim.com/qvz5ge6x.png" alt="Halomera Logo"
+             referrerpolicy="no-referrer"
+             onerror="this.style.display='none'"
+             class="h-12 w-auto object-contain drop-shadow-lg" />
+        <h1 class="text-sm font-extrabold text-white tracking-tight">
+          Halomera &Uuml;r&uuml;n Ki&#351;iselle&#351;tirme Sayfas&#305;
+        </h1>
+      </div>
+
+      <!-- Kayan Banner -->
+      <div class="relative z-10 w-full overflow-hidden rounded-full bg-[#ff6b00]/15 border border-[#ff6b00]/35 py-1.5 mb-2.5">
+        <div class="marquee-track text-[11px] font-bold text-orange-300 gap-6">
+          <span>&#10024; Kendi tasar&#305;m&#305;n&#305; y&uuml;kle, canl&#305; &ouml;nizle ve hemen sipari&#351; ver!</span>
+          <span>&bull;</span>
+          <span>Ti&#351;&ouml;rt (900 TL), Sweatshirt (1.400 TL), 3D Kupa &amp; 3D &Ccedil;orap</span>
+          <span>&bull;</span>
+          <span>&#10024; Kendi tasar&#305;m&#305;n&#305; y&uuml;kle, canl&#305; &ouml;nizle ve hemen sipari&#351; ver!</span>
+          <span>&bull;</span>
+          <span>Ti&#351;&ouml;rt (900 TL), Sweatshirt (1.400 TL), 3D Kupa &amp; 3D &Ccedil;orap</span>
+        </div>
+      </div>
+
+      <!-- 3 Adim Rehber -->
+      <div class="relative z-10 w-full grid grid-cols-3 gap-1.5 text-[11px] font-bold bg-[#14161d]/80 rounded-2xl p-2 border border-white/5">
+        <div class="text-[#ff6b00]">1. &Uuml;r&uuml;n Se&ccedil;</div>
+        <div class="text-slate-200">2. G&ouml;rsel Y&uuml;kle</div>
+        <div class="text-emerald-400">3. Sipari&#351; Ver</div>
+      </div>
+    </section>
+
+    <!-- 2. POPULER TASARIMLAR VITRIN BUTONU -->
+    <button type="button" id="popularBannerBtn" data-product="popular"
+            class="product-tab w-full py-3.5 px-4 rounded-2xl bg-gradient-to-r from-[#ff6b00] via-amber-500 to-orange-500 border border-orange-300/50 text-white shadow-lg shadow-orange-950/50 flex items-center justify-between transition active:scale-[0.98]">
+      <div class="flex items-center gap-2.5 text-left">
+        <span class="w-8 h-8 rounded-xl bg-black/25 flex items-center justify-center text-base shrink-0">&#128293;</span>
+        <div class="flex flex-col leading-tight">
+          <span class="text-xs font-black tracking-wide">Pop&uuml;ler Tasar&#305;mlar</span>
+          <span id="popularBannerSubtitle" class="text-[10px] font-semibold text-orange-100">B&uuml;y&uuml;k Dilli D&uuml;&#351;&uuml;nen Adam, SAGO &amp; Haz&#305;r Tasar&#305;mlar &rarr;</span>
+        </div>
+      </div>
+      <span id="popularBannerActionText" class="px-2.5 py-1 rounded-full bg-black/25 text-[10px] font-black whitespace-nowrap">G&ouml;r &rarr;</span>
+    </button>
+
+    <!-- 3. URUN SECIM SEKMELERI + TOPLU SIPARIS -->
+    <section id="productTabsSection" class="flex flex-col gap-2">
+      <div class="bg-[#14161d] rounded-2xl p-1.5 border border-white/10 grid grid-cols-4 gap-1 shadow-lg">
+        <button type="button" data-product="tshirt" class="product-tab studio-tab py-2.5 px-1 rounded-xl text-xs font-extrabold bg-[#ff6b00] text-white shadow-md transition">
+          Ti&#351;&ouml;rt
+        </button>
+        <button type="button" data-product="sweatshirt" class="product-tab studio-tab py-2.5 px-1 rounded-xl text-xs font-bold text-slate-300 hover:text-white transition">
+          Sweatshirt
+        </button>
+        <button type="button" data-product="mug3d" class="product-tab studio-tab py-2.5 px-1 rounded-xl text-xs font-bold text-slate-300 hover:text-white transition">
+          Kupa
+        </button>
+        <button type="button" data-product="sock3d" class="product-tab studio-tab py-2.5 px-1 rounded-xl text-xs font-bold text-slate-300 hover:text-white transition">
+          &Ccedil;orap
+        </button>
+      </div>
+      <button type="button" data-product="bulk" class="product-tab studio-tab w-full py-2.5 px-3 rounded-2xl bg-[#14161d] border border-amber-500/40 text-xs font-bold text-amber-300 hover:bg-amber-500/15 transition shadow-lg">
+        &#128230; Toplu Sipari&#351; &amp; Teklif Al
+      </button>
+    </section>
+
+    <!-- POPULER TASARIMLAR VITRINI -->
+    <section id="popularDesignsView" class="hidden flex flex-col gap-3">
+      <div class="bg-[#14161d] rounded-3xl border border-[#ff6b00]/35 p-3.5 shadow-xl flex flex-col gap-3">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <span class="text-[10px] font-extrabold uppercase tracking-wider text-[#ff6b00]">Halomera Vitrin</span>
+            <h2 class="text-sm font-black text-white">&#128293; Pop&uuml;ler Tasar&#305;mlar</h2>
+          </div>
+          <button type="button" id="backToStudioBtn" class="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-[11px] font-bold text-white transition">
+            &larr; Tasar&#305;ma D&ouml;n
+          </button>
+        </div>
+
+        <!-- 1. Urun: Buyuk Dilli Dusunen Adam -->
+        <div class="bg-[#0e1015] rounded-2xl border border-white/10 overflow-hidden shadow-lg flex flex-col">
+          <div class="relative w-full aspect-[4/5] bg-[#f8fafc] flex items-center justify-center overflow-hidden">
+            <img id="popularCardImg"
+                 src="https://i.hizliresim.com/m9labta2.jpg"
+                 alt="B&uuml;y&uuml;k Dilli D&uuml;&#351;&uuml;nen Adam"
+                 referrerpolicy="no-referrer"
+                 class="w-full h-full object-contain" />
+            <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-[#ff6b00] text-white text-[10px] font-black shadow">
+              &#128293; &Ccedil;ok Satan
+            </span>
+          </div>
+          <div class="p-3.5 flex flex-col gap-2">
+            <div>
+              <h3 id="popularCardTitle" class="text-sm font-black text-white">B&uuml;y&uuml;k Dilli D&uuml;&#351;&uuml;nen Adam</h3>
+              <p id="popularCardDesc" class="text-[11px] text-slate-400 mt-0.5 leading-snug">
+                Halomera &ouml;zel bask&#305;l&#305; B&uuml;y&uuml;k Dilli D&uuml;&#351;&uuml;nen Adam tasar&#305;m ti&#351;&ouml;rt. Y&uuml;ksek kaliteli bask&#305; ve %100 pamuklu kuma&#351; ile do&#287;rudan Shopier &uuml;zerinden g&uuml;venle sipari&#351; verebilirsiniz.
+              </p>
+            </div>
+            <a id="popularShopierBtn" href="https://www.shopier.com/halomeraa_/46056174" target="_blank" rel="noopener noreferrer"
+               class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-95 text-white text-xs font-black text-center shadow-lg transition active:scale-95">
+              Shopier'de Sipari&#351; Ver &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- 2. Urun: SAGO -->
+        <div class="bg-[#0e1015] rounded-2xl border border-white/10 overflow-hidden shadow-lg flex flex-col">
+          <div class="relative w-full aspect-[4/5] bg-[#f8fafc] flex items-center justify-center overflow-hidden">
+            <img src="https://i.hizliresim.com/bzdfxjk8i.jpg"
+                 data-fallbacks="https://i.hizliresim.com/bzdfxjk8i.png,https://i.hizliresim.com/bzdfxjk8i.webp"
+                 alt="SAGO"
+                 referrerpolicy="no-referrer"
+                 class="review-photo-img w-full h-full object-contain" />
+            <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-orange-500 text-white text-[10px] font-black shadow">
+              &#10024; Yeni Tasar&#305;m
+            </span>
+          </div>
+          <div class="p-3.5 flex flex-col gap-2">
+            <div>
+              <h3 class="text-sm font-black text-white">SAGO</h3>
+              <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">
+                Halomera &ouml;zel bask&#305;l&#305; SAGO tasar&#305;m. Y&uuml;ksek kaliteli bask&#305; ve %100 pamuklu kuma&#351;.
+              </p>
+            </div>
+            <a href="https://www.shopier.com/halomeraa_" target="_blank" rel="noopener noreferrer"
+               class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-95 text-white text-xs font-black text-center shadow-lg transition active:scale-95">
+              Shopier'de Sipari&#351; Ver &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- 3. Urun: Halomera Ozel Tasarim -->
+        <div class="bg-[#0e1015] rounded-2xl border border-white/10 overflow-hidden shadow-lg flex flex-col">
+          <div class="relative w-full aspect-[4/5] bg-[#f8fafc] flex items-center justify-center overflow-hidden">
+            <img src="https://i.hizliresim.com/xctmyk1jn.jpg"
+                 data-fallbacks="https://i.hizliresim.com/xctmyk1jn.png,https://i.hizliresim.com/xctmyk1jn.webp"
+                 alt="Halomera &Ouml;zel Tasar&#305;m"
+                 referrerpolicy="no-referrer"
+                 class="review-photo-img w-full h-full object-contain" />
+            <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-orange-500 text-white text-[10px] font-black shadow">
+              &#10024; Yeni Tasar&#305;m
+            </span>
+          </div>
+          <div class="p-3.5 flex flex-col gap-2">
+            <div>
+              <h3 class="text-sm font-black text-white">Halomera &Ouml;zel Tasar&#305;m</h3>
+              <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">
+                Halomera &ouml;zel bask&#305;l&#305; tasar&#305;m. Y&uuml;ksek kaliteli bask&#305; ve %100 pamuklu kuma&#351;.
+              </p>
+            </div>
+            <a href="https://www.shopier.com/halomeraa_" target="_blank" rel="noopener noreferrer"
+               class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-95 text-white text-xs font-black text-center shadow-lg transition active:scale-95">
+              Shopier'de Sipari&#351; Ver &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- 4. Urun: Halomera Ozel Tasarim -->
+        <div class="bg-[#0e1015] rounded-2xl border border-white/10 overflow-hidden shadow-lg flex flex-col">
+          <div class="relative w-full aspect-[4/5] bg-[#f8fafc] flex items-center justify-center overflow-hidden">
+            <img src="https://i.hizliresim.com/ejmr6mnvo.jpg"
+                 data-fallbacks="https://i.hizliresim.com/ejmr6mnvo.png,https://i.hizliresim.com/ejmr6mnvo.webp"
+                 alt="Halomera &Ouml;zel Tasar&#305;m"
+                 referrerpolicy="no-referrer"
+                 class="review-photo-img w-full h-full object-contain" />
+            <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-orange-500 text-white text-[10px] font-black shadow">
+              &#10024; Yeni Tasar&#305;m
+            </span>
+          </div>
+          <div class="p-3.5 flex flex-col gap-2">
+            <div>
+              <h3 class="text-sm font-black text-white">Halomera &Ouml;zel Tasar&#305;m</h3>
+              <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">
+                Halomera &ouml;zel bask&#305;l&#305; tasar&#305;m. Y&uuml;ksek kaliteli bask&#305; ve %100 pamuklu kuma&#351;.
+              </p>
+            </div>
+            <a href="https://www.shopier.com/halomeraa_" target="_blank" rel="noopener noreferrer"
+               class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-95 text-white text-xs font-black text-center shadow-lg transition active:scale-95">
+              Shopier'de Sipari&#351; Ver &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- 5. Urun: Halomera Ozel Tasarim -->
+        <div class="bg-[#0e1015] rounded-2xl border border-white/10 overflow-hidden shadow-lg flex flex-col">
+          <div class="relative w-full aspect-[4/5] bg-[#f8fafc] flex items-center justify-center overflow-hidden">
+            <img src="https://i.hizliresim.com/tbzelqhj8.jpg"
+                 data-fallbacks="https://i.hizliresim.com/tbzelqhj8.png,https://i.hizliresim.com/tbzelqhj8.webp"
+                 alt="Halomera &Ouml;zel Tasar&#305;m"
+                 referrerpolicy="no-referrer"
+                 class="review-photo-img w-full h-full object-contain" />
+            <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-orange-500 text-white text-[10px] font-black shadow">
+              &#10024; Yeni Tasar&#305;m
+            </span>
+          </div>
+          <div class="p-3.5 flex flex-col gap-2">
+            <div>
+              <h3 class="text-sm font-black text-white">Halomera &Ouml;zel Tasar&#305;m</h3>
+              <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">
+                Halomera &ouml;zel bask&#305;l&#305; tasar&#305;m. Y&uuml;ksek kaliteli bask&#305; ve %100 pamuklu kuma&#351;.
+              </p>
+            </div>
+            <a href="https://www.shopier.com/halomeraa_" target="_blank" rel="noopener noreferrer"
+               class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-95 text-white text-xs font-black text-center shadow-lg transition active:scale-95">
+              Shopier'de Sipari&#351; Ver &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- 6. Urun: Halomera Ozel Tasarim -->
+        <div class="bg-[#0e1015] rounded-2xl border border-white/10 overflow-hidden shadow-lg flex flex-col">
+          <div class="relative w-full aspect-[4/5] bg-[#f8fafc] flex items-center justify-center overflow-hidden">
+            <img src="https://i.hizliresim.com/qx8vz4vxf.jpg"
+                 data-fallbacks="https://i.hizliresim.com/qx8vz4vxf.png,https://i.hizliresim.com/qx8vz4vxf.webp"
+                 alt="Halomera &Ouml;zel Tasar&#305;m"
+                 referrerpolicy="no-referrer"
+                 class="review-photo-img w-full h-full object-contain" />
+            <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-orange-500 text-white text-[10px] font-black shadow">
+              &#10024; Yeni Tasar&#305;m
+            </span>
+          </div>
+          <div class="p-3.5 flex flex-col gap-2">
+            <div>
+              <h3 class="text-sm font-black text-white">Halomera &Ouml;zel Tasar&#305;m</h3>
+              <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">
+                Halomera &ouml;zel bask&#305;l&#305; tasar&#305;m. Y&uuml;ksek kaliteli bask&#305; ve %100 pamuklu kuma&#351;.
+              </p>
+            </div>
+            <a href="https://www.shopier.com/halomeraa_" target="_blank" rel="noopener noreferrer"
+               class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-95 text-white text-xs font-black text-center shadow-lg transition active:scale-95">
+              Shopier'de Sipari&#351; Ver &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- 7. Urun: Halomera Ozel Tasarim -->
+        <div class="bg-[#0e1015] rounded-2xl border border-white/10 overflow-hidden shadow-lg flex flex-col">
+          <div class="relative w-full aspect-[4/5] bg-[#f8fafc] flex items-center justify-center overflow-hidden">
+            <img src="https://i.hizliresim.com/ujthp7pen.jpg"
+                 data-fallbacks="https://i.hizliresim.com/ujthp7pen.png,https://i.hizliresim.com/ujthp7pen.webp"
+                 alt="Halomera &Ouml;zel Tasar&#305;m"
+                 referrerpolicy="no-referrer"
+                 class="review-photo-img w-full h-full object-contain" />
+            <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-orange-500 text-white text-[10px] font-black shadow">
+              &#10024; Yeni Tasar&#305;m
+            </span>
+          </div>
+          <div class="p-3.5 flex flex-col gap-2">
+            <div>
+              <h3 class="text-sm font-black text-white">Halomera &Ouml;zel Tasar&#305;m</h3>
+              <p class="text-[11px] text-slate-400 mt-0.5 leading-snug">
+                Halomera &ouml;zel bask&#305;l&#305; tasar&#305;m. Y&uuml;ksek kaliteli bask&#305; ve %100 pamuklu kuma&#351;.
+              </p>
+            </div>
+            <a href="https://www.shopier.com/halomeraa_" target="_blank" rel="noopener noreferrer"
+               class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-95 text-white text-xs font-black text-center shadow-lg transition active:scale-95">
+              Shopier'de Sipari&#351; Ver &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOPLU SIPARIS & TEKLIF FORMU -->
+    <section id="bulkOrderView" class="hidden bg-[#14161d] rounded-3xl border border-amber-500/35 p-4 flex flex-col gap-3 shadow-xl">
+      <div class="flex items-center justify-between gap-2">
+        <div>
+          <span class="text-[10px] font-extrabold uppercase tracking-wider text-amber-400">Kurumsal &amp; Ekip</span>
+          <h2 class="text-sm font-black text-white">&#128230; Toplu Sipari&#351; &amp; Teklif Al</h2>
+        </div>
+        <button type="button" id="bulkBackToStudioBtn" class="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-[11px] font-bold text-white transition">
+          &larr; Tasar&#305;ma D&ouml;n
+        </button>
+      </div>
+
+      <!-- Tisort Adet Secimi -->
+      <div class="flex flex-col gap-1.5">
+        <div class="flex items-center justify-between text-[11px] font-extrabold text-slate-200">
+          <span>Ti&#351;&ouml;rt (900 TL / Adet)</span>
+          <span class="text-[#ff6b00]">Se&ccedil;ilen: <span id="bulkTshirtQtyLabel">0</span> Adet</span>
+        </div>
+        <div class="grid grid-cols-2 gap-1.5">
+          <div class="bulk-color-row flex items-center justify-between bg-[#0e1015] border border-white/10 rounded-xl px-2 py-1.5">
+            <span class="text-[11px] font-bold text-slate-200">Siyah</span>
+            <div class="flex items-center gap-1">
+              <button type="button" data-group="tshirt" data-color="Siyah" data-delta="-1" class="bulk-row-step w-6 h-6 rounded-lg bg-white/10 text-xs font-black text-white">-</button>
+              <input type="number" min="0" max="5000" value="0" data-group="tshirt" data-color="Siyah" class="bulk-color-qty w-9 text-center bg-transparent text-xs font-extrabold text-white focus:outline-none" />
+              <button type="button" data-group="tshirt" data-color="Siyah" data-delta="1" class="bulk-row-step w-6 h-6 rounded-lg bg-[#ff6b00] text-xs font-black text-white">+</button>
+            </div>
+          </div>
+          <div class="bulk-color-row flex items-center justify-between bg-[#0e1015] border border-white/10 rounded-xl px-2 py-1.5">
+            <span class="text-[11px] font-bold text-slate-200">Beyaz</span>
+            <div class="flex items-center gap-1">
+              <button type="button" data-group="tshirt" data-color="Beyaz" data-delta="-1" class="bulk-row-step w-6 h-6 rounded-lg bg-white/10 text-xs font-black text-white">-</button>
+              <input type="number" min="0" max="5000" value="0" data-group="tshirt" data-color="Beyaz" class="bulk-color-qty w-9 text-center bg-transparent text-xs font-extrabold text-white focus:outline-none" />
+              <button type="button" data-group="tshirt" data-color="Beyaz" data-delta="1" class="bulk-row-step w-6 h-6 rounded-lg bg-[#ff6b00] text-xs font-black text-white">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sweatshirt Adet Secimi -->
+      <div class="flex flex-col gap-1.5">
+        <div class="flex items-center justify-between text-[11px] font-extrabold text-slate-200">
+          <span>Sweatshirt (1.400 TL / Adet)</span>
+          <span class="text-[#ff6b00]">Se&ccedil;ilen: <span id="bulkSweatQtyLabel">0</span> Adet</span>
+        </div>
+        <div class="grid grid-cols-2 gap-1.5">
+          <div class="bulk-color-row flex items-center justify-between bg-[#0e1015] border border-white/10 rounded-xl px-2 py-1.5">
+            <span class="text-[11px] font-bold text-slate-200">Siyah</span>
+            <div class="flex items-center gap-1">
+              <button type="button" data-group="sweatshirt" data-color="Siyah" data-delta="-1" class="bulk-row-step w-6 h-6 rounded-lg bg-white/10 text-xs font-black text-white">-</button>
+              <input type="number" min="0" max="5000" value="0" data-group="sweatshirt" data-color="Siyah" class="bulk-color-qty w-9 text-center bg-transparent text-xs font-extrabold text-white focus:outline-none" />
+              <button type="button" data-group="sweatshirt" data-color="Siyah" data-delta="1" class="bulk-row-step w-6 h-6 rounded-lg bg-[#ff6b00] text-xs font-black text-white">+</button>
+            </div>
+          </div>
+          <div class="bulk-color-row flex items-center justify-between bg-[#0e1015] border border-white/10 rounded-xl px-2 py-1.5">
+            <span class="text-[11px] font-bold text-slate-200">Beyaz</span>
+            <div class="flex items-center gap-1">
+              <button type="button" data-group="sweatshirt" data-color="Beyaz" data-delta="-1" class="bulk-row-step w-6 h-6 rounded-lg bg-white/10 text-xs font-black text-white">-</button>
+              <input type="number" min="0" max="5000" value="0" data-group="sweatshirt" data-color="Beyaz" class="bulk-color-qty w-9 text-center bg-transparent text-xs font-extrabold text-white focus:outline-none" />
+              <button type="button" data-group="sweatshirt" data-color="Beyaz" data-delta="1" class="bulk-row-step w-6 h-6 rounded-lg bg-[#ff6b00] text-xs font-black text-white">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="bulkDiscountSummary" class="rounded-xl bg-[#ff6b00]/10 border border-[#ff6b00]/30 px-3 py-2 text-[11px] font-bold text-orange-200">
+        Hen&uuml;z renk ve adet se&ccedil;ilmedi (Toplam: 0 Adet)
+      </div>
+
+      <div class="flex flex-col gap-2 text-xs">
+        <select id="bulkPrintSideSelect" class="w-full px-3 py-2 rounded-xl bg-[#0e1015] border border-white/10 text-slate-200 text-xs font-bold">
+          <option value="Tek Yüz Baskı">Bask&#305;: Tek Y&uuml;z (&Ouml;n veya Arka)</option>
+          <option value="Ön + Arka Çift Yüz Baskı">Bask&#305;: &Ouml;n + Arka &Ccedil;ift Y&uuml;z</option>
+        </select>
+        <input id="bulkCustomerName" type="text" placeholder="Firma / Ekip veya Ad Soyad" class="w-full px-3 py-2 rounded-xl bg-[#0e1015] border border-white/10 text-white text-xs placeholder-slate-500" />
+        <textarea id="bulkOrderNote" rows="2" placeholder="Beden da&#287;&#305;l&#305;m&#305; ve notunuz (&Ouml;rn: 5 M, 5 L, logo g&ouml;&#287;&uuml;ste olsun)" class="w-full px-3 py-2 rounded-xl bg-[#0e1015] border border-white/10 text-white text-xs placeholder-slate-500"></textarea>
+      </div>
+
+      <div class="flex flex-col gap-2">
+        <input id="bulkFileInput" type="file" class="hidden" accept="image/*,.pdf,.ai,.psd,.svg" />
+        <div class="flex items-center gap-2">
+          <button type="button" id="bulkUploadLogoBtn" class="flex-1 py-2.5 px-3 rounded-xl bg-[#1c1f29] border border-white/15 text-xs font-bold text-slate-200 hover:border-[#ff6b00] transition">
+            &#128206; Logo / Tasar&#305;m Ekle
+          </button>
+          <button type="button" id="bulkRemoveFileBtn" class="hidden px-3 py-2.5 rounded-xl bg-rose-500/20 border border-rose-500/35 text-xs font-bold text-rose-300">
+            Sil
+          </button>
+        </div>
+        <span id="bulkFileNameLabel" class="text-[10px] text-slate-400">PNG, JPG, PDF, AI, PSD, SVG (Opsiyonel)</span>
+        <img id="bulkLogoPreviewImg" src="" alt="Logo &Ouml;nizleme" class="hidden w-16 h-16 rounded-xl object-contain bg-white p-1 border border-white/15" />
+      </div>
+
+      <button type="button" id="sendBulkWhatsappBtn" class="w-full py-3.5 px-4 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 text-white text-xs font-black shadow-lg transition active:scale-95">
+        &#128172; WhatsApp'tan H&#305;zl&#305; Teklif Al &rarr;
+      </button>
+    </section>
+
+    <!-- 4. BEDEN SECIMI & FIYAT -->
+    <section id="sizePriceSection" class="bg-[#14161d] rounded-2xl p-3 border border-white/10 flex flex-col gap-2 shadow-lg">
+      <div class="flex items-center justify-between gap-2">
+        <span class="text-[11px] font-extrabold text-slate-300">Beden Se&ccedil;imi:</span>
+        <div id="sizeBtnGroup" class="flex items-center gap-1">
+          <button type="button" data-size="XS" class="size-btn w-8 h-7 rounded-lg bg-[#0e1015] border border-white/10 text-[11px] font-bold text-slate-300 transition">XS</button>
+          <button type="button" data-size="S" class="size-btn w-8 h-7 rounded-lg bg-[#0e1015] border border-white/10 text-[11px] font-bold text-slate-300 transition">S</button>
+          <button type="button" data-size="M" class="size-btn w-8 h-7 rounded-lg bg-[#ff6b00] text-white text-[11px] font-extrabold transition">M</button>
+          <button type="button" data-size="L" class="size-btn w-8 h-7 rounded-lg bg-[#0e1015] border border-white/10 text-[11px] font-bold text-slate-300 transition">L</button>
+          <button type="button" data-size="XL" class="size-btn w-8 h-7 rounded-lg bg-[#0e1015] border border-white/10 text-[11px] font-bold text-slate-300 transition">XL</button>
+          <button type="button" data-size="XXL" class="size-btn w-9 h-7 rounded-lg bg-[#0e1015] border border-white/10 text-[11px] font-bold text-slate-300 transition">XXL</button>
+        </div>
+      </div>
+      <div class="flex items-center justify-between bg-[#0e1015] rounded-xl px-3 py-2 border border-white/5">
+        <span class="text-[11px] text-slate-400">&Uuml;r&uuml;n Fiyat&#305;</span>
+        <span id="unitPriceLabel" class="text-xs font-black text-emerald-400">900 TL</span>
+      </div>
+    </section>
+
+    <!-- 5. RENK VE YUZ SECIMI -->
+    <section id="colorSection" class="bg-[#14161d] rounded-2xl p-3 border border-white/10 flex flex-col gap-2.5 shadow-lg">
+      <div class="flex items-center justify-between">
+        <span class="text-[11px] font-extrabold text-slate-300">&Uuml;r&uuml;n Rengi: <strong id="selectedColorNameLabel" class="text-[#ff6b00]">Siyah</strong></span>
+
+        <div id="sideControls2D" class="flex items-center gap-1 bg-[#0e1015] p-1 rounded-xl border border-white/5">
+          <button type="button" id="sideFrontBtn" class="px-3 py-1.5 rounded-lg text-[11px] font-extrabold bg-[#ff6b00] text-white shadow-sm transition">
+            &Ouml;n Y&uuml;z
+          </button>
+          <button type="button" id="sideBackBtn" class="px-3 py-1.5 rounded-lg text-[11px] font-bold text-slate-300 hover:text-white transition">
+            Arka Y&uuml;z
+          </button>
+        </div>
+
+        <div id="mugControlsTop" class="hidden flex items-center gap-1">
+          <button type="button" id="mugAutoSpinBtn" class="px-2 py-1.5 rounded-lg bg-[#0e1015] border border-white/10 text-[10px] font-bold text-orange-300">
+            &#128260; D&ouml;n&uuml;&#351;: Kapal&#305;
+          </button>
+          <button type="button" id="mugCamInBtn" class="w-7 h-7 rounded-lg bg-[#0e1015] border border-white/10 text-xs font-extrabold text-white">+</button>
+          <button type="button" id="mugCamOutBtn" class="w-7 h-7 rounded-lg bg-[#0e1015] border border-white/10 text-xs font-extrabold text-white">-</button>
+        </div>
+
+        <div id="sockControlsTop" class="hidden flex items-center gap-1">
+          <button type="button" data-sockmode="pair" class="sock-mode-btn px-2 py-1 rounded-lg text-[10px] font-extrabold bg-[#ff6b00] text-white transition">&Ccedil;ift</button>
+          <button type="button" data-sockmode="left" class="sock-mode-btn px-2 py-1 rounded-lg text-[10px] font-bold text-slate-300 transition">Sol</button>
+          <button type="button" data-sockmode="right" class="sock-mode-btn px-2 py-1 rounded-lg text-[10px] font-bold text-slate-300 transition">Sa&#287;</button>
+        </div>
+      </div>
+
+      <div id="colorPaletteGrid" class="grid grid-cols-2 gap-2">
+        <button type="button" id="blackColorBtn" data-color="black" class="color-swatch-btn flex items-center justify-center gap-2 px-3 py-2 rounded-xl bg-[#0e1015] border-2 border-[#ff6b00] transition">
+          <span class="w-4 h-4 rounded-full bg-[#111215] border border-white/30 shrink-0"></span>
+          <span class="text-xs font-extrabold text-white">Siyah</span>
+        </button>
+        <button type="button" id="whiteColorBtn" data-color="white" class="color-swatch-btn flex items-center justify-center gap-2 px-3 py-2 rounded-xl bg-[#0e1015] border border-white/10 transition">
+          <span class="w-4 h-4 rounded-full bg-white border border-slate-400 shrink-0"></span>
+          <span class="text-xs font-bold text-slate-300">Beyaz</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 6. CANLI ONIZLEME SAHNESI -->
+    <section id="stageCard" class="relative studio-white-stage rounded-3xl border border-white/15 overflow-hidden shadow-2xl transition-colors duration-200">
+      <div class="relative z-20 flex items-center justify-between gap-1.5 p-3">
+        <span id="stageBadge" class="px-3 py-1.5 rounded-full bg-[#181a20]/90 backdrop-blur-xs text-white text-xs font-extrabold shadow">
+          Siyah Ti&#351;&ouml;rt &bull; &Ouml;n Y&uuml;z
+        </span>
+        <button type="button" id="resetPosTopBtn" class="px-3 py-1.5 rounded-full bg-[#241811]/90 border border-[#ff6b00]/40 text-orange-300 text-[11px] font-bold hover:bg-[#ff6b00] hover:text-white transition">
+          &#8634; Konumu S&#305;f&#305;rla
+        </button>
+      </div>
+
+      <!-- 2D Sahne -->
+      <div id="stage2D" class="relative w-full aspect-[400/450] flex items-center justify-center overflow-hidden">
+        <img id="productImg2D" src="" alt="&Uuml;r&uuml;n Mockup" referrerpolicy="no-referrer" class="w-full h-full object-contain pointer-events-none select-none" />
+        <div id="printArea2D" class="absolute flex items-center justify-center overflow-hidden touch-none cursor-grab active:cursor-grabbing">
+          <img id="designImg2D" src="" alt="Tasar&#305;m" class="hidden pointer-events-none select-none origin-center" />
+          <div id="customTextOverlay2D" class="hidden absolute z-10 cursor-grab active:cursor-grabbing touch-none select-none text-center font-black tracking-wide whitespace-nowrap px-1.5 py-0.5 rounded border border-dashed border-orange-400/70">
+            <span id="customTextSpan2D"></span>
+            <span id="textResizeHandle2D" title="Boyutland&#305;r (2px - 72px)"
+                  class="absolute -right-2.5 -bottom-2.5 w-5 h-5 rounded-full bg-[#ff6b00] text-white text-[10px] font-black flex items-center justify-center shadow cursor-nwse-resize">&#8596;</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Baski Kalitesi Uyarisi -->
+      <div id="qualityWarningBanner" class="hidden mx-3 mb-2.5 px-3 py-2 rounded-xl bg-amber-500/20 border border-amber-500/40 text-amber-200 text-[11px] font-bold flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <span>&#9888;&#65039;</span>
+          <span id="qualityWarningText">D&uuml;&#351;&uuml;k &ccedil;&ouml;z&uuml;n&uuml;rl&uuml;kl&uuml; g&ouml;rsel: Kaliteyi otomatik art&#305;rabilirsiniz.</span>
+        </div>
+        <button type="button" id="enhanceQualityBtn" class="shrink-0 px-2.5 py-1 rounded-lg bg-emerald-500 hover:bg-emerald-600 text-white text-[10px] font-extrabold transition">
+          &#10024; Kaliteyi Art&#305;r
+        </button>
+      </div>
+
+      <!-- 3D Kupa Sahnesi -->
+      <div id="stageMug3D" class="hidden relative w-full h-[390px] studio-dark-stage">
+        <div id="mugCanvasContainer" class="w-full h-full"></div>
+        <div class="absolute bottom-2.5 left-3 right-3 z-20 flex items-center gap-2 bg-black/75 backdrop-blur-xs border border-white/10 rounded-2xl px-3 py-2">
+          <span class="text-[11px] font-bold text-orange-300 whitespace-nowrap">Bask&#305; Boyutu</span>
+          <input id="mugScaleSlider" type="range" min="30" max="230" value="100" class="w-full accent-[#ff6b00] h-1.5 bg-white/15 rounded-lg cursor-pointer" />
+          <span id="mugScaleVal" class="text-[11px] font-extrabold text-white w-9 text-right">%100</span>
+        </div>
+      </div>
+
+      <!-- 3D Corap Sahnesi -->
+      <div id="stageSock3D" class="hidden relative w-full h-[380px] studio-dark-stage">
+        <div id="sockCanvasContainer" class="w-full h-full"></div>
+        <div class="absolute bottom-2 left-1/2 -translate-x-1/2 z-20 px-3 py-1 rounded-full bg-black/70 border border-white/10 text-[10px] font-bold text-slate-300 whitespace-nowrap pointer-events-none">
+          Tek parmakla d&ouml;nd&uuml;r &bull; &#304;ki parmakla yak&#305;nla&#351;t&#305;r
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. GORSEL YUKLEME, HD KALITE ARTIRMA, ARKA PLAN SILME VE INDIRME -->
+    <section id="uploadDownloadSection" class="grid grid-cols-2 gap-2">
+      <input type="file" id="fileInput" accept="image/*" class="hidden" />
+      <button type="button" id="uploadBtn" class="py-3.5 px-3 rounded-2xl bg-gradient-to-r from-[#ff6b00] to-amber-500 hover:opacity-95 text-white text-xs font-extrabold shadow-lg flex items-center justify-center gap-1.5 transition active:scale-95">
+        <span>&#128247; Foto&#287;raf Y&uuml;kle</span>
+      </button>
+      <button type="button" id="downloadBtn" class="py-3.5 px-3 rounded-2xl bg-[#1a1d26] hover:bg-[#232734] border border-white/15 text-slate-100 text-xs font-extrabold shadow-lg flex items-center justify-center gap-1.5 transition active:scale-95">
+        <span>&#11015;&#65039; Tasar&#305;m&#305; &#304;ndir</span>
+      </button>
+      <button type="button" id="hdUpscaleBtn" class="hidden py-2.5 px-3 rounded-xl bg-emerald-500/15 border border-emerald-500/35 text-emerald-300 text-[11px] font-extrabold hover:bg-emerald-500/25 transition">
+        &#128142; HD Kalite &amp; Netlik Art&#305;r
+      </button>
+      <button type="button" id="removeBgBtn" class="hidden py-2.5 px-3 rounded-xl bg-sky-500/15 border border-sky-500/35 text-sky-300 text-[11px] font-extrabold hover:bg-sky-500/25 transition">
+        &#10024; Arka Plan&#305; Temizle
+      </button>
+      <button type="button" id="removeDesignBtn" class="hidden col-span-2 py-2 px-3 rounded-xl bg-rose-500/15 border border-rose-500/35 text-rose-300 text-[11px] font-bold hover:bg-rose-500/25 transition">
+        &#128465;&#65039; Bu Y&uuml;zdeki G&ouml;rseli Kald&#305;r
+      </button>
+    </section>
+
+    <!-- 8. YAZI EKLEME & HAZIR IKON KUTUPHANESI -->
+    <section id="textStickerSection" class="bg-[#14161d] rounded-2xl p-3 border border-white/10 flex flex-col gap-2.5 shadow-lg">
+      <div class="flex items-center justify-between">
+        <span class="text-[11px] font-extrabold text-slate-300">&#9997;&#65039; &Uuml;r&uuml;ne Yaz&#305; / &#304;sim Ekle</span>
+        <div class="flex items-center gap-2">
+          <span id="textFontSizeBadge" class="text-[11px] font-extrabold text-[#ff6b00]">15px</span>
+          <button type="button" id="clearCustomTextBtn" class="hidden text-[11px] font-bold text-rose-400 hover:underline">Yaz&#305;y&#305; Sil</button>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5">
+        <input id="customTextInput" type="text" maxlength="40" placeholder="&Ouml;rn: Halomera, &#304;sim veya Tarih..."
+               class="flex-1 px-3 py-2 rounded-xl bg-[#0e1015] border border-white/10 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-[#ff6b00]" />
+        <select id="customTextFont" class="px-2 py-2 rounded-xl bg-[#0e1015] border border-white/10 text-[11px] font-bold text-slate-200 max-w-[125px]">
+          <option value="'Inter', sans-serif">Modern</option>
+          <option value="'Montserrat', sans-serif">Kal&#305;n Spor</option>
+          <option value="'Bebas Neue', sans-serif">Afi&#351; / Uzun</option>
+          <option value="'Anton', sans-serif">Blok G&uuml;&ccedil;l&uuml;</option>
+          <option value="'Oswald', sans-serif">Man&#351;et</option>
+          <option value="'Rubik Mono One', sans-serif">Geni&#351; Sokak Stili</option>
+          <option value="'Dancing Script', cursive">El Yaz&#305;s&#305;</option>
+          <option value="'Great Vibes', cursive">D&uuml;&#287;&uuml;n / Kaligrafi</option>
+          <option value="'Alex Brush', cursive">Zarif &#304;mza</option>
+          <option value="'Sacramento', cursive">&#304;nce El Yaz&#305;s&#305;</option>
+          <option value="'Pacifico', cursive">Ak&#305;c&#305; &#304;mza</option>
+          <option value="'Lobster', cursive">Retro El Yaz&#305;s&#305;</option>
+          <option value="'Kaushan Script', cursive">F&#305;r&ccedil;a Yaz&#305;s&#305;</option>
+          <option value="'Satisfy', cursive">Romantik Yaz&#305;</option>
+          <option value="'Caveat', cursive">Not Defteri</option>
+          <option value="'Shadows Into Light', cursive">El &Ccedil;izimi</option>
+          <option value="'Permanent Marker', cursive">Marker Kalem</option>
+          <option value="'Playfair Display', serif">Zarif Klasik</option>
+          <option value="'Abril Fatface', serif">Dergi Ba&#351;l&#305;&#287;&#305;</option>
+          <option value="'Cinzel', serif">Sinematik / Antik</option>
+          <option value="'UnifrakturMaguntia', cursive">Gotik / Orta&ccedil;a&#287;</option>
+          <option value="'Righteous', sans-serif">Yuvarlak Modern</option>
+          <option value="'Comfortaa', sans-serif">Yumu&#351;ak Minimal</option>
+          <option value="'Fredoka', sans-serif">Balon / Sevimli</option>
+          <option value="'Orbitron', sans-serif">F&uuml;t&uuml;ristik / Uzay</option>
+          <option value="'Audiowide', sans-serif">Tekno / Siber</option>
+          <option value="'Press Start 2P', cursive">Piksel / Retro Oyun</option>
+          <option value="'Space Mono', monospace">Daktilo / Kod</option>
+        </select>
+        <input id="customTextColor" type="color" value="#ffffff" title="Yaz&#305; Rengi"
+               class="w-9 h-9 rounded-xl bg-[#0e1015] border border-white/10 p-0.5 cursor-pointer" />
+      </div>
+
+      <div class="flex items-center gap-2 bg-[#0e1015] rounded-xl px-2.5 py-2 border border-white/5">
+        <button type="button" id="textSmallerBtn" class="px-2.5 py-1 rounded-lg bg-[#1c1f29] border border-white/10 text-[11px] font-extrabold text-slate-200 hover:border-[#ff6b00]">A-</button>
+        <input id="textSizeSlider" type="range" min="2" max="72" value="15" class="w-full accent-[#ff6b00] h-1.5 bg-white/15 rounded-lg cursor-pointer" />
+        <button type="button" id="textLargerBtn" class="px-2.5 py-1 rounded-lg bg-[#1c1f29] border border-white/10 text-[11px] font-extrabold text-slate-200 hover:border-[#ff6b00]">A+</button>
+      </div>
+
+      <div class="flex items-center justify-between gap-2">
+        <div id="quickTextColors" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5">
+          <span class="text-[10px] font-bold text-slate-400 shrink-0">Renk:</span>
+          <button type="button" data-tcol="#ffffff" class="q-tcol w-5 h-5 rounded-full bg-white border-2 border-[#ff6b00] shrink-0" title="Beyaz"></button>
+          <button type="button" data-tcol="#111111" class="q-tcol w-5 h-5 rounded-full bg-[#111111] border border-white/30 shrink-0" title="Siyah"></button>
+          <button type="button" data-tcol="#3b82f6" class="q-tcol w-5 h-5 rounded-full bg-blue-500 border border-white/20 shrink-0" title="Mavi"></button>
+          <button type="button" data-tcol="#ef4444" class="q-tcol w-5 h-5 rounded-full bg-red-500 border border-white/20 shrink-0" title="K&#305;rm&#305;z&#305;"></button>
+          <button type="button" data-tcol="#ff6b00" class="q-tcol w-5 h-5 rounded-full bg-[#ff6b00] border border-white/20 shrink-0" title="Turuncu"></button>
+          <button type="button" data-tcol="#a855f7" class="q-tcol w-5 h-5 rounded-full bg-purple-500 border border-white/20 shrink-0" title="Mor"></button>
+          <button type="button" data-tcol="#eab308" class="q-tcol w-5 h-5 rounded-full bg-yellow-500 border border-white/20 shrink-0" title="Sar&#305;"></button>
+          <button type="button" data-tcol="#22c55e" class="q-tcol w-5 h-5 rounded-full bg-emerald-500 border border-white/20 shrink-0" title="Ye&#351;il"></button>
+        </div>
+        <button type="button" id="toggleTextOutlineBtn" class="shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-[10px] font-extrabold text-slate-300 hover:border-[#ff6b00] transition">
+          Kontur: A&ccedil;&#305;k
+        </button>
+      </div>
+
+      <div class="flex items-center justify-between gap-1.5 pt-0.5">
+        <span class="text-[10px] font-bold text-slate-400 shrink-0">Haz&#305;r &#304;konlar:</span>
+        <div class="flex items-center gap-1.5 overflow-x-auto pb-0.5 no-scrollbar">
+          <button type="button" data-sticker="&#10084;&#65039;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#10084;&#65039;</button>
+          <button type="button" data-sticker="&#128420;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#128420;</button>
+          <button type="button" data-sticker="&#11088;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#11088;</button>
+          <button type="button" data-sticker="&#10024;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#10024;</button>
+          <button type="button" data-sticker="&#128293;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#128293;</button>
+          <button type="button" data-sticker="&#128081;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#128081;</button>
+          <button type="button" data-sticker="&#9889;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#9889;</button>
+          <button type="button" data-sticker="&#127769;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#127769;</button>
+          <button type="button" data-sticker="&#9728;&#65039;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#9728;&#65039;</button>
+          <button type="button" data-sticker="&#129419;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#129419;</button>
+          <button type="button" data-sticker="&#127801;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#127801;</button>
+          <button type="button" data-sticker="&#127925;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#127925;</button>
+          <button type="button" data-sticker="&#128142;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#128142;</button>
+          <button type="button" data-sticker="&#9854;&#65039;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#9854;&#65039;</button>
+          <button type="button" data-sticker="&#129331;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#129331;</button>
+          <button type="button" data-sticker="&#127808;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#127808;</button>
+          <button type="button" data-sticker="&#128640;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#128640;</button>
+          <button type="button" data-sticker="&#128058;" class="sticker-btn shrink-0 px-2.5 py-1 rounded-lg bg-[#0e1015] border border-white/10 text-sm hover:border-[#ff6b00] transition">&#128058;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. INCE AYAR KONTROL PANELI -->
+    <section id="standardControlBar" class="bg-[#14161d] rounded-2xl p-3 border border-white/10 flex flex-col gap-2.5 shadow-lg">
+      <div class="flex items-center justify-between text-[11px] font-bold text-slate-400">
+        <span>Konum &amp; Boyut Ayar&#305;</span>
+        <span class="text-[#ff6b00]">G&ouml;rseli veya yaz&#305;y&#305; parma&#287;&#305;nla s&uuml;r&uuml;kle</span>
+      </div>
+      <div class="grid grid-cols-5 gap-1.5">
+        <button type="button" data-act="left" class="ctrl-btn dpad-btn py-2.5 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-extrabold text-white">&#9664;</button>
+        <button type="button" data-act="up" class="ctrl-btn dpad-btn py-2.5 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-extrabold text-white">&#9650;</button>
+        <button type="button" data-act="center" class="ctrl-btn dpad-btn py-2.5 rounded-xl bg-[#ff6b00]/20 border border-[#ff6b00]/40 text-[11px] font-extrabold text-orange-300">Ortala</button>
+        <button type="button" data-act="down" class="ctrl-btn dpad-btn py-2.5 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-extrabold text-white">&#9660;</button>
+        <button type="button" data-act="right" class="ctrl-btn dpad-btn py-2.5 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-extrabold text-white">&#9654;</button>
+      </div>
+      <div class="grid grid-cols-4 gap-1.5">
+        <button type="button" data-act="shrink" class="ctrl-btn dpad-btn py-2.5 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-extrabold text-slate-200">- K&uuml;&ccedil;&uuml;lt</button>
+        <button type="button" data-act="grow" class="ctrl-btn dpad-btn py-2.5 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-extrabold text-slate-200">+ B&uuml;y&uuml;t</button>
+        <button type="button" data-act="rotL" class="ctrl-btn dpad-btn py-2.5 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-extrabold text-slate-200">&#8634; Sola</button>
+        <button type="button" data-act="rotR" class="ctrl-btn dpad-btn py-2.5 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-extrabold text-slate-200">&#8635; Sa&#287;a</button>
+      </div>
+    </section>
+
+    <!-- CORAP KONTROL PANELI -->
+    <section id="sockControlBar" class="hidden bg-[#14161d] rounded-2xl p-3 border border-white/10 flex flex-col gap-2.5 shadow-lg">
+      <div class="flex items-center justify-between gap-1.5">
+        <button type="button" id="sockAutoSpinBtn" class="px-2.5 py-1.5 rounded-xl bg-[#1c1f29] border border-white/10 text-[11px] font-bold text-orange-300">&#128260; D&ouml;n</button>
+        <button type="button" id="sockWrap360Btn" data-sockact="wrap360" class="sock-ctrl-btn px-2.5 py-1.5 rounded-xl bg-[#1c1f29] border border-white/10 text-[11px] font-bold text-slate-200">360&deg; Sar: Kapal&#305;</button>
+        <div class="flex gap-1">
+          <button type="button" id="sockCamInBtn" class="w-8 h-7 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-bold">+</button>
+          <button type="button" id="sockCamOutBtn" class="w-8 h-7 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-bold">-</button>
+        </div>
+      </div>
+      <div class="grid grid-cols-6 gap-1.5">
+        <button type="button" data-sockact="left" class="sock-ctrl-btn py-2 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-bold">&#9664;</button>
+        <button type="button" data-sockact="up" class="sock-ctrl-btn py-2 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-bold">&#9650;</button>
+        <button type="button" data-sockact="down" class="sock-ctrl-btn py-2 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-bold">&#9660;</button>
+        <button type="button" data-sockact="right" class="sock-ctrl-btn py-2 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-bold">&#9654;</button>
+        <button type="button" data-sockact="shrink" class="sock-ctrl-btn py-2 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-bold">-</button>
+        <button type="button" data-sockact="grow" class="sock-ctrl-btn py-2 rounded-xl bg-[#1c1f29] border border-white/10 text-xs font-bold">+</button>
+      </div>
+    </section>
+
+    <!-- 10. SHOPIER SIPARIS BUTONU -->
+    <button type="button" id="shopierOrderBtn" class="w-full py-4 px-4 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-95 text-white text-sm font-black shadow-xl shadow-emerald-950/50 flex items-center justify-center gap-2 transition active:scale-95">
+      <span id="shopierOrderBtnText">Ti&#351;&ouml;rt &#304;&ccedil;in Shopier'de Sipari&#351; Ver &rarr;</span>
+    </button>
+
+    <!-- MUSTERI YORUMLARI & SSS -->
+    <section class="bg-[#14161d] rounded-3xl p-3.5 border border-white/10 flex flex-col gap-3 shadow-xl">
+      <div class="grid grid-cols-2 gap-1.5 bg-[#0e1015] p-1 rounded-2xl border border-white/5">
+        <button type="button" data-infotab="reviews" class="info-tab-btn py-2 rounded-xl text-xs font-extrabold bg-[#ff6b00] text-white transition">
+          &#11088; M&uuml;&#351;teri Yorumlar&#305; (4.9)
+        </button>
+        <button type="button" data-infotab="faq" class="info-tab-btn py-2 rounded-xl text-xs font-bold text-slate-300 hover:text-white transition">
+          &#10067; S&#305;k&ccedil;a Sorulan Sorular
+        </button>
+      </div>
+
+      <div id="reviewsTabContent" class="flex flex-col gap-2.5">
+        <div class="bg-[#0e1015] rounded-2xl p-3 border border-white/5 flex flex-col gap-1.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-extrabold text-white">Batuhan E.</span>
+            <span class="text-[10px] text-amber-400">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <p class="text-[11px] text-slate-300 leading-relaxed">
+            sweatshirtun baskisi asiri iyi cikti kuma&#351; kalitesi de cok guzel elinize saglik
+          </p>
+          <img src="https://i.hizliresim.com/u8nsgcfo.jpg"
+               data-fallbacks="https://i.hizliresim.com/u8nsgcfo.png,https://i.hizliresim.com/u8nsgcfo.webp"
+               alt="Batuhan E. Sipari&#351; Foto&#287;raf&#305;"
+               referrerpolicy="no-referrer"
+               class="review-photo-img w-20 h-20 rounded-xl object-cover border border-white/15 mt-1" />
+        </div>
+
+        <div class="bg-[#0e1015] rounded-2xl p-3 border border-white/5 flex flex-col gap-1.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-extrabold text-white">Furkan K.</span>
+            <span class="text-[10px] text-amber-400">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <p class="text-[11px] text-slate-300 leading-relaxed">
+            dukkanimiz icin toplu tisort yaptirdik hem siyah hem beyaz aldim baskilar tertemiz hizli kargolandi tesekkurler
+          </p>
+          <img src="https://i.hizliresim.com/5hcgbacj.jpg"
+               data-fallbacks="https://i.hizliresim.com/5hcgbacj.png,https://i.hizliresim.com/5hcgbacj.webp"
+               alt="Furkan K. Sipari&#351; Foto&#287;raf&#305;"
+               referrerpolicy="no-referrer"
+               class="review-photo-img w-20 h-20 rounded-xl object-cover border border-white/15 mt-1" />
+        </div>
+      </div>
+
+      <div id="faqTabContent" class="hidden flex flex-col gap-2">
+        <div class="faq-item bg-[#0e1015] rounded-2xl border border-white/5 overflow-hidden">
+          <button type="button" class="faq-toggle w-full px-3.5 py-3 flex items-center justify-between text-left text-xs font-bold text-white">
+            <span>Sipari&#351;im ka&ccedil; g&uuml;nde kargoya verilir?</span>
+            <span class="faq-icon text-[#ff6b00] font-black text-sm">+</span>
+          </button>
+          <div class="faq-body hidden px-3.5 pb-3 text-[11px] text-slate-400 leading-relaxed">
+            &Ouml;zel bask&#305;l&#305; &uuml;r&uuml;nlerimiz genellikle 1-3 i&#351; g&uuml;n&uuml; i&ccedil;erisinde haz&#305;rlan&#305;p kargoya teslim edilir.
+          </div>
+        </div>
+        <div class="faq-item bg-[#0e1015] rounded-2xl border border-white/5 overflow-hidden">
+          <button type="button" class="faq-toggle w-full px-3.5 py-3 flex items-center justify-between text-left text-xs font-bold text-white">
+            <span>Bask&#305;lar y&#305;kamada &ccedil;&#305;kar m&#305;?</span>
+            <span class="faq-icon text-[#ff6b00] font-black text-sm">+</span>
+          </button>
+          <div class="faq-body hidden px-3.5 pb-3 text-[11px] text-slate-400 leading-relaxed">
+            &Uuml;r&uuml;nleri ters &ccedil;evirip 30 derecede y&#305;kad&#305;&#287;&#305;n&#305;zda bask&#305;lar&#305;m&#305;z uzun s&uuml;re canl&#305;l&#305;&#287;&#305;n&#305; korur.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. SOSYAL MEDYA & MAGAZA QR KARTI -->
+    <section id="qrCardSection" class="bg-[#14161d] rounded-3xl p-3.5 border border-white/10 flex flex-col gap-3 shadow-xl">
+      <div class="grid grid-cols-3 gap-1.5 bg-[#0e1015] p-1 rounded-2xl border border-white/5">
+        <button type="button" data-qrtab="trendyol" class="qr-tab-btn py-2 px-2 rounded-xl text-xs font-extrabold bg-[#ff6b00] text-white shadow-sm flex items-center justify-center gap-1.5 transition">
+          <span>Trendyol</span>
+        </button>
+        <button type="button" data-qrtab="instagram" class="qr-tab-btn py-2 px-2 rounded-xl text-xs font-bold text-slate-300 hover:text-white flex items-center justify-center gap-1.5 transition">
+          <span>Instagram</span>
+        </button>
+        <button type="button" data-qrtab="whatsapp" class="qr-tab-btn py-2 px-2 rounded-xl text-xs font-bold text-slate-300 hover:text-white flex items-center justify-center gap-1.5 transition">
+          <span>WhatsApp</span>
+        </button>
+      </div>
+
+      <div class="flex items-center gap-3.5 bg-[#0e1015] rounded-2xl p-3 border border-white/5">
+        <div class="w-24 h-24 rounded-2xl bg-white p-1.5 shrink-0 flex items-center justify-center shadow">
+          <img id="qrCodeImg"
+               src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&margin=4&color=0f172a&bgcolor=ffffff&data=https%3A%2F%2Fty.gl%2F7rfygerdnhjs6"
+               alt="Halomera Trendyol QR Kod"
+               class="w-full h-full object-contain" />
+        </div>
+        <div class="flex flex-col gap-1.5 flex-1">
+          <span id="qrPlatformBadge" class="self-start px-2.5 py-0.5 rounded-full bg-[#ff6b00]/20 border border-[#ff6b00]/35 text-[10px] font-extrabold text-orange-300">
+            Trendyol Ma&#287;azam&#305;z
+          </span>
+          <h3 id="qrTitle" class="text-sm font-extrabold text-white">Halomera Trendyol</h3>
+          <p id="qrDesc" class="text-[11px] text-slate-400 leading-snug">
+            Telefon kameran&#305;zla QR kodu okutarak Trendyol ma&#287;azam&#305;za hemen ula&#351;abilirsiniz.
+          </p>
+          <a id="qrActionLink" href="https://ty.gl/7rfygerdnhjs6" target="_blank" rel="noopener noreferrer"
+             class="mt-1 py-2 px-3 rounded-xl bg-[#ff6b00] hover:bg-orange-600 text-white text-xs font-extrabold text-center transition active:scale-95">
+            Ma&#287;azaya Git &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="flex items-center justify-between px-2 pt-1 text-[11px] text-slate-500">
+      <span>&copy; 2026 Halomera Tasar&#305;m</span>
+      <button type="button" id="openAdminLoginBtn" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/10 text-slate-400 hover:text-white font-semibold transition">
+        &#128274; Y&ouml;netici Paneli
+      </button>
+    </div>
+
+  </div>
+
+  <!-- YONETICI GIRIS PENCERESI -->
+  <div id="adminLoginModal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="w-full max-w-xs bg-[#161922] border border-white/15 rounded-3xl p-5 shadow-2xl flex flex-col gap-3">
+      <div class="flex items-center justify-between">
+        <span class="text-xs font-extrabold text-[#ff6b00]">&#128274; Y&ouml;netici Giri&#351;i</span>
+        <button type="button" id="closeAdminLoginBtn" class="w-7 h-7 rounded-full bg-white/5 text-slate-300 text-xs font-bold">&#10005;</button>
+      </div>
+      <p class="text-[11px] text-slate-400">Halomera Ma&#287;aza &amp; Sipari&#351; Y&ouml;netim Paneli</p>
+      <div class="relative w-full">
+        <input id="adminPassInput" type="password" placeholder="Y&ouml;netici &#350;ifresi"
+               class="w-full pl-3.5 pr-10 py-2.5 rounded-xl bg-[#0e1015] border border-white/15 text-xs text-white focus:outline-none focus:border-[#ff6b00]" />
+        <button type="button" id="toggleAdminPassBtn" aria-label="&#350;ifreyi G&ouml;ster"
+                class="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white text-sm px-1">
+          &#128065;
+        </button>
+      </div>
+      <button type="button" id="submitAdminLoginBtn" class="w-full py-2.5 rounded-xl bg-[#ff6b00] hover:bg-orange-600 text-white text-xs font-extrabold transition">
+        Giri&#351; Yap
+      </button>
+    </div>
+  </div>
+
+  <!-- YONETICI PANELI -->
+  <div id="adminDashboardView" class="hidden max-w-md mx-auto px-3 pt-4 pb-10 flex flex-col gap-3">
+    <div class="bg-[#161922] rounded-3xl border border-[#ff6b00]/30 p-4 flex items-center justify-between shadow-xl">
+      <div>
+        <span class="text-[10px] font-extrabold uppercase tracking-wider text-[#ff6b00]">Halomera Kontrol Merkezi</span>
+        <h2 class="text-base font-black text-white">Y&ouml;netici Paneli</h2>
+      </div>
+      <button type="button" id="exitAdminBtn" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold text-white">
+        &larr; Siteye D&ouml;n
+      </button>
+    </div>
+
+    <div class="bg-[#14161d] rounded-3xl border border-white/10 p-4 flex flex-col gap-2.5 shadow-lg">
+      <h3 class="text-xs font-extrabold text-slate-300">&#128230; Gelen Sipari&#351;ler ve M&uuml;&#351;teri Tasar&#305;mlar&#305;</h3>
+      <p class="text-[11px] text-slate-400 leading-relaxed">
+        M&uuml;&#351;teriler &ouml;demeyi tamamlad&#305;&#287;&#305;nda y&uuml;kledikleri <strong>Mockup &Ouml;nizleme</strong> ve <strong>Orijinal Bask&#305; Dosyas&#305;</strong> do&#287;rudan <strong>Shopier Sipari&#351;lerim</strong> ekran&#305;nda g&ouml;r&uuml;n&uuml;r.
+      </p>
+      <a id="adminShopierPan
